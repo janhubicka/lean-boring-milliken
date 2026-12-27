@@ -1,14 +1,13 @@
 import BoringMilliken.Paths
-import Milliken.GeneralTree.FiniteLevels
+import Milliken.AmbientTree
 
 /-! # The finite-level interface for ordered forests
 
 Reuse Mathlib's rooted trees via `Milliken.AmbientTree`; do not introduce a
 second notion of strong subtree or a global bound on the branching degree.
 A level enumeration is explicit data: its order must be coherent with the
-ancestor order.  Arbitrary choices of local child orders give such an
-enumeration in the manuscript.  Constructing it from local orders and
-transporting to cone forests are separate obligations.
+ancestor order. The existence of such coherent enumerations from local child
+orders and the transport to cone forests are separate obligations.
 -/
 
 namespace BoringMilliken
@@ -21,11 +20,6 @@ variable {d : Nat} (T : Forest d)
 
 /-- The disjoint union of the `k`th levels. -/
 abbrev Level (k : Nat) := Σ i : Fin d, {x : T i // (T i).level x = k}
-
-noncomputable instance levelFintype (k : Nat) : Fintype (T.Level k) := by
-  letI (i : Fin d) : Fintype {x : T i // (T i).level x = k} :=
-    ((T i).levelSet_finite k).fintype
-  infer_instance
 
 /-- An immediate child of a node in the disjoint union, using the existing
 ambient-tree immediate-successor relation. -/
@@ -69,13 +63,62 @@ theorem basicCompletion (B : E.BoringSystem) (k : Nat) (f : E.BasicMap k)
     (B k).complete_missing f⟩
 
 /-- The candidate bridge from actual ambient trees to the checked path
-completion API. This adapter has not yet been elaborated. -/
+completion API. -/
 def toLevelEvolution (B : E.BoringSystem) : LevelEvolution where
   width := E.width
   child := E.Child
   target := fun k x y => (E.enum (k + 1)).symm (T.nextNode (E.enum k x) y)
   target_order := E.coherent
   safety := B
+
+/-- The selected next node is the actual ambient immediate child: the
+index-level evolution introduces no extra or fictitious edges. -/
+theorem target_node (B : E.BoringSystem) (k : Nat) (x : Fin (E.width k))
+    (y : E.Child k x) :
+    E.enum (k + 1) ((E.toLevelEvolution B).target k x y) =
+      T.nextNode (E.enum k x) y := by
+  simp [toLevelEvolution]
+
+/-- The completed walk, expressed in the original forest rather than its
+finite level indices. -/
+noncomputable def forestWalk (B : E.BoringSystem) (f : (E.toLevelEvolution B).Maps)
+    (x : Fin (E.width 0)) (k : Nat) : T.Level k :=
+  E.enum k ((E.toLevelEvolution B).walk f x k)
+
+/-- Every step of the completed walk follows the actual ambient child chosen
+by ordered completion. -/
+theorem forestWalk_step (B : E.BoringSystem) (f : (E.toLevelEvolution B).Maps)
+    (x : Fin (E.width 0)) (k : Nat) :
+    E.forestWalk B f x (k + 1) =
+      T.nextNode (E.forestWalk B f x k)
+        ((B k).completedChild (f k) ((E.toLevelEvolution B).walk f x k)) := by
+  change E.enum (k + 1) ((E.enum (k + 1)).symm
+      (T.nextNode (E.enum k ((E.toLevelEvolution B).walk f x k))
+        ((B k).completedChild (f k) ((E.toLevelEvolution B).walk f x k)))) = _
+  exact (E.enum (k + 1)).apply_symm_apply _
+
+/-- Completed paths do not change their tree coordinate. -/
+theorem forestWalk_component (B : E.BoringSystem) (f : (E.toLevelEvolution B).Maps)
+    (x : Fin (E.width 0)) (k : Nat) :
+    (E.forestWalk B f x k).1 = (E.enum 0 x).1 := by
+  induction k with
+  | zero => rfl
+  | succ k ih => rw [E.forestWalk_step]; exact ih
+
+/-- The abstraction includes the classical unconstrained system: all
+partial basic extension maps are boring. Prunedness supplies the safe
+successor at every node. -/
+noncomputable def unrestricted : E.BoringSystem := fun k =>
+  { boring := fun _ => True
+    nonempty := ⟨Prescription.empty, trivial⟩
+    hereditary := by intro f hf keep; trivial
+    safe := fun x _ =>
+      ⟨Classical.choose ((T (E.enum k x).1).has_child (E.enum k x).2.1),
+        Classical.choose_spec ((T (E.enum k x).1).has_child (E.enum k x).2.1)⟩
+    safety := by intro f hf x hx; trivial }
+
+@[simp] theorem unrestricted_boring (k : Nat) (f : E.BasicMap k) :
+    (E.unrestricted k).boring f := trivial
 
 end OrderedForest
 end BoringMilliken

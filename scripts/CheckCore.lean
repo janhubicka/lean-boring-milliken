@@ -8,6 +8,8 @@ import BoringMilliken.Paths
 import BoringMilliken.Examples
 import BoringMilliken.ConditionedCompletion
 import BoringMilliken.SuffixConditioning
+import BoringMilliken.Forest
+import BoringMilliken.LeftStabilization
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -42,3 +44,13 @@ import BoringMilliken.SuffixConditioning
 #print axioms RamseySpace.NeighborhoodProjection.continuous
 #print axioms RamseySpace.NeighborhoodProjection.surjective
 #print axioms RamseySpace.NeighborhoodProjection.topologicalRamseySpace
+#print axioms BoringMilliken.OrderedForest.basicCompletion
+#print axioms BoringMilliken.OrderedForest.toLevelEvolution
+#print axioms BoringMilliken.OrderedForest.target_node
+#print axioms BoringMilliken.OrderedForest.forestWalk_step
+#print axioms BoringMilliken.OrderedForest.forestWalk_component
+#print axioms BoringMilliken.OrderedForest.unrestricted
+#print axioms BoringMilliken.OrderedForest.unrestricted_boring
+#print axioms BoringMilliken.LevelEvolution.emptyMaps_boring
+#print axioms BoringMilliken.LevelEvolution.walk_empty_left
+#print axioms BoringMilliken.LevelEvolution.infinite_constant_left_vector

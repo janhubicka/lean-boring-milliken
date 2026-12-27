@@ -15,8 +15,13 @@ all possible encodings.
 
 Use `Milliken.AmbientTree` (wrapping `RootedTree`), `AmbientTree.levelSet`,
 `AmbientTree.levelSet_finite`, `GeneralTree.StrongSubtree`, `GeneralTree.FiniteApprox`,
-`IntrinsicFiniteApprox`, and the ancestor and boundary APIs. Do not fork
-these definitions. Ordinary unconstrained endpoints include
+`IntrinsicFiniteApprox`, and the ancestor and boundary APIs. For products,
+`Milliken.GeneralTree.StrongVectorSubtree` already packages synchronized
+strong coordinate subtrees and positive dimension, while `FiniteVectorApprox`
+uses realized finite vectors. Reuse these types instead of defining a second
+product geometry. Its vector finite-colouring property is a stated target,
+not a proved vector Milliken theorem. Do not fork these definitions.
+Ordinary unconstrained endpoints include
 `Milliken.GeneralTree.generalProductHL_unconditional`,
 `generalMilliken_unconditional`, and `milliken1979_general_unconditional`.
 The latter colours realized finite approximations (its intrinsic finite
@@ -36,10 +41,15 @@ Milliken library has not yet been rebuilt against this revision.
 
 ## Proof obligations, in order
 
-1. Finish `drafts/Forest.lean`, transport the enumerated `LevelEvolution`
-   to finite products of actual `AmbientTree`s using `levelSet_finite` and
-   coherent lexicographic enumerations. Prove the induced-system laws on
-   cone families, thinned levels, and boring strong product subtrees.
+1. The checked `Forest` bridge assumes coherent enumerations of levels.
+   Construct them from local child orders, and prove the induced-system laws
+   on cone families, thinned levels, and boring strong product subtrees.
+   A possible route is to use the existing `Milliken.GeneralTree.childAlphabetMap`
+   to obtain a finite enumeration of the children, then sort it using the
+   manuscript's already fixed local child order and order the resulting path
+   codes lexicographically. An arbitrary label order must not replace that
+   given order: ordered safety depends on it. Injectivity and coherence still
+   need proofs; this is a proposal, not a verified bridge.
 2. Define long extension maps, boring tuples and strong product subtrees
    using actual child cones, not just embeddings. Connect their induced
    partial basic maps to `Paths`. Prove refinement and dense transfer.

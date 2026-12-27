@@ -6,6 +6,7 @@ command -v lake >/dev/null
 python3 scripts/check_lean_module_graph.py
 python3 scripts/check_project_source_integrity.py
 python3 -m unittest discover -s scripts -p 'test_*.py'
+python3 scripts/check_order_sensitivity.py
 lake build BoringMilliken
 mkdir -p proof-audit
 lake env lean scripts/CheckConditionedExample.lean

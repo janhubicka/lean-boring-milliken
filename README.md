@@ -30,6 +30,11 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   admissible prescriptions, joint completion on free coordinates, and the
   induced ordered-safety system on all lexicographically later nodes.
   A coupled two-node example is checked by the local gate.
+* `Forest`: a bridge to the actual `Milliken.AmbientTree` forest, assuming
+  explicitly given coherent level enumerations; the unrestricted system and
+  the identity of the completed edges are checked.
+* `LeftStabilization`: the single finite-vector infinite-pigeonhole step used
+  in the base-case fusion (not the whole fusion).
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the left-path property. The variables
   have different child types at each node, with no global branching bound.
@@ -39,10 +44,9 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 
-The `drafts/` directory contains an **unverified** adapter to the existing
-ambient-tree geometry. The approximation-system projection theorem is
-checked upstream and imported directly; the concrete neighbourhood lift for
-full boring schemes is not yet formalized.
+The approximation-system projection theorem is checked upstream and imported
+directly. Constructing coherent level enumerations and the concrete
+neighbourhood lift for full boring schemes are not yet formalized.
 
 See [the manuscript crosswalk](docs/manuscript-validation.md) and
 [the roadmap](docs/roadmap.md) for precise verification boundaries.

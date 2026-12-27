@@ -187,5 +187,54 @@
     "blob": "b72aea31f3189f49f94e44b54fe68c2980194d49",
     "status": "relative",
     "marker": "lem:ramsey-projection approximation-system interface"
+  },
+  {
+    "path": "BoringMilliken/Forest.lean",
+    "declaration": "BoringMilliken.OrderedForest.basicCompletion",
+    "blob": "39e0f24e2ef65ce84763b213bb6dfc82b4756c95",
+    "status": "relative",
+    "marker": "actual forest: enumeration assumed"
+  },
+  {
+    "path": "BoringMilliken/Forest.lean",
+    "declaration": "BoringMilliken.OrderedForest.toLevelEvolution",
+    "blob": "39e0f24e2ef65ce84763b213bb6dfc82b4756c95",
+    "status": "relative",
+    "marker": "actual forest: enumeration assumed"
+  },
+  {
+    "path": "BoringMilliken/Forest.lean",
+    "declaration": "BoringMilliken.OrderedForest.target_node",
+    "blob": "39e0f24e2ef65ce84763b213bb6dfc82b4756c95",
+    "status": "relative",
+    "marker": "actual forest: enumeration assumed"
+  },
+  {
+    "path": "BoringMilliken/Forest.lean",
+    "declaration": "BoringMilliken.OrderedForest.forestWalk_step",
+    "blob": "39e0f24e2ef65ce84763b213bb6dfc82b4756c95",
+    "status": "relative",
+    "marker": "actual forest: enumeration assumed"
+  },
+  {
+    "path": "BoringMilliken/Forest.lean",
+    "declaration": "BoringMilliken.OrderedForest.forestWalk_component",
+    "blob": "39e0f24e2ef65ce84763b213bb6dfc82b4756c95",
+    "status": "relative",
+    "marker": "actual forest: enumeration assumed"
+  },
+  {
+    "path": "BoringMilliken/Forest.lean",
+    "declaration": "BoringMilliken.OrderedForest.unrestricted",
+    "blob": "39e0f24e2ef65ce84763b213bb6dfc82b4756c95",
+    "status": "relative",
+    "marker": "actual forest: enumeration assumed"
+  },
+  {
+    "path": "BoringMilliken/LeftStabilization.lean",
+    "declaration": "BoringMilliken.LevelEvolution.infinite_constant_left_vector",
+    "blob": "bb51ed8e6cd79868b9a8bf221f2917e6e35942a9",
+    "status": "partial",
+    "marker": "lem:base-case single left-vector pigeonhole stage"
   }
 ]

@@ -3,7 +3,8 @@
 | Manuscript item | Source | Status and exact boundary |
 | --- | --- | --- |
 | Boring extension system | `OrderedSafety.lean` | Relative: finite lexicographic level indexed by `Fin n`, dependent child types, hereditary and ordered-safe. |
-| Completion | `OrderedSafety.lean`, `Paths.lean` | Relative/partial: basic completion kernel and arbitrary finite paths in an ordered-level representation, including preservation, left-before-domain, and the fact the completed maps remain boring. The actual forest adapter is pending. |
+| Forest and completion | `Forest.lean`, `OrderedSafety.lean`, `Paths.lean` | Relative: the forest adapter uses actual `Milliken.AmbientTree` nodes and edges, assuming coherently enumerated levels. The completion and preservation of paths are checked. Construction of the coherent enumerations remains open. |
+| Lemma `base-case` | `LeftStabilization.lean` | Partial: the finite color-vector pigeonhole step on left paths is checked; the fusion and the dense-map conclusion are not. |
 | Claim `branches` | `Conditioning.lean`, `ConditionedCompletion.lean`, `SuffixConditioning.lean` | Relative: after fixing any admissible earlier prefix, the one-level admissible maps on the later trees form an ordered-safety system, with a direct proof of joint free-coordinate completion. The concrete coherent-tree encoding, branch-diagonalization and coloring remain to be formalized. |
 | At-most-one-right obstruction | `Examples.lean` | Partial: example is ordered-safe, not independent, and cannot have two distinct right choices. The two-level tree counterexample is not yet formalized. |
 | Independence | `Conditioning.lean` | Relative: exact per-level singleton characterization and safe insertion. Full density corollary not proved. |
@@ -18,3 +19,16 @@ identities. The script compares the exact source SHA and direct axiom audit.
 The currently checked production library is imported by `BoringMilliken.lean`;
 `drafts/` is deliberately not imported. The imported Mathlib revision and
 upstream repository pins are recorded in `lake-manifest.json`.
+
+## Order sensitivity
+
+The induction re-labels the original first tree as the last coordinate. It
+must retain the original lexicographic order. For an explicit two-node
+example, take choices `{0,1,2}` on the first node and `{0,1}` on the second,
+with full maps `(0,0)`, `(0,1)`, `(1,0)`, `(2,1)`, and allow their
+restrictions. The forward order has a safe choice: choose `0` for the first
+node; for the second choose `1` when the first is `2`, and `0` otherwise.
+After reversal, no single choice at the second node works for both singleton
+prescriptions `1` and `2` at the first node. The exhaustive check in
+`scripts/check_order_sensitivity.py` verifies this finite example; this is a
+finite computation, not a Lean formalization of the example.
