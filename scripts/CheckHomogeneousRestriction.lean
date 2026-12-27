@@ -1,6 +1,7 @@
 import BoringMilliken.HomogeneousRestriction
 import BoringMilliken.RelabelHasHomogeneous
 import BoringMilliken.PathFamilyTail
+import BoringMilliken.GenericThinPaths
 
 /-! A two-root binary evolution with a coupled initial safety rule. -/
 
@@ -201,5 +202,32 @@ example : RootTuple.HasHomogeneous flippedEvolution flippedDecoder 0
   apply (RootTuple.relabel_hasHomogeneous_iff_anyDecoder E (fun _ _ => Bool)
     (fun _ _ => flippedLabel) D flippedDecoder binary_target_injective 0 base colour 2 true).2
   exact ⟨1, laterMap, laterBoring, laterHomogeneous⟩
+
+theorem binary_edge_injective (k : Nat) :
+    Function.Injective (fun p : Σ x : Fin (E.width k), E.child k x => E.target k p.1 p.2) := by
+  intro ⟨x, a⟩ ⟨y, b⟩ h
+  have hv := congrArg Fin.val h
+  change 2 * x.val + (if a then 1 else 0) = 2 * y.val + (if b then 1 else 0) at hv
+  have hxy : x = y := by
+    apply Fin.ext
+    cases a <;> cases b <;> simp_all <;> omega
+  subst y
+  have hab : a = b := by cases a <;> cases b <;> simp_all
+  subst b
+  rfl
+
+/-- A two-gap retained path with only the first root active lifts through
+the coupled initial level and preserves that root's exact endpoint. -/
+example : ∃ P : E.PathFamily,
+    P.Boring (fun a => a = 0) 4 ∧
+    P.node 0 4 = ((E.gapEvolution D binary_edge_injective (fun _ => 2)).defaultPathFamily).node
+      (0 : Fin (E.width 0)) 2 := by
+  let G := E.gapEvolution D binary_edge_injective (fun _ => 2)
+  let Q := G.defaultPathFamily
+  have hQ : Q.Boring (fun a => a = (0 : Fin (E.width 0))) 2 :=
+    G.defaultPathFamily_boring (fun a => a = (0 : Fin (E.width 0))) 2
+  obtain ⟨P, hP, hp⟩ := E.gapEvolution_lift D binary_edge_injective (fun _ => 2)
+    Q (fun a => a = 0) 2 hQ
+  exact ⟨P, hP, hp 0 rfl⟩
 
 end BoringMilliken.LongGapExample

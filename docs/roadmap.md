@@ -134,9 +134,13 @@ for dependencies that are currently supplied implicitly.
    directions. `CompressedForestBoring` identifies the original and
    compressed boring root tuples at retained levels, matches compressed
    tuple extension with original ancestry, and transports boring-product
-   colourings. The remaining SD-to-DS bridge must transport full homogeneous
-   witnesses to original uncompressed maps and use the failure schedule for
-   the contradiction.
+   colourings. `ThinTailLift` and `CompressedTailLift` lift boring path
+   families from any retained level. `CompressedOriginalHomogeneous`
+   transfers full homogeneous witnesses and proves the failure-schedule
+   contradiction, first conditional on a homogeneous witness in each
+   compressed forest, then deriving that hypothesis from the universal
+   ordered-forest `SD_d` statement. The resulting `SD_d → DS_d` theorem
+   still needs manuscript-fidelity review and a full standard-build replay.
    `GeneralTree.BoundaryCones` provides the
    synchronized strong cone families. These are promising bridges, but their
    dependent modules and the required order/boringness transport have not been

@@ -1,6 +1,7 @@
 import BoringMilliken.ForestThinning
 import BoringMilliken.RootTuples
 import BoringMilliken.PathFamilyTail
+import BoringMilliken.GenericThinPaths
 
 /-! # Sampling actual paths at retained levels
 
@@ -124,49 +125,9 @@ theorem thinPathFamily_lift (jump : Nat → Nat)
     ∀ n, Q.Boring active n → ∃ P : (O.toLevelEvolution B).PathFamily,
       P.Boring active (retainedLevel 0 jump n) ∧
       ∀ a, active a → P.node a (retainedLevel 0 jump n) = Q.node a n := by
-  let E := O.toLevelEvolution B
-  intro n
-  induction n with
-  | zero =>
-      intro hQ
-      let P := E.completedPaths (fun _ => Prescription.empty)
-      refine ⟨P, ?_, ?_⟩
-      · intro k hk
-        change k < 0 at hk
-        omega
-      · intro a ha
-        exact (P.start a).trans (Q.start a).symm
-  | succ n ih =>
-      intro hQ
-      have hQn : Q.Boring active n := by
-        intro k hk
-        exact hQ k (by omega)
-      obtain ⟨P, hP, hp⟩ := ih hQn
-      let s := retainedLevel 0 jump n
-      let F := O.thinEndpointMap B 0 jump n (Q.induced active n)
-      have hF : F.Boring B := (O.thin_boring_iff B 0 jump n _).1 (hQ n (by omega))
-      have hend (a : Fin (O.width 0)) (ha : active a) :
-          F.endpoint (Q.node a n) = some (Q.node a (n + 1)) :=
-        O.thinEndpointMap_induced_selected B jump Q active a ha n
-      have hdom (a : Fin (O.width 0)) (ha : active a) : F.active (P.node a s) := by
-        rw [hp a ha]
-        intro hn
-        rw [hend a ha] at hn
-        cases hn
-      have hcomp : E.compDomain P s active F.active = active := by
-        funext a
-        apply propext
-        constructor
-        · intro h; exact h.1
-        · intro ha; exact ⟨ha, hdom a ha⟩
-      obtain ⟨R, hR, hRend⟩ := E.compose_paths P s (F.paths B) active F.active (jump n) hP hF
-      refine ⟨R, ?_, ?_⟩
-      · rw [← hcomp]
-        exact hR
-      · intro a ha
-        have he := hRend a ⟨ha, hdom a ha⟩
-        rw [hp a ha] at he
-        exact he.trans (F.paths_agree B (Q.node a n) (Q.node a (n + 1)) (hend a ha))
+  intro n hQ
+  exact (O.toLevelEvolution B).gapEvolution_lift (O.parentEdges B)
+    (O.edge_targets_injective B) jump Q active n hQ
 
 /-- Boring root tuples agree on every retained level. -/
 theorem thinRootTuple_boring_iff_original (jump : Nat → Nat) (hj : ∀ n, 0 < jump n)

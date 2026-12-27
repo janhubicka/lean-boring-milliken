@@ -5,7 +5,7 @@ import BoringMilliken.ProductColourTransport
 /-! # Original boring tuples at retained levels
 
 An original root tuple is boring exactly when it is boring in the actual
-compressed forest. The transfer of arbitrary multi-gap witnesses remains open.
+compressed forest. Later modules use this correspondence to lift full maps.
 -/
 
 namespace BoringMilliken

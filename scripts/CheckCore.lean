@@ -4,6 +4,7 @@ import BoringMilliken.RelabelEvolution
 import BoringMilliken.RelabelHasHomogeneous
 import BoringMilliken.CompressedForestHomogeneous
 import BoringMilliken.CompressedForestBoring
+import BoringMilliken.CompressedOriginalHomogeneous
 import BoringMilliken.StableColours
 import BoringMilliken.BoringNodeColours
 import BoringMilliken.HomogeneousRestriction
@@ -503,3 +504,20 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv_root
 #print axioms BoringMilliken.OrderedForest.compressedOriginalProductColour
 #print axioms BoringMilliken.OrderedForest.compressedOriginalProductColour_apply
+
+#print axioms BoringMilliken.LevelEvolution.gapEvolution
+#print axioms BoringMilliken.LevelEvolution.gapEvolution_lift
+#print axioms BoringMilliken.OrderedForest.edge_targets_injective
+#print axioms BoringMilliken.OrderedForest.thinEvolution_eq_gapEvolution
+#print axioms BoringMilliken.retainedLevel_shift
+#print axioms BoringMilliken.retainedLevel_add
+#print axioms BoringMilliken.OrderedForest.thinEvolution_tail
+#print axioms BoringMilliken.OrderedForest.thinEvolution_eq_gapEvolution_tail
+#print axioms BoringMilliken.OrderedForest.thinTail_lift
+#print axioms BoringMilliken.OrderedForest.compressedTail_lift
+#print axioms BoringMilliken.OrderedForest.compressedOriginal_hasHomogeneous
+#print axioms BoringMilliken.OrderedForest.compressedOriginal_productHasHomogeneous
+#print axioms BoringMilliken.OrderedForest.productDense_of_compressed_witnesses
+#print axioms BoringMilliken.ProductSomewhereDenseStatement
+#print axioms BoringMilliken.ProductDenseStatement
+#print axioms BoringMilliken.productSomewhereDense_implies_dense

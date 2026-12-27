@@ -1,0 +1,24 @@
+'BoringMilliken.LevelEvolution.gapEvolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.gapEvolution_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.edge_targets_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinEvolution_eq_gapEvolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.retainedLevel_shift' does not depend on any axioms
+'BoringMilliken.retainedLevel_add' does not depend on any axioms
+'BoringMilliken.OrderedForest.thinEvolution_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinEvolution_eq_gapEvolution_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.thinTail_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedTail_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedOriginal_hasHomogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedOriginal_productHasHomogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.productDense_of_compressed_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.ProductSomewhereDenseStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.ProductDenseStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productSomewhereDense_implies_dense' depends on axioms: [propext, Classical.choice, Quot.sound]

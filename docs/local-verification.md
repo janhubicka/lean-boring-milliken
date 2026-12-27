@@ -153,5 +153,34 @@ binary example also checks a cut at an intermediate level, including the
 boringness of the completed continuation and its endpoint.
 
 These checks use the same reduced-import reconstruction described above.
-Transport of full homogeneous witnesses from compressed to original maps,
-the final SD-to-DS contradiction and a standard full Lake build remain open.
+
+## Full witness lifting and the failure-schedule contradiction
+
+`GenericThinPaths` lifts partial boring families for any parent-decoded
+ordered evolution with injective dependent edge targets. The existing
+forest-specific lifting theorem now reuses this general result. `ThinTail`
+identifies thinning after an arbitrary retained level with the corresponding
+shifted gap evolution. `ThinTailLift` and `CompressedTailLift` then lift
+partial boring path families from that level into the original forest,
+preserving all selected endpoints. The checked coupled binary example lifts
+a two-gap path with only one root active.
+
+`CompressedOriginalHomogeneous` lifts full homogeneous witnesses for root
+tuples and for actual boring products, retaining the original base and color.
+It also combines that lifting with `productFailureSchedule_of_notDense`:
+the dense conclusion follows if every retained-level compression has a full
+homogeneous product witness from a strictly later source level. The module
+defines universal somewhere-dense and dense statements over the actual
+ordered-forest interface and proves `productSomewhereDense_implies_dense`:
+the universal somewhere-dense hypothesis supplies those compressed witnesses.
+This is the Lean interface's formulation of the manuscript's `SD_d → DS_d`;
+its precise manuscript correspondence still needs independent review.
+
+All 16 new exported declarations were locally kernel checked against the
+reconstructed pinned sources and passed the transitive axiom whitelist; see
+`docs/local-compressed-witness-axioms.txt`. The 23 earlier original/compressed
+declarations were rechecked after the generic lifting refactor. The 331-entry
+manuscript crosswalk was checked using those fresh reports together with the
+earlier checkpoint's reports; this is not a new whole-project axiom audit.
+The reduced-import facade limitation above still applies, and the standard
+full Lake build of this snapshot remains open.

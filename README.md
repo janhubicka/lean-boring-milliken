@@ -19,7 +19,10 @@ bash scripts/audit_all_axioms_local.sh
 The local gate checks dependency pins and source hygiene, module reachability,
 a full build of the exported library, all manuscript-linked declaration names
 and source blobs, and each transitive `#print axioms` result. Only `propext`,
-`Classical.choice` and `Quot.sound` are accepted.
+`Classical.choice` and `Quot.sound` are accepted. For the latest compression
+and witness-lifting additions, local replay used reduced-import Mathlib
+facades; a standard full Lake build of the current snapshot remains to be run.
+See `docs/local-verification.md` for the precise boundary.
 
 ## Reusable interfaces
 
@@ -93,8 +96,9 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   descendants on the next retained level. Its boringness is the original
   long-map boringness, and its safe completion depends only on earlier
   prescribed paths. Its unique-parent interface permits repeated thinning.
-  The construction does not yet package the retained levels as ambient trees
-  or transfer the colorings and witnesses required for `SD → DS`.
+  `CompressedForest` packages the retained levels as actual ambient trees.
+  `GenericThinPaths` also supports arbitrary ordered evolutions with unique
+  dependent edge names.
 * `HLDiagonal`: a strictly increasing schedule dominates finite families of
   failure bounds, and a finite-color/cofinal-witness lemma supplies one color
   at every level under downward closure.
@@ -107,15 +111,22 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 * `ProductFailureSchedule`: if the dense homogeneous conclusion fails, the
   finite sets of boring products yield a strictly increasing schedule starting
   at zero on which no later-level homogeneous map exists above an earlier
-  scheduled base. Transporting a witness from the compressed forest remains.
+  scheduled base.
+* `ThinTailLift`, `CompressedTailLift`, and `CompressedOriginalHomogeneous`:
+  lift boring paths from an arbitrary retained level, transport full
+  homogeneous witnesses to the original forest with the same base and color,
+  and combine product-witness transport with the failure schedule. The last
+  step gives `productSomewhereDense_implies_dense`, for the stated universal
+  ordered-forest versions of `SD` and `DS`. The precise correspondence with
+  the manuscript and a full standard-build replay still require review.
 * `RelabelEvolution` and `RootPrefix`: relabel every edge of an ordered-level
   evolution through node-dependent equivalences without changing its node
   indices. Whole boring path families, boring root tuples, their images, and
   homogeneous-map witnesses are preserved and reflected; parent decoding
   across consecutive gaps factors through the intermediate level. Default
   paths form a jointly boring map, and their image of a boring tuple remains
-  boring and extends the original tuple. The actual
-  compressed forest still needs to be identified with such a relabeling.
+  boring and extends the original tuple. `CompressedForestHomogeneous`
+  identifies the actual compressed forest with this relabeling.
 * `RootTuples` and `ForestTuples`: jointly boring root-to-level paths,
   coordinatewise extension, and homogeneity for colorings defined on boring
   tuples. For a boring partial path map containing a tuple in its domain,
@@ -129,8 +140,8 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   image is represented by its actual root-indexed paths.
   `ProductColourTransport` identifies actual boring level products with
   boring root tuples, transports colorings bijectively, and identifies
-  coordinatewise product extension with root-tuple extension. Transporting
-  witnesses through compression remains work.
+  coordinatewise product extension with root-tuple extension. Full witness
+  transport through compression is in `CompressedOriginalHomogeneous`.
 * `RequirementFusion`: a generic protected fusion meets finitely many
   hereditary, locally refinable requirements at each stage, assuming fusion
   completeness. Upstream `Finitization.fusionComplete_of_isMetricallyClosed`

@@ -2193,43 +2193,127 @@
   {
     "path": "BoringMilliken/ThinPaths.lean",
     "declaration": "BoringMilliken.OrderedForest.thinPathFamily_boring",
-    "blob": "769780bf67ada8ed2606be1ca1fb72fc544f899b",
+    "blob": "bc3efbe7c13e1d3126c6f729e9ba968050a10561",
     "status": "partial",
     "marker": "SD-to-DS sampling original boring paths"
   },
   {
     "path": "BoringMilliken/ThinPaths.lean",
     "declaration": "BoringMilliken.OrderedForest.thinPathFamily_lift",
-    "blob": "769780bf67ada8ed2606be1ca1fb72fc544f899b",
+    "blob": "bc3efbe7c13e1d3126c6f729e9ba968050a10561",
     "status": "partial",
     "marker": "SD-to-DS lifting thinned boring paths"
   },
   {
     "path": "BoringMilliken/CompressedForestBoring.lean",
     "declaration": "BoringMilliken.OrderedForest.compressedRootTuple_boring_iff_original",
-    "blob": "64f39f9f25e86c16e40aa7b7777afe84a0b70c0e",
+    "blob": "00678b0b33b51211edf6c364f663c2f97e988564",
     "status": "partial",
     "marker": "SD-to-DS compressed and original boring root tuples"
   },
   {
     "path": "BoringMilliken/CompressedForestBoring.lean",
     "declaration": "BoringMilliken.OrderedForest.compressedRootTuple_extends_iff_original_ancestor",
-    "blob": "64f39f9f25e86c16e40aa7b7777afe84a0b70c0e",
+    "blob": "00678b0b33b51211edf6c364f663c2f97e988564",
     "status": "partial",
     "marker": "SD-to-DS compressed extension and original ancestry"
   },
   {
     "path": "BoringMilliken/CompressedForestBoring.lean",
     "declaration": "BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv",
-    "blob": "64f39f9f25e86c16e40aa7b7777afe84a0b70c0e",
+    "blob": "00678b0b33b51211edf6c364f663c2f97e988564",
     "status": "partial",
     "marker": "SD-to-DS original and compressed boring products"
   },
   {
     "path": "BoringMilliken/CompressedForestBoring.lean",
     "declaration": "BoringMilliken.OrderedForest.compressedOriginalProductColour_apply",
-    "blob": "64f39f9f25e86c16e40aa7b7777afe84a0b70c0e",
+    "blob": "00678b0b33b51211edf6c364f663c2f97e988564",
     "status": "partial",
     "marker": "SD-to-DS original colouring on compressed products"
+  },
+  {
+    "path": "BoringMilliken/GenericThinPaths.lean",
+    "declaration": "BoringMilliken.LevelEvolution.gapEvolution_lift",
+    "blob": "9469ee223a2dc935d909f90c88a42923554c776f",
+    "status": "partial",
+    "marker": "SD-to-DS generic gap-path lifting"
+  },
+  {
+    "path": "BoringMilliken/ThinTail.lean",
+    "declaration": "BoringMilliken.retainedLevel_shift",
+    "blob": "4fd1db704b347ef4757703c632699d177c6f00f3",
+    "status": "partial",
+    "marker": "SD-to-DS retained-level tail shift"
+  },
+  {
+    "path": "BoringMilliken/ThinTail.lean",
+    "declaration": "BoringMilliken.OrderedForest.thinEvolution_tail",
+    "blob": "4fd1db704b347ef4757703c632699d177c6f00f3",
+    "status": "partial",
+    "marker": "SD-to-DS shifted retained evolution"
+  },
+  {
+    "path": "BoringMilliken/ThinTail.lean",
+    "declaration": "BoringMilliken.OrderedForest.thinEvolution_eq_gapEvolution_tail",
+    "blob": "4fd1db704b347ef4757703c632699d177c6f00f3",
+    "status": "partial",
+    "marker": "SD-to-DS gap evolution at an arbitrary original level"
+  },
+  {
+    "path": "BoringMilliken/ThinTailLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.thinTail_lift",
+    "blob": "8de4254458ce96247552070718f44028146d66cf",
+    "status": "partial",
+    "marker": "SD-to-DS lifting retained-level tail paths"
+  },
+  {
+    "path": "BoringMilliken/CompressedTailLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedTail_lift",
+    "blob": "52603cad050b223a3a068ba7ca306802f1072923",
+    "status": "partial",
+    "marker": "SD-to-DS lifting compressed forest paths"
+  },
+  {
+    "path": "BoringMilliken/CompressedOriginalHomogeneous.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedOriginal_hasHomogeneous",
+    "blob": "c7afc2188318bbbe979414ffc6e8d8c8247dbd12",
+    "status": "partial",
+    "marker": "SD-to-DS root-tuple homogeneous map transfer"
+  },
+  {
+    "path": "BoringMilliken/CompressedOriginalHomogeneous.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedOriginal_productHasHomogeneous",
+    "blob": "c7afc2188318bbbe979414ffc6e8d8c8247dbd12",
+    "status": "partial",
+    "marker": "SD-to-DS product homogeneous map transfer"
+  },
+  {
+    "path": "BoringMilliken/CompressedOriginalHomogeneous.lean",
+    "declaration": "BoringMilliken.OrderedForest.productDense_of_compressed_witnesses",
+    "blob": "c7afc2188318bbbe979414ffc6e8d8c8247dbd12",
+    "status": "partial",
+    "marker": "SD-to-DS conditional failure-schedule contradiction"
+  },
+  {
+    "path": "BoringMilliken/CompressedOriginalHomogeneous.lean",
+    "declaration": "BoringMilliken.ProductSomewhereDenseStatement",
+    "blob": "c7afc2188318bbbe979414ffc6e8d8c8247dbd12",
+    "status": "partial",
+    "marker": "SD-to-DS universal somewhere-dense statement"
+  },
+  {
+    "path": "BoringMilliken/CompressedOriginalHomogeneous.lean",
+    "declaration": "BoringMilliken.ProductDenseStatement",
+    "blob": "c7afc2188318bbbe979414ffc6e8d8c8247dbd12",
+    "status": "partial",
+    "marker": "SD-to-DS universal dense statement"
+  },
+  {
+    "path": "BoringMilliken/CompressedOriginalHomogeneous.lean",
+    "declaration": "BoringMilliken.productSomewhereDense_implies_dense",
+    "blob": "c7afc2188318bbbe979414ffc6e8d8c8247dbd12",
+    "status": "partial",
+    "marker": "SD-to-DS ordered-forest implication"
   }
 ]
