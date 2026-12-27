@@ -236,3 +236,40 @@
 'BoringMilliken.RequirementPlan.step_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.RequirementPlan.sequence_isFusion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.RequirementPlan.fuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple' does not depend on any axioms
+'BoringMilliken.LevelEvolution.RootTuple.Boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.exists_boring_rootTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.tail' does not depend on any axioms
+'BoringMilliken.LevelEvolution.ParentEdges.root_segment' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.Extends' does not depend on any axioms
+'BoringMilliken.LevelEvolution.RootTuple.boring_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.boring_image_of_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.boring_image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BoringRootTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.image_extends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.Homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.RootTupleFollowsComponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boring_rootTuple_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootTupleEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootTuple_boring_iff_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.ProductLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productToRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productToRoot_follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootToProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootToProduct_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootToProduct_productToRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productToRoot_rootToProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productRootEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.product_boring_iff_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.boring_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootTuple_endpoint_image_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootTuple_endpoint_image_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.rootTuple_endpoint_image_components' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

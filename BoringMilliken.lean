@@ -24,6 +24,8 @@ import BoringMilliken.LongGapSafety
 import BoringMilliken.ForestThinning
 import BoringMilliken.RequirementFusion
 import BoringMilliken.ForestEndpoints
+import BoringMilliken.RootTuples
+import BoringMilliken.ForestTuples
 import BoringMilliken.ForestBoundaryGap
 import BoringMilliken.StrongBoundary
 import BoringMilliken.StrongSuccessors

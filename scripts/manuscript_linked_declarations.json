@@ -873,5 +873,222 @@
     "blob": "e7c3c12db69711ec01fc85916474e6d82b3a2c91",
     "status": "partial",
     "marker": "claim:stabilize generic protected fusion"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.Boring",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.exists_boring_rootTuple",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.tail",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.root_segment",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.Extends",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.boring_prefix",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.boring_image_of_active",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.boring_image",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.boring_image_iff",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BoringRootTuple",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.image",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.image_extends",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/RootTuples.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.Homogeneous",
+    "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+    "status": "partial",
+    "marker": "boring tuples, extension and homogeneous maps"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.RootTupleFollowsComponents",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.boring_rootTuple_components",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootTupleEndpoint",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootTuple_boring_iff_endpoint",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.Forest.ProductLevel",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootIndexEquiv",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.productToRoot",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.productToRoot_follows",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootToProduct",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootToProduct_spec",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootToProduct_productToRoot",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.productToRoot_rootToProduct",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.productRootEquiv",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.product_boring_iff_endpoint",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "actual product tuple and root endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootTuple_endpoint_image_spec",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "boring tuple images under actual endpoint maps"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootTuple_endpoint_image_boring_iff",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "boring tuple images under actual endpoint maps"
+  },
+  {
+    "path": "BoringMilliken/ForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootTuple_endpoint_image_components",
+    "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+    "status": "relative",
+    "marker": "boring tuple images under actual endpoint maps"
   }
 ]

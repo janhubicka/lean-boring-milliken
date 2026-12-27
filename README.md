@@ -81,6 +81,16 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 * `HLDiagonal`: a strictly increasing schedule dominates finite families of
   failure bounds, and a finite-color/cofinal-witness lemma supplies one color
   at every level under downward closure.
+* `RootTuples` and `ForestTuples`: jointly boring root-to-level paths,
+  coordinatewise extension, and homogeneity for colorings defined on boring
+  tuples. For a boring partial path map containing a tuple in its domain,
+  the image is boring exactly when the original tuple is boring. A
+  synchronized product of actual ambient-tree levels is identified with
+  the component-preserving root-indexed tuples, and its boringness with
+  the actual root-to-endpoint map. An actual boring partial endpoint map
+  preserves and reflects root-tuple boringness on its domain, and the path
+  images are its actual endpoints. Transporting homogeneous colorings
+  through compression remains work.
 * `RequirementFusion`: a generic protected fusion meets finitely many
   hereditary, locally refinable requirements at each stage, assuming fusion
   completeness. Upstream `Finitization.fusionComplete_of_isMetricallyClosed`

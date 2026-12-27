@@ -90,6 +90,15 @@ for dependencies that are currently supplied implicitly.
    predicate. The compressed level system has unique parents and can be
    thinned again. Packaging it as actual rooted cone trees and transporting
    colorings and homogeneous-map witnesses are still needed for `SD → DS`.
+   `RootTuples` defines jointly boring tuples, their prefix relation, and
+   homogeneity over a boring base. It proves that a boring partial path map
+   preserves and reflects tuple boringness on its domain. `ForestTuples`
+   identifies actual level products with the root-indexed representation and
+   identifies its boringness with the corresponding actual endpoint map. It
+   also applies the partial-path theorem to actual forest endpoint maps.
+   Assemble those statements across the zero-shifted and unshifted evolution
+   indices, then use the compressed-tree equivalence to transport colorings
+   and witnesses.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
    at selected source levels of a strong subtree into a fresh `AmbientTree`,
    and `CompressedSourceRank` identifies its ranks with the selected source

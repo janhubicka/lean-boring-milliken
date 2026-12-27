@@ -1,3 +1,4 @@
+import BoringMilliken.RootTuples
 import BoringMilliken.LongGapSafety
 
 namespace BoringMilliken.LongGapExample
@@ -117,5 +118,65 @@ theorem gap_rejects_incompatible_paths : ¬ (D.gapOrderedSafety 2 edge_injective
   rcases hb with h | h
   · exact h hi0
   · exact h hi1
+
+/-- Both individual endpoints exist, but their simultaneous root map violates
+the coupled safety rule. -/
+def incompatibleTuple : E.RootTuple 1 := fun a => if a = 0 then 1 else 2
+
+theorem incompatible_tuple_not_boring : ¬ incompatibleTuple.Boring := by
+  intro ⟨P, hp, hb⟩
+  have hp0 : P.node 0 1 = 1 := by simpa [incompatibleTuple] using hp 0
+  have hp1 : P.node 1 1 = 2 := by simpa [incompatibleTuple] using hp 1
+  have hc0 : P.child 0 0 = true := by
+    have hs := P.step 0 0
+    rw [P.start, hp0] at hs
+    cases hc : P.child 0 0 <;> simp [E, hc] at hs ⊢
+  have hc1 : P.child 1 0 = false := by
+    have hs := P.step 1 0
+    rw [P.start, hp1] at hs
+    cases hc : P.child 1 0 <;> simp [E, hc] at hs ⊢
+  have hi0 := P.induced_selected (fun _ => True) 0 trivial 0
+  have hi1 := P.induced_selected (fun _ => True) 1 trivial 0
+  rw [P.start, hc0] at hi0
+  rw [P.start, hc1] at hi1
+  have h := hb 0 (by decide)
+  change P.induced (fun _ => True) 0 0 ≠ some true ∨
+    P.induced (fun _ => True) 0 1 ≠ some false at h
+  exact h.elim (fun h0 => h0 hi0) (fun h1 => h1 hi1)
+
+example : ∃ x : E.RootTuple 1, x.Boring := E.exists_boring_rootTuple 1
+
+/-- A partial extension defined on exactly the two tuple nodes. -/
+def tupleDomain (z : Fin (E.width 1)) : Prop := z = 1 ∨ z = 2
+
+noncomputable def laterPaths : (E.tail 1).PathFamily :=
+  (E.tail 1).completedPaths (fun _ => Prescription.empty)
+
+theorem laterPaths_boring : laterPaths.Boring tupleDomain 1 := by
+  intro k hk
+  have hk0 : k = 0 := by omega
+  subst k
+  trivial
+
+theorem tuple_in_domain (a : Fin (E.width 0)) : tupleDomain (incompatibleTuple a) := by
+  have hc : a.val = 0 ∨ a.val = 1 := by
+    have ha := a.isLt
+    change a.val < 2 at ha
+    omega
+  rcases hc with h0 | h1
+  · have he : a = 0 := by apply Fin.ext; change a.val = 0; exact h0
+    subst a
+    simp [tupleDomain, incompatibleTuple]
+  · have he : a = 1 := by apply Fin.ext; change a.val = 1; exact h1
+    subst a
+    simp [tupleDomain, incompatibleTuple]
+
+/-- A boring partial map cannot repair the incompatible root tuple. -/
+theorem partial_extension_reflects_nonboring :
+    ¬ LevelEvolution.RootTuple.Boring E (fun a => laterPaths.node (incompatibleTuple a) 1) := by
+  intro h
+  have iff := LevelEvolution.RootTuple.boring_image_iff E D incompatibleTuple laterPaths tupleDomain
+    laterPaths_boring tuple_in_domain
+  exact incompatible_tuple_not_boring (iff.mp h)
 
 end BoringMilliken.LongGapExample

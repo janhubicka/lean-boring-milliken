@@ -5,15 +5,16 @@ cache. No GitHub-hosted runner was used. `bash scripts/audit_all_axioms_local.sh
 completed successfully for the exported library at this checkpoint.
 
 The gate checks dependency pins and source hygiene, local module reachability,
-the exported library build, 125 exact manuscript-linked source/declaration
-references and 202 designated transitive axiom reports. The reports contained
+the exported library build, 156 exact manuscript-linked source/declaration
+references and 233 designated transitive axiom reports. The reports contained
 only the permitted standard axioms (`propext`, `Classical.choice`, and
 `Quot.sound`). It also ran 13 Python parser tests, the exhaustive two-node
 order-sensitivity computation, coupled finite conditioning examples including
 an interleaved non-contiguous sublevel and its ordered finite-set enumeration,
 a coupled system relabelled through child equivalences, a prefix-dependent long-map and
 partial-composition example, a binary endpoint reconstruction, a two-level
-coupled long-gap rejection example, a protected fusion of Boolean sequences, and
+coupled long-gap rejection example, a coupled nonboring root tuple whose
+partial extension remains nonboring, a protected fusion of Boolean sequences, and
 the approximation-projection identity example in the Ramsey-space library.
 
 The forest adapter imports the original `Milliken.AmbientTree` and preserves
@@ -34,6 +35,14 @@ exact long-map boringness, including prefix-dependent safe paths. The retained
 level system has unique parents and can be thinned again. Generic finite-stage
 protected fusion and finite-bound diagonalization are checked, but their
 tree-specific stabilization and the full `SD → DS` transfer are not.
+Root tuples are represented by jointly boring paths from all original roots;
+their coordinatewise prefixes and images under boring partial long maps have
+the manuscript's expected boringness behavior. The actual forest level
+product is in bijection with component-preserving root tuples, and this
+predicate agrees with the actual root-to-endpoint map. An actual boring
+partial endpoint map preserves and reflects tuple boringness when the tuple
+lies in its domain. Transport of colorings and witnesses through compression
+remains pending.
 The newer
 `lean-ramsey-space-todorcevic` revision is pinned at the top level and is
 newer than the revision in the Milliken repository. Only the imported tree

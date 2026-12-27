@@ -1,3 +1,5 @@
+import BoringMilliken.ForestTuples
+import BoringMilliken.RootTuples
 import BoringMilliken.RequirementFusion
 import BoringMilliken.HLDiagonal
 import BoringMilliken.ForestThinning
@@ -232,3 +234,34 @@ import BoringMilliken.StrongSuccessors
 #print axioms BoringMilliken.RequirementPlan.step_holds
 #print axioms BoringMilliken.RequirementPlan.sequence_isFusion
 #print axioms BoringMilliken.RequirementPlan.fuse
+#print axioms BoringMilliken.LevelEvolution.RootTuple
+#print axioms BoringMilliken.LevelEvolution.RootTuple.Boring
+#print axioms BoringMilliken.LevelEvolution.exists_boring_rootTuple
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.tail
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.root_segment
+#print axioms BoringMilliken.LevelEvolution.RootTuple.Extends
+#print axioms BoringMilliken.LevelEvolution.RootTuple.boring_prefix
+#print axioms BoringMilliken.LevelEvolution.RootTuple.boring_image_of_active
+#print axioms BoringMilliken.LevelEvolution.RootTuple.boring_image_iff
+#print axioms BoringMilliken.LevelEvolution.BoringRootTuple
+#print axioms BoringMilliken.LevelEvolution.RootTuple.image
+#print axioms BoringMilliken.LevelEvolution.RootTuple.image_extends
+#print axioms BoringMilliken.LevelEvolution.RootTuple.Homogeneous
+#print axioms BoringMilliken.OrderedForest.RootTupleFollowsComponents
+#print axioms BoringMilliken.OrderedForest.boring_rootTuple_components
+#print axioms BoringMilliken.OrderedForest.rootTupleEndpoint
+#print axioms BoringMilliken.OrderedForest.rootTuple_boring_iff_endpoint
+#print axioms BoringMilliken.Forest.ProductLevel
+#print axioms BoringMilliken.OrderedForest.rootIndexEquiv
+#print axioms BoringMilliken.OrderedForest.productToRoot
+#print axioms BoringMilliken.OrderedForest.productToRoot_follows
+#print axioms BoringMilliken.OrderedForest.rootToProduct
+#print axioms BoringMilliken.OrderedForest.rootToProduct_spec
+#print axioms BoringMilliken.OrderedForest.rootToProduct_productToRoot
+#print axioms BoringMilliken.OrderedForest.productToRoot_rootToProduct
+#print axioms BoringMilliken.OrderedForest.productRootEquiv
+#print axioms BoringMilliken.OrderedForest.product_boring_iff_endpoint
+#print axioms BoringMilliken.LevelEvolution.RootTuple.boring_image
+#print axioms BoringMilliken.OrderedForest.rootTuple_endpoint_image_spec
+#print axioms BoringMilliken.OrderedForest.rootTuple_endpoint_image_boring_iff
+#print axioms BoringMilliken.OrderedForest.rootTuple_endpoint_image_components
