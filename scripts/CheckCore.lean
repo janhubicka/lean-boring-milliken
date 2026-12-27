@@ -14,6 +14,7 @@ import BoringMilliken.ProductColourTransport
 import BoringMilliken.ProductHomogeneousRestriction
 import BoringMilliken.ProductFailureSchedule
 import BoringMilliken.ForestBase
+import BoringMilliken.NestedLevelFusion
 import BoringMilliken.SafeInduced
 import BoringMilliken.ProductAssembly
 import BoringMilliken.MonotoneSafety
@@ -538,3 +539,16 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.LevelEvolution.one_dimensional_somewhereDense_of_defaultStep
 #print axioms BoringMilliken.OrderedForest.singleton_width_zero
 #print axioms BoringMilliken.OrderedForest.oneDimensional_product_somewhereDense_of_defaultStep
+
+#print axioms BoringMilliken.NestedLevelFusion.infinite_fiber_within
+#print axioms BoringMilliken.NestedLevelFusion.exists_refinement
+#print axioms BoringMilliken.NestedLevelFusion.State
+#print axioms BoringMilliken.NestedLevelFusion.nextState
+#print axioms BoringMilliken.NestedLevelFusion.nextState_spec
+#print axioms BoringMilliken.NestedLevelFusion.sequence
+#print axioms BoringMilliken.NestedLevelFusion.sequence_future_subset
+#print axioms BoringMilliken.NestedLevelFusion.exists_nested_levels
+#print axioms BoringMilliken.LevelEvolution.defaultPath_add
+#print axioms BoringMilliken.LevelEvolution.defaultLevelVector
+#print axioms BoringMilliken.LevelEvolution.defaultVector_preserves_color
+#print axioms BoringMilliken.LevelEvolution.exists_default_vector_levels

@@ -211,3 +211,23 @@ reconstruction and separately checked for transitive axioms in
 was checked using these new reports alongside the prior checkpoint reports,
 not a fresh whole-project audit. The standard complete Lake build is still
 pending, as explained above.
+
+## Nested default-path level selection
+
+`NestedLevelFusion` strengthens the earlier single pigeonhole step: it
+refines any infinite level reservoir to an infinite fiber, recursively
+chooses strictly increasing levels, and keeps each finite-valued vector
+constant on all later choices. Applied to the actual default paths of a
+level evolution, it simultaneously stabilizes the root vector and the
+vectors from all nodes immediately above each selected level. The module
+also proves that default paths compose and that equality of two such vectors
+preserves each endpoint's colour along the intervening default path.
+
+This selects the levels; it does not yet package the selected default paths
+as a boring strong subtree or prove witness transfer from that subtree.
+All 12 new declarations were replayed with the same reduced-import
+pinned-source reconstruction and checked for transitive axioms in
+`docs/local-nested-level-axioms.txt`. The 344-entry manuscript crosswalk
+combines these new reports with prior checkpoint reports; this is not a
+fresh whole-project audit. The standard complete Lake build of the current
+snapshot remains pending.

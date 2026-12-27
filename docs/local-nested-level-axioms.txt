@@ -1,0 +1,12 @@
+'BoringMilliken.NestedLevelFusion.infinite_fiber_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.NestedLevelFusion.exists_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.NestedLevelFusion.State' does not depend on any axioms
+'BoringMilliken.NestedLevelFusion.nextState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.NestedLevelFusion.nextState_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.NestedLevelFusion.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.NestedLevelFusion.sequence_future_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.NestedLevelFusion.exists_nested_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.defaultPath_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.defaultLevelVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.defaultVector_preserves_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.exists_default_vector_levels' depends on axioms: [propext, Classical.choice, Quot.sound]

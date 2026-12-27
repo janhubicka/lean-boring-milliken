@@ -2371,5 +2371,40 @@
     "blob": "ec23cdebcd5198323dd97e7a41165eacf04a375f",
     "status": "partial",
     "marker": "base case actual forest product somewhere dense under default successor stability"
+  },
+  {
+    "path": "BoringMilliken/NestedLevelFusion.lean",
+    "declaration": "BoringMilliken.NestedLevelFusion.infinite_fiber_within",
+    "blob": "0f1b663128a34b5ae2dba737b782070292f15489",
+    "status": "partial",
+    "marker": "base case finite-color pigeonhole on any infinite reservoir"
+  },
+  {
+    "path": "BoringMilliken/NestedLevelFusion.lean",
+    "declaration": "BoringMilliken.NestedLevelFusion.exists_nested_levels",
+    "blob": "0f1b663128a34b5ae2dba737b782070292f15489",
+    "status": "partial",
+    "marker": "base case nested finite-vector level fusion"
+  },
+  {
+    "path": "BoringMilliken/NestedLevelFusion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultPath_add",
+    "blob": "0f1b663128a34b5ae2dba737b782070292f15489",
+    "status": "partial",
+    "marker": "base case default paths compose"
+  },
+  {
+    "path": "BoringMilliken/NestedLevelFusion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultVector_preserves_color",
+    "blob": "0f1b663128a34b5ae2dba737b782070292f15489",
+    "status": "partial",
+    "marker": "base case stabilized vectors preserve default-path colors"
+  },
+  {
+    "path": "BoringMilliken/NestedLevelFusion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.exists_default_vector_levels",
+    "blob": "0f1b663128a34b5ae2dba737b782070292f15489",
+    "status": "partial",
+    "marker": "base case increasing levels stabilize all default vectors"
   }
 ]

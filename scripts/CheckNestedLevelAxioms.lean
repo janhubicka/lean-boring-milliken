@@ -1,0 +1,14 @@
+import BoringMilliken.NestedLevelFusion
+
+#print axioms BoringMilliken.NestedLevelFusion.infinite_fiber_within
+#print axioms BoringMilliken.NestedLevelFusion.exists_refinement
+#print axioms BoringMilliken.NestedLevelFusion.State
+#print axioms BoringMilliken.NestedLevelFusion.nextState
+#print axioms BoringMilliken.NestedLevelFusion.nextState_spec
+#print axioms BoringMilliken.NestedLevelFusion.sequence
+#print axioms BoringMilliken.NestedLevelFusion.sequence_future_subset
+#print axioms BoringMilliken.NestedLevelFusion.exists_nested_levels
+#print axioms BoringMilliken.LevelEvolution.defaultPath_add
+#print axioms BoringMilliken.LevelEvolution.defaultLevelVector
+#print axioms BoringMilliken.LevelEvolution.defaultVector_preserves_color
+#print axioms BoringMilliken.LevelEvolution.exists_default_vector_levels

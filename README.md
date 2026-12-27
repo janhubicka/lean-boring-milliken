@@ -52,8 +52,11 @@ See `docs/local-verification.md` for the precise boundary.
   any root permutation independently of the product-coordinate order.
 * `LevelEnumeration`: a reusable construction of coherent enumerations from
   any sequence of finite ordered child sets with unique parents.
-* `LeftStabilization`: the single finite-vector infinite-pigeonhole step used
-  in the base-case fusion (not the whole fusion).
+* `LeftStabilization` and `NestedLevelFusion`: finite-vector pigeonhole on
+  any infinite set, nested infinite reservoirs and increasing levels. The
+  chosen levels stabilize the default-path colour vectors for the roots and
+  for every node immediately above each retained level. Packaging these
+  levels into the manuscript's boring strong subtree remains work.
 * `StableColours`: for any finite coloring of a preorder, every point has
   an extension above which the set of reachable colors remains constant.
   `BoringNodeColours` instantiates this on actual boring nodes of a
