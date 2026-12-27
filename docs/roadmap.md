@@ -128,8 +128,12 @@ for dependencies that are currently supplied implicitly.
    `identityStrongSubtree (T i)` using `retainedLevel 0 jump` as the selection;
    positive jumps prove strictness and its initial value is zero. Then identify
    its compressed level nodes and local successor orders with `thinEvolution`,
-   and transfer the boring predicates, colorings and witnesses. This proposed
-   bridge has not been checked here. `GeneralTree.BoundaryCones` provides the
+   and transfer the boring predicates, colorings and witnesses.
+   `ParentDecoderUniqueness` proves that decoders coincide whenever the edge
+   targets are injective, so an actual forest decoder and a transported decoder
+   can be identified once both have been constructed for the same evolution.
+   The proposed forest bridge itself has not been checked here.
+   `GeneralTree.BoundaryCones` provides the
    synchronized strong cone families. These are promising bridges, but their
    dependent modules and the required order/boringness transport have not been
    locally replayed here; earlier comments in `CompressedSourceFrame` predate

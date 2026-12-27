@@ -2140,5 +2140,12 @@
     "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
     "status": "relative",
     "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ParentDecoderUniqueness.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.eq_of_edges_injective",
+    "blob": "9f21cef591c0c12656f0563dc96fd2dd6bdedc5b",
+    "status": "partial",
+    "marker": "SD-to-DS decoder uniqueness (local auxiliary result)"
   }
 ]

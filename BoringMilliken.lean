@@ -28,6 +28,7 @@ import BoringMilliken.ForestLongMaps
 import BoringMilliken.GapTransport
 import BoringMilliken.BoundaryGap
 import BoringMilliken.EndpointPaths
+import BoringMilliken.ParentDecoderUniqueness
 import BoringMilliken.LongGapSafety
 import BoringMilliken.ForestThinning
 import BoringMilliken.RequirementFusion

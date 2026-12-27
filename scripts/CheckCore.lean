@@ -41,6 +41,7 @@ import BoringMilliken.LongMaps
 import BoringMilliken.ForestLongMaps
 import BoringMilliken.GapTransport
 import BoringMilliken.EndpointPaths
+import BoringMilliken.ParentDecoderUniqueness
 import BoringMilliken.ForestEndpoints
 import BoringMilliken.PathComposition
 import BoringMilliken.ForestComposition
@@ -129,6 +130,8 @@ import BoringMilliken.StrongSuccessors
 #print axioms BoringMilliken.LevelEvolution.gapSafety_path_iff
 #print axioms BoringMilliken.LevelEvolution.induced_gap_exists
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.parent_target
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.eq_of_child_target_injective
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.eq_of_edges_injective
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.root_node
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.node_eq_of_end
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.induced_eq_of_endpoints

@@ -1,0 +1,2 @@
+'BoringMilliken.LevelEvolution.ParentEdges.eq_of_child_target_injective' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.eq_of_edges_injective' depends on axioms: [propext, Quot.sound]

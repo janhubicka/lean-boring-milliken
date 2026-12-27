@@ -82,3 +82,20 @@ theorems with boring extensions is claimed as kernel checked.
 
 Mathlib warns that some imports are designed for the module system. The
 current source is accepted by the pinned toolchain.
+
+## Parent-decoder uniqueness
+
+After the full checkpoint above, `ParentDecoderUniqueness.lean` was checked
+locally with the same Lean toolchain and the repository's actual `OrderedSafety`,
+`Paths`, `LongMaps`, and `EndpointPaths` sources, compiled from scratch. It
+proves that a parent-and-child decoder is unique when children at a fixed parent
+have distinct targets; the second formulation uses injectivity on the dependent
+sum of all child edges, as supplied by the forest interfaces. Both declarations
+were separately checked for transitive axioms by
+`bash scripts/check_parent_decoder_local.sh`; see
+`docs/local-parent-decoder-axioms.txt`.
+
+This additional check does not validate the compressed-tree construction or
+the SD-to-DS transfer. The complete audit recorded above predates this new
+module and must be rerun for the resulting full project snapshot. The local
+Mathlib dependency cache was lost before that rerun could be completed.
