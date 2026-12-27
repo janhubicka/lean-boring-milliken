@@ -1,3 +1,12 @@
+import BoringMilliken.SafeForest
+import BoringMilliken.SafeInduced
+import BoringMilliken.ProductAssembly
+import BoringMilliken.MonotoneSafety
+import BoringMilliken.DefaultForest
+import BoringMilliken.DefaultInduced
+import BoringMilliken.DefaultGaps
+import BoringMilliken.DefaultSuccessors
+import BoringMilliken.ForestRootOrder
 import BoringMilliken.ForestTuples
 import BoringMilliken.RootTuples
 import BoringMilliken.RequirementFusion
@@ -265,3 +274,52 @@ import BoringMilliken.StrongSuccessors
 #print axioms BoringMilliken.OrderedForest.rootTuple_endpoint_image_spec
 #print axioms BoringMilliken.OrderedForest.rootTuple_endpoint_image_boring_iff
 #print axioms BoringMilliken.OrderedForest.rootTuple_endpoint_image_components
+#print axioms BoringMilliken.Forest.levelsWithRootOrder
+#print axioms BoringMilliken.Forest.orderedWithRootOrder
+#print axioms BoringMilliken.Forest.orderedWithRootOrder_root
+#print axioms BoringMilliken.Forest.orderedWithRootOrder_child_order
+#print axioms BoringMilliken.OrderedSafety.defaultChild
+#print axioms BoringMilliken.OrderedSafety.defaultMap
+#print axioms BoringMilliken.OrderedSafety.complete_empty_eq_defaultMap
+#print axioms BoringMilliken.OrderedSafety.defaultMap_boring
+#print axioms BoringMilliken.OrderedSafety.defaultMap_full
+#print axioms BoringMilliken.LevelEvolution.defaultMaps
+#print axioms BoringMilliken.LevelEvolution.defaultMaps_boring
+#print axioms BoringMilliken.LevelEvolution.defaultPath
+#print axioms BoringMilliken.LevelEvolution.defaultPath_step
+#print axioms BoringMilliken.LevelEvolution.infinite_constant_default_vector
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapSafe_empty_default
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapOrderedSafety_default
+#print axioms BoringMilliken.OrderedSafety.transport_defaultChild
+#print axioms BoringMilliken.OrderedSafety.conditionedSublevel_empty_default
+#print axioms BoringMilliken.LevelEvolution.gapSafety_defaultChild
+#print axioms BoringMilliken.OrderedForest.strongChildSafety_defaultChild
+#print axioms BoringMilliken.OrderedForest.strongBoundary_default_endpoint
+#print axioms BoringMilliken.OrderedForest.thin_defaultChild
+#print axioms BoringMilliken.OrderedSafety.UniversallySafe
+#print axioms BoringMilliken.MonotoneLabelData
+#print axioms BoringMilliken.MonotoneLabelData.Boring
+#print axioms BoringMilliken.MonotoneLabelData.labelOrBot
+#print axioms BoringMilliken.MonotoneLabelData.maxBefore
+#print axioms BoringMilliken.MonotoneLabelData.labelOrBot_before
+#print axioms BoringMilliken.MonotoneLabelData.le_maxBefore
+#print axioms BoringMilliken.MonotoneLabelData.maxBefore_le_label
+#print axioms BoringMilliken.MonotoneLabelData.orderedSafety
+#print axioms BoringMilliken.MonotoneLabelData.orderedSafety_boring
+#print axioms BoringMilliken.MonotoneLabelData.singleton_boring
+#print axioms BoringMilliken.MonotoneLabelData.no_universallySafe_between
+
+-- Root order need not match the coordinate order of the product.
+example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
+    ((T.orderedWithRootOrder (Equiv.swap 0 1) orders).enum 0
+      (show Fin ((T.orderedWithRootOrder (Equiv.swap 0 1) orders).width 0) from (0 : Fin 2))).1 = 1 := by
+  rw [T.orderedWithRootOrder_root]
+  simp
+#print axioms BoringMilliken.LevelEvolution.tail_zero
+#print axioms BoringMilliken.LevelEvolution.RootTuple.boring_heq
+#print axioms BoringMilliken.OrderedForest.product_endpoint_image_boring_iff
+#print axioms BoringMilliken.OrderedSafety.transport_safe
+#print axioms BoringMilliken.OrderedSafety.conditionedSublevel_empty_safe
+#print axioms BoringMilliken.LevelEvolution.gapSafety_safe
+#print axioms BoringMilliken.OrderedForest.strongChildSafety_safe
+#print axioms BoringMilliken.OrderedForest.strongBoundary_safe_endpoint

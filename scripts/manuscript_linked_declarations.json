@@ -1090,5 +1090,299 @@
     "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
     "status": "relative",
     "marker": "boring tuple images under actual endpoint maps"
+  },
+  {
+    "path": "BoringMilliken/ForestRootOrder.lean",
+    "declaration": "BoringMilliken.Forest.levelsWithRootOrder",
+    "blob": "6ff363db3152ffdcc23683e9d335d905c6d90d57",
+    "status": "relative",
+    "marker": "root order independent of coordinate order"
+  },
+  {
+    "path": "BoringMilliken/ForestRootOrder.lean",
+    "declaration": "BoringMilliken.Forest.orderedWithRootOrder",
+    "blob": "6ff363db3152ffdcc23683e9d335d905c6d90d57",
+    "status": "relative",
+    "marker": "root order independent of coordinate order"
+  },
+  {
+    "path": "BoringMilliken/ForestRootOrder.lean",
+    "declaration": "BoringMilliken.Forest.orderedWithRootOrder_root",
+    "blob": "6ff363db3152ffdcc23683e9d335d905c6d90d57",
+    "status": "relative",
+    "marker": "root order independent of coordinate order"
+  },
+  {
+    "path": "BoringMilliken/ForestRootOrder.lean",
+    "declaration": "BoringMilliken.Forest.orderedWithRootOrder_child_order",
+    "blob": "6ff363db3152ffdcc23683e9d335d905c6d90d57",
+    "status": "relative",
+    "marker": "root order independent of coordinate order"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.OrderedSafety.defaultChild",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.OrderedSafety.defaultMap",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.OrderedSafety.complete_empty_eq_defaultMap",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.OrderedSafety.defaultMap_boring",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.OrderedSafety.defaultMap_full",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultMaps",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultMaps_boring",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultPath",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultPath_step",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultSuccessors.lean",
+    "declaration": "BoringMilliken.LevelEvolution.infinite_constant_default_vector",
+    "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+    "status": "relative",
+    "marker": "default successor and safe completion"
+  },
+  {
+    "path": "BoringMilliken/DefaultGaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapSafe_empty_default",
+    "blob": "f1a73bcfde1c4fca9e9824427129c13ecd57d4e1",
+    "status": "relative",
+    "marker": "default successors across skipped levels"
+  },
+  {
+    "path": "BoringMilliken/DefaultGaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapOrderedSafety_default",
+    "blob": "f1a73bcfde1c4fca9e9824427129c13ecd57d4e1",
+    "status": "relative",
+    "marker": "default successors across skipped levels"
+  },
+  {
+    "path": "BoringMilliken/DefaultInduced.lean",
+    "declaration": "BoringMilliken.OrderedSafety.transport_defaultChild",
+    "blob": "8aa6a097161d23a5786c705ff5c1797965e99a52",
+    "status": "relative",
+    "marker": "default successors in induced systems"
+  },
+  {
+    "path": "BoringMilliken/DefaultInduced.lean",
+    "declaration": "BoringMilliken.OrderedSafety.conditionedSublevel_empty_default",
+    "blob": "8aa6a097161d23a5786c705ff5c1797965e99a52",
+    "status": "relative",
+    "marker": "default successors in induced systems"
+  },
+  {
+    "path": "BoringMilliken/DefaultInduced.lean",
+    "declaration": "BoringMilliken.LevelEvolution.gapSafety_defaultChild",
+    "blob": "8aa6a097161d23a5786c705ff5c1797965e99a52",
+    "status": "relative",
+    "marker": "default successors in induced systems"
+  },
+  {
+    "path": "BoringMilliken/DefaultForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongChildSafety_defaultChild",
+    "blob": "a076b1d45b2ad3edb07f573090568a2608a9cd24",
+    "status": "relative",
+    "marker": "default successors on actual selected and retained levels"
+  },
+  {
+    "path": "BoringMilliken/DefaultForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundary_default_endpoint",
+    "blob": "a076b1d45b2ad3edb07f573090568a2608a9cd24",
+    "status": "relative",
+    "marker": "default successors on actual selected and retained levels"
+  },
+  {
+    "path": "BoringMilliken/DefaultForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.thin_defaultChild",
+    "blob": "a076b1d45b2ad3edb07f573090568a2608a9cd24",
+    "status": "relative",
+    "marker": "default successors on actual selected and retained levels"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.OrderedSafety.UniversallySafe",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.Boring",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.labelOrBot",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.maxBefore",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.labelOrBot_before",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.le_maxBefore",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.maxBefore_le_label",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.orderedSafety",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.orderedSafety_boring",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.singleton_boring",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/MonotoneSafety.lean",
+    "declaration": "BoringMilliken.MonotoneLabelData.no_universallySafe_between",
+    "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+    "status": "relative",
+    "marker": "monotone labels and non-universal safety"
+  },
+  {
+    "path": "BoringMilliken/ProductAssembly.lean",
+    "declaration": "BoringMilliken.LevelEvolution.tail_zero",
+    "blob": "4a4169dca03d0ef2e3a1719f71cbb7c450b4cd05",
+    "status": "relative",
+    "marker": "product tuple image under an actual boring partial endpoint map"
+  },
+  {
+    "path": "BoringMilliken/ProductAssembly.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.boring_heq",
+    "blob": "4a4169dca03d0ef2e3a1719f71cbb7c450b4cd05",
+    "status": "relative",
+    "marker": "product tuple image under an actual boring partial endpoint map"
+  },
+  {
+    "path": "BoringMilliken/ProductAssembly.lean",
+    "declaration": "BoringMilliken.OrderedForest.product_endpoint_image_boring_iff",
+    "blob": "4a4169dca03d0ef2e3a1719f71cbb7c450b4cd05",
+    "status": "relative",
+    "marker": "product tuple image under an actual boring partial endpoint map"
+  },
+  {
+    "path": "BoringMilliken/SafeInduced.lean",
+    "declaration": "BoringMilliken.OrderedSafety.transport_safe",
+    "blob": "e372672f01bf413cb6afb95a6f2775b5bc8d097d",
+    "status": "relative",
+    "marker": "safe successors in an induced system"
+  },
+  {
+    "path": "BoringMilliken/SafeInduced.lean",
+    "declaration": "BoringMilliken.OrderedSafety.conditionedSublevel_empty_safe",
+    "blob": "e372672f01bf413cb6afb95a6f2775b5bc8d097d",
+    "status": "relative",
+    "marker": "safe successors in an induced system"
+  },
+  {
+    "path": "BoringMilliken/SafeInduced.lean",
+    "declaration": "BoringMilliken.LevelEvolution.gapSafety_safe",
+    "blob": "e372672f01bf413cb6afb95a6f2775b5bc8d097d",
+    "status": "relative",
+    "marker": "safe successors in an induced system"
+  },
+  {
+    "path": "BoringMilliken/SafeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongChildSafety_safe",
+    "blob": "524b953d65386d51067e987b1cbc6a75b459b4d8",
+    "status": "relative",
+    "marker": "safe successor formula for one strong-subtree gap"
+  },
+  {
+    "path": "BoringMilliken/SafeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundary_safe_endpoint",
+    "blob": "524b953d65386d51067e987b1cbc6a75b459b4d8",
+    "status": "relative",
+    "marker": "safe successor formula for one strong-subtree gap"
   }
 ]

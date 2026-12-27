@@ -14,6 +14,7 @@ lake env lean scripts/CheckSafetyTransport.lean
 lake env lean scripts/CheckSublevelExample.lean
 lake env lean scripts/CheckLongMapExample.lean
 lake env lean scripts/CheckLongGapSafety.lean
+lake env lean scripts/CheckMonotoneSafety.lean
 lake env lean scripts/CheckRequirementFusion.lean
 lake env lean scripts/CheckBinaryEndpoint.lean
 lake env lean .lake/packages/ramsey-space-todorcevic/scripts/CheckApproximationProjection.lean > proof-audit/approximation.log 2>&1

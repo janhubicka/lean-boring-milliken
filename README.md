@@ -25,7 +25,16 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 
 * `OrderedSafety`: dependent partial prescriptions on a finite ordered level;
   right-to-left total completion, original-prefix rule, preservation of
-  prescriptions and leftmost completion.
+  prescriptions and default successors before the original domain.
+* `DefaultSuccessors`, `DefaultGaps`, `DefaultInduced`, and `DefaultForest`:
+  the default is the safe successor for the empty earlier prescription, not
+  necessarily the least child. The full default map is boring; defaults
+  agree with original default paths across retained levels and with the
+  boundary-map images of ambient defaults in selected strong subtrees.
+  Older `left`-named declarations remain available for compatibility.
+* `SafeInduced` and `SafeForest`: for one selected-level gap, the induced
+  safe successor for any prescription is the boundary-map image of the
+  ambient safe successor for the pulled-back prescription.
 * `Conditioning`, `ConditionedCompletion`, `SuffixConditioning`, and
   `SublevelConditioning`: fixed admissible prescriptions, joint completion
   on free coordinates, and induced ordered-safety systems on arbitrary
@@ -33,14 +42,15 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   free nodes on both sides of a fixed node.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
-  root and local child orders; both the parent-block order and the child
-  order within each block are preserved.
+  coordinate and local child orders; both the parent-block order and the child
+  order within each block are preserved. `ForestRootOrder` additionally accepts
+  any root permutation independently of the product-coordinate order.
 * `LevelEnumeration`: a reusable construction of coherent enumerations from
   any sequence of finite ordered child sets with unique parents.
 * `LeftStabilization`: the single finite-vector infinite-pigeonhole step used
   in the base-case fusion (not the whole fusion).
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
-  preservation of prescribed paths, and the left-path property. The variables
+  preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.
 * `LongMaps` and `ForestLongMaps`: construct the basic maps traced by a
   family of long paths, prove restriction and completion laws, and add a
@@ -89,14 +99,21 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   the component-preserving root-indexed tuples, and its boringness with
   the actual root-to-endpoint map. An actual boring partial endpoint map
   preserves and reflects root-tuple boringness on its domain, and the path
-  images are its actual endpoints. Transporting homogeneous colorings
-  through compression remains work.
+  images are its actual endpoints. `ProductAssembly` joins the product and
+  endpoint-map representations across the zero shift: the product-tuple
+  image is represented by its actual root-indexed paths. Transporting
+  homogeneous colorings through compression remains work.
 * `RequirementFusion`: a generic protected fusion meets finitely many
   hereditary, locally refinable requirements at each stage, assuming fusion
   completeness. Upstream `Finitization.fusionComplete_of_isMetricallyClosed`
   supplies that assumption from finitization and closedness without using A.4.
   The tree-specific local refinement and stabilization claim remain open.
 * `Examples`: the at-most-one-right system is ordered-safe but not independent.
+* `MonotoneSafety`: the manuscript's monotone-label construction is ordered-safe
+  for any finite level with a transitive relation refining its order and any
+  linearly ordered label type with a bottom element. When a node lies strictly
+  between two comparable nodes and there are two labels, it has no universally
+  safe successor. Children need not be uniquely determined by their labels.
 * `Density` and `InfiniteExtraction`: reusable weighted telescoping, averaging,
   and the finite-to-infinite density extraction lemma.
 * `ProjectionCore`: backwards-compatible re-export of the general projection

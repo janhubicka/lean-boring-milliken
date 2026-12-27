@@ -46,7 +46,8 @@ for dependencies that are currently supplied implicitly.
 ## Proof obligations, in order
 
 1. `ForestEnumeration.lean` constructs the coherent level enumerations from
-   the original local child orders. Its parent/child equivalence uses the
+   the original local child orders. `ForestRootOrder.lean` allows a root
+   permutation independent of the coordinate order. The parent/child equivalence uses the
    actual `AmbientTree` predecessor; `LevelEnumeration.lean` sorts the finite
    dependent sum of children lexicographically, preserving both parent order
    and the given order within each child block. There is no global bound on
@@ -65,7 +66,7 @@ for dependencies that are currently supplied implicitly.
    and boringness are independent of the chosen path family, and verifies
    restriction, safe addition and full boring completion. The new path sees
    only original earlier paths, and before the original domain it follows the
-   distinguished left path. `GapTransport` proves the induced ordered-safety law when the
+   default path. `GapTransport` proves the induced ordered-safety law when the
    entire strong-subtree boundary gap is already given as a boring path family:
    its completion preserves all boundary paths, and the remaining levels are
    restrictions of that fixed full continuation. `ForestComposition` now
@@ -80,7 +81,11 @@ for dependencies that are currently supplied implicitly.
    and transports ordered safety to the actual selected successors. Assuming
    the boundary map is boring, the induced predicate is equivalent to the
    boringness of a corresponding long path map with the prescribed actual
-   endpoints. Package the one-gap result as the manuscript's infinite induced system, including its
+   endpoints. `SafeForest` proves that the induced safe successor for any
+   pulled-back prescription is the boundary image of the ambient safe
+   successor; `DefaultForest` gives the default case and shows that
+   retained-level defaults follow the ambient default paths. Package the
+   one-gap result as the manuscript's infinite induced system, including its
    initial root map, and convert cone families before proving refinement and
    dense transfer.
    `LongGapSafety` and `ForestThinning` now construct ordered safety when all
@@ -96,9 +101,9 @@ for dependencies that are currently supplied implicitly.
    identifies actual level products with the root-indexed representation and
    identifies its boringness with the corresponding actual endpoint map. It
    also applies the partial-path theorem to actual forest endpoint maps.
-   Assemble those statements across the zero-shifted and unshifted evolution
-   indices, then use the compressed-tree equivalence to transport colorings
-   and witnesses.
+   `ProductAssembly` joins those statements across the zero-shifted and
+   unshifted indices, representing images by their actual root-indexed paths.
+   Use the compressed-tree equivalence to transport colorings and witnesses.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
    at selected source levels of a strong subtree into a fresh `AmbientTree`,
    and `CompressedSourceRank` identifies its ranks with the selected source

@@ -5,8 +5,8 @@ cache. No GitHub-hosted runner was used. `bash scripts/audit_all_axioms_local.sh
 completed successfully for the exported library at this checkpoint.
 
 The gate checks dependency pins and source hygiene, local module reachability,
-the exported library build, 156 exact manuscript-linked source/declaration
-references and 233 designated transitive axiom reports. The reports contained
+the exported library build, 198 exact manuscript-linked source/declaration
+references and 275 designated transitive axiom reports. The reports contained
 only the permitted standard axioms (`propext`, `Classical.choice`, and
 `Quot.sound`). It also ran 13 Python parser tests, the exhaustive two-node
 order-sensitivity computation, coupled finite conditioning examples including
@@ -14,13 +14,16 @@ an interleaved non-contiguous sublevel and its ordered finite-set enumeration,
 a coupled system relabelled through child equivalences, a prefix-dependent long-map and
 partial-composition example, a binary endpoint reconstruction, a two-level
 coupled long-gap rejection example, a coupled nonboring root tuple whose
-partial extension remains nonboring, a protected fusion of Boolean sequences, and
+partial extension remains nonboring, a three-node monotone-label example with
+no universally safe middle successor, a nonminimal default successor, an
+independent root permutation, a protected fusion of Boolean sequences, and
 the approximation-projection identity example in the Ramsey-space library.
 
 The forest adapter imports the original `Milliken.AmbientTree` and preserves
 actual ambient child edges. Its coherent level enumerations are now constructed
 from the prescribed root and local child orders, preserving both the order of
-parent blocks and the order inside each block. Endpoint-defined extension maps
+parent blocks and the order inside each block. A root permutation can be chosen
+independently of product-coordinate order. Endpoint-defined extension maps
 at any two ambient levels now have choice-independent basic path maps, and
 restriction, safe adjoining, full boring completion, identity and ordinary
 partial composition are checked. Synchronized Milliken strong subtrees now
@@ -41,8 +44,13 @@ the manuscript's expected boringness behavior. The actual forest level
 product is in bijection with component-preserving root tuples, and this
 predicate agrees with the actual root-to-endpoint map. An actual boring
 partial endpoint map preserves and reflects tuple boringness when the tuple
-lies in its domain. Transport of colorings and witnesses through compression
-remains pending.
+lies in its domain. The product and endpoint-map representations are joined
+across the zero shift, with the image represented by its actual root-indexed
+paths. Transport of colorings and witnesses through compression remains pending.
+Default successors, the boring full default map, the monotone-label example,
+the one-gap safe-successor formula for selected strong subtrees, and the
+default formulas for selected strong and retained levels are checked. The full
+infinite induced system is still pending.
 The newer
 `lean-ramsey-space-todorcevic` revision is pinned at the top level and is
 newer than the revision in the Milliken repository. Only the imported tree

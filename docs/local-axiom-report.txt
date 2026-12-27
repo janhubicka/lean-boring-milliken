@@ -273,3 +273,57 @@
 'BoringMilliken.OrderedForest.rootTuple_endpoint_image_components' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'BoringMilliken.Forest.levelsWithRootOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.orderedWithRootOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.orderedWithRootOrder_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.orderedWithRootOrder_child_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.defaultChild' does not depend on any axioms
+'BoringMilliken.OrderedSafety.defaultMap' does not depend on any axioms
+'BoringMilliken.OrderedSafety.complete_empty_eq_defaultMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.defaultMap_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.defaultMap_full' does not depend on any axioms
+'BoringMilliken.LevelEvolution.defaultMaps' does not depend on any axioms
+'BoringMilliken.LevelEvolution.defaultMaps_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.defaultPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.defaultPath_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.infinite_constant_default_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.gapSafe_empty_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.gapOrderedSafety_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedSafety.transport_defaultChild' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedSafety.conditionedSublevel_empty_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.gapSafety_defaultChild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongChildSafety_defaultChild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongBoundary_default_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.thin_defaultChild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.UniversallySafe' does not depend on any axioms
+'BoringMilliken.MonotoneLabelData' depends on axioms: [propext]
+'BoringMilliken.MonotoneLabelData.Boring' depends on axioms: [propext]
+'BoringMilliken.MonotoneLabelData.labelOrBot' depends on axioms: [propext]
+'BoringMilliken.MonotoneLabelData.maxBefore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.MonotoneLabelData.labelOrBot_before' depends on axioms: [propext]
+'BoringMilliken.MonotoneLabelData.le_maxBefore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.MonotoneLabelData.maxBefore_le_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.MonotoneLabelData.orderedSafety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.MonotoneLabelData.orderedSafety_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.MonotoneLabelData.singleton_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.MonotoneLabelData.no_universallySafe_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.tail_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.boring_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.product_endpoint_image_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedSafety.transport_safe' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedSafety.conditionedSublevel_empty_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.gapSafety_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongChildSafety_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongBoundary_safe_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
