@@ -26,13 +26,17 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 * `OrderedSafety`: dependent partial prescriptions on a finite ordered level;
   right-to-left total completion, original-prefix rule, preservation of
   prescriptions and leftmost completion.
-* `Conditioning`, `ConditionedCompletion` and `SuffixConditioning`: fixed
-  admissible prescriptions, joint completion on free coordinates, and the
-  induced ordered-safety system on all lexicographically later nodes.
-  A coupled two-node example is checked by the local gate.
-* `Forest`: a bridge to the actual `Milliken.AmbientTree` forest, assuming
-  explicitly given coherent level enumerations; the unrestricted system and
-  the identity of the completed edges are checked.
+* `Conditioning`, `ConditionedCompletion`, `SuffixConditioning`, and
+  `SublevelConditioning`: fixed admissible prescriptions, joint completion
+  on free coordinates, and induced ordered-safety systems on arbitrary
+  order-preserving selections. The local gate checks a coupled example with
+  free nodes on both sides of a fixed node.
+* `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
+  nodes and edges. Coherent level enumerations are derived from the given
+  root and local child orders; both the parent-block order and the child
+  order within each block are preserved.
+* `LevelEnumeration`: a reusable construction of coherent enumerations from
+  any sequence of finite ordered child sets with unique parents.
 * `LeftStabilization`: the single finite-vector infinite-pigeonhole step used
   in the base-case fusion (not the whole fusion).
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
@@ -45,8 +49,8 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   transfer in `RamseySpace.NeighborhoodProjection`.
 
 The approximation-system projection theorem is checked upstream and imported
-directly. Constructing coherent level enumerations and the concrete
-neighbourhood lift for full boring schemes are not yet formalized.
+directly. The concrete neighbourhood lift for full boring schemes and the
+transport of boringness to induced cone systems are not yet formalized.
 
 See [the manuscript crosswalk](docs/manuscript-validation.md) and
 [the roadmap](docs/roadmap.md) for precise verification boundaries.

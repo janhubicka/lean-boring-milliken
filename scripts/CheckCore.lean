@@ -10,6 +10,9 @@ import BoringMilliken.ConditionedCompletion
 import BoringMilliken.SuffixConditioning
 import BoringMilliken.Forest
 import BoringMilliken.LeftStabilization
+import BoringMilliken.SublevelConditioning
+import BoringMilliken.LevelEnumeration
+import BoringMilliken.ForestEnumeration
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -54,3 +57,13 @@ import BoringMilliken.LeftStabilization
 #print axioms BoringMilliken.LevelEvolution.emptyMaps_boring
 #print axioms BoringMilliken.LevelEvolution.walk_empty_left
 #print axioms BoringMilliken.LevelEvolution.infinite_constant_left_vector
+#print axioms BoringMilliken.Prescription.liftSublevel_before
+#print axioms BoringMilliken.Prescription.liftSublevel_insert
+#print axioms BoringMilliken.OrderedSafety.conditionedSublevel
+#print axioms BoringMilliken.OrderedSafety.conditionedSublevel_boring
+#print axioms BoringMilliken.BranchingLevels.next_parent_order
+#print axioms BoringMilliken.BranchingLevels.next_child_order
+#print axioms BoringMilliken.Forest.rootEquiv
+#print axioms BoringMilliken.Forest.childEquiv
+#print axioms BoringMilliken.Forest.ordered
+#print axioms BoringMilliken.Forest.ordered_child_order

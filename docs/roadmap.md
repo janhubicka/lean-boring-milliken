@@ -41,18 +41,32 @@ Milliken library has not yet been rebuilt against this revision.
 
 ## Proof obligations, in order
 
-1. The checked `Forest` bridge assumes coherent enumerations of levels.
-   Construct them from local child orders, and prove the induced-system laws
-   on cone families, thinned levels, and boring strong product subtrees.
-   A possible route is to use the existing `Milliken.GeneralTree.childAlphabetMap`
-   to obtain a finite enumeration of the children, then sort it using the
-   manuscript's already fixed local child order and order the resulting path
-   codes lexicographically. An arbitrary label order must not replace that
-   given order: ordered safety depends on it. Injectivity and coherence still
-   need proofs; this is a proposal, not a verified bridge.
+1. `ForestEnumeration.lean` constructs the coherent level enumerations from
+   the original local child orders. Its parent/child equivalence uses the
+   actual `AmbientTree` predecessor; `LevelEnumeration.lean` sorts the finite
+   dependent sum of children lexicographically, preserving both parent order
+   and the given order within each child block. There is no global bound on
+   degrees. The order used for enumeration does not choose the distinguished
+   safe child; that choice belongs to the separately supplied boring system.
+   `SublevelConditioning.lean` derives ordered safety on an
+   arbitrary order-preserving selection of level nodes after fixing an
+   admissible prescription on the other nodes, with each safe choice seeing
+   only its fixed and free prefixes. The remaining work is to identify these
+   one-level systems with the induced systems on actual cone families and
+   prove the laws for thinned levels and boring strong product subtrees.
+   An arbitrary replacement of the given child order is invalid because
+   ordered safety depends on that order.
 2. Define long extension maps, boring tuples and strong product subtrees
    using actual child cones, not just embeddings. Connect their induced
    partial basic maps to `Paths`. Prove refinement and dense transfer.
+   Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
+   at selected source levels of a strong subtree into a fresh `AmbientTree`,
+   and `CompressedSourceRank` identifies its ranks with the selected source
+   indices. `GeneralTree.BoundaryCones` provides the synchronized strong
+   cone families. These are promising bridges, but their dependent modules
+   and the required order/boringness transport have not been locally replayed
+   here; earlier comments in `CompressedSourceFrame` predate the later
+   bundling modules.
 3. Formalize `SD₁`, `SD_d → DS_d → SS_d`, stabilization and branch
    diagonalization, and the dimension induction. Reuse prior fusion and
    heterogeneous HL geometry where the statements match, not its Ramsey

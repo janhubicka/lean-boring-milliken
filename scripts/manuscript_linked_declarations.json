@@ -236,5 +236,40 @@
     "blob": "bb51ed8e6cd79868b9a8bf221f2917e6e35942a9",
     "status": "partial",
     "marker": "lem:base-case single left-vector pigeonhole stage"
+  },
+  {
+    "path": "BoringMilliken/ForestEnumeration.lean",
+    "declaration": "BoringMilliken.Forest.childEquiv",
+    "blob": "2041c817107d4cac082b5f551d67f4d8c5927322",
+    "status": "relative",
+    "marker": "lexicographic forest order and unique parents"
+  },
+  {
+    "path": "BoringMilliken/ForestEnumeration.lean",
+    "declaration": "BoringMilliken.Forest.ordered",
+    "blob": "2041c817107d4cac082b5f551d67f4d8c5927322",
+    "status": "relative",
+    "marker": "lexicographic forest order and coherent enumeration"
+  },
+  {
+    "path": "BoringMilliken/ForestEnumeration.lean",
+    "declaration": "BoringMilliken.Forest.ordered_child_order",
+    "blob": "2041c817107d4cac082b5f551d67f4d8c5927322",
+    "status": "relative",
+    "marker": "lexicographic forest order within each child block"
+  },
+  {
+    "path": "BoringMilliken/SublevelConditioning.lean",
+    "declaration": "BoringMilliken.OrderedSafety.conditionedSublevel",
+    "blob": "a7b32bba9103f2ebf76ea181d3adcb92e1fab69c",
+    "status": "relative",
+    "marker": "claim:branches and induced one-level subfamilies"
+  },
+  {
+    "path": "BoringMilliken/SublevelConditioning.lean",
+    "declaration": "BoringMilliken.OrderedSafety.conditionedSublevel_boring",
+    "blob": "a7b32bba9103f2ebf76ea181d3adcb92e1fab69c",
+    "status": "relative",
+    "marker": "claim:branches and induced one-level subfamilies"
   }
 ]
