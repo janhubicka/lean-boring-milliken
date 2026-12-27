@@ -71,12 +71,29 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   one gap, not the infinite refinement or projection constructions. The source order of
   `strongChildOrderIso` is the supplied local child order, not the ambient
   tree's ancestor order.
+* `LongGapSafety` and `ForestThinning`: retaining all nodes on selected
+  levels gives an ordered-level system whose children are exactly the ambient
+  descendants on the next retained level. Its boringness is the original
+  long-map boringness, and its safe completion depends only on earlier
+  prescribed paths. Its unique-parent interface permits repeated thinning.
+  The construction does not yet package the retained levels as ambient trees
+  or transfer the colorings and witnesses required for `SD → DS`.
+* `HLDiagonal`: a strictly increasing schedule dominates finite families of
+  failure bounds, and a finite-color/cofinal-witness lemma supplies one color
+  at every level under downward closure.
+* `RequirementFusion`: a generic protected fusion meets finitely many
+  hereditary, locally refinable requirements at each stage, assuming fusion
+  completeness. Upstream `Finitization.fusionComplete_of_isMetricallyClosed`
+  supplies that assumption from finitization and closedness without using A.4.
+  The tree-specific local refinement and stabilization claim remain open.
 * `Examples`: the at-most-one-right system is ordered-safe but not independent.
 * `Density` and `InfiniteExtraction`: reusable weighted telescoping, averaging,
   and the finite-to-infinite density extraction lemma.
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 
+Current work prioritizes boring Halpern–Läuchli and the Ellentuck application;
+the density argument is deferred while the manuscript is being developed.
 The approximation-system projection theorem is checked upstream and imported
 directly. The concrete neighbourhood lift for full boring schemes, the full
 infinite strong-subtree system, and induced cone systems are not yet formalized.

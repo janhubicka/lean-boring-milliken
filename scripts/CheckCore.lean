@@ -1,3 +1,7 @@
+import BoringMilliken.RequirementFusion
+import BoringMilliken.HLDiagonal
+import BoringMilliken.ForestThinning
+import BoringMilliken.LongGapSafety
 import BoringMilliken.OrderedSafety
 import BoringMilliken.Conditioning
 import BoringMilliken.Density
@@ -197,3 +201,34 @@ import BoringMilliken.StrongSuccessors
 #print axioms BoringMilliken.OrderedForest.strongChildSafety_boring_iff
 #print axioms BoringMilliken.OrderedForest.strongGraft_endpoint
 #print axioms BoringMilliken.OrderedForest.strongChildSafety_gap_exists
+#print axioms BoringMilliken.LevelEvolution.completion_missing_congr_earlier
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.completion_missing_congr_endpoints
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.GapChild
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapPaths_agree
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapChild_order
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapBoring_iff_paths
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapSafe_before
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapBoring_restrict
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapBoring_insert_safe
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapOrderedSafety
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.gapOrderedSafety_boring
+#print axioms BoringMilliken.retainedLevel_strict
+#print axioms BoringMilliken.retainedLevel_reconstruct
+#print axioms BoringMilliken.OrderedForest.thinEvolution
+#print axioms BoringMilliken.OrderedForest.thin_child_descends
+#print axioms BoringMilliken.OrderedForest.thin_child_of_ancestor
+#print axioms BoringMilliken.OrderedForest.thinEndpointMap
+#print axioms BoringMilliken.OrderedForest.thin_boring_iff
+#print axioms BoringMilliken.OrderedForest.thinStageEquiv
+#print axioms BoringMilliken.OrderedForest.thinParentEdges
+#print axioms BoringMilliken.OrderedForest.thin_edges_injective
+#print axioms BoringMilliken.HLDiagonal.bound_le_upTo
+#print axioms BoringMilliken.HLDiagonal.schedule_strict
+#print axioms BoringMilliken.HLDiagonal.schedule_dominates
+#print axioms BoringMilliken.HLDiagonal.cofinal_one_colour
+#print axioms BoringMilliken.RequirementPlan.finiteStage
+#print axioms BoringMilliken.RequirementPlan.exists_step
+#print axioms BoringMilliken.RequirementPlan.step_mem
+#print axioms BoringMilliken.RequirementPlan.step_holds
+#print axioms BoringMilliken.RequirementPlan.sequence_isFusion
+#print axioms BoringMilliken.RequirementPlan.fuse

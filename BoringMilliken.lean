@@ -11,6 +11,7 @@ import BoringMilliken.SuffixConditioning
 import RamseySpace.ApproximationProjection
 import BoringMilliken.Forest
 import BoringMilliken.LeftStabilization
+import BoringMilliken.HLDiagonal
 import BoringMilliken.SublevelConditioning
 import BoringMilliken.LevelEnumeration
 import BoringMilliken.ForestEnumeration
@@ -19,6 +20,9 @@ import BoringMilliken.ForestLongMaps
 import BoringMilliken.GapTransport
 import BoringMilliken.BoundaryGap
 import BoringMilliken.EndpointPaths
+import BoringMilliken.LongGapSafety
+import BoringMilliken.ForestThinning
+import BoringMilliken.RequirementFusion
 import BoringMilliken.ForestEndpoints
 import BoringMilliken.ForestBoundaryGap
 import BoringMilliken.StrongBoundary

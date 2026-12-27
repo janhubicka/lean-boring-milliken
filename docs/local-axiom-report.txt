@@ -193,3 +193,46 @@
 'BoringMilliken.OrderedForest.strongChildSafety_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedForest.strongGraft_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedForest.strongChildSafety_gap_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.completion_missing_congr_earlier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.completion_missing_congr_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.GapChild' does not depend on any axioms
+'BoringMilliken.LevelEvolution.ParentEdges.gapPaths_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.gapChild_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.gapBoring_iff_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.gapSafe_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.gapBoring_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.gapBoring_insert_safe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.gapOrderedSafety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.gapOrderedSafety_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.retainedLevel_strict' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.retainedLevel_reconstruct' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedForest.thinEvolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thin_child_descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thin_child_of_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinEndpointMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thin_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinStageEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinParentEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thin_edges_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.HLDiagonal.bound_le_upTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.HLDiagonal.schedule_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.HLDiagonal.schedule_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.HLDiagonal.cofinal_one_colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.RequirementPlan.finiteStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.RequirementPlan.exists_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.RequirementPlan.step_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.RequirementPlan.step_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.RequirementPlan.sequence_isFusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.RequirementPlan.fuse' depends on axioms: [propext, Classical.choice, Quot.sound]

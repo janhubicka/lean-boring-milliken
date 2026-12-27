@@ -656,5 +656,222 @@
     "blob": "a0ec4522ac0f290eb99ed2362a506380b5a2cefa",
     "status": "partial",
     "marker": "induced system: boring one-gap maps"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.completion_missing_congr_earlier",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.completion_missing_congr_endpoints",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.GapChild",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapPaths_agree",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapChild_order",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapBoring_iff_paths",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapSafe_before",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapBoring_restrict",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapBoring_insert_safe",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapOrderedSafety",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/LongGapSafety.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.gapOrderedSafety_boring",
+    "blob": "8d89407cde94ba814500d21e1a34a0c5d68d3531",
+    "status": "relative",
+    "marker": "ordered safety for skipped levels"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.retainedLevel_strict",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.retainedLevel_reconstruct",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.OrderedForest.thinEvolution",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.OrderedForest.thin_child_descends",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.OrderedForest.thin_child_of_ancestor",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.OrderedForest.thinEndpointMap",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.OrderedForest.thin_boring_iff",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.OrderedForest.thinStageEquiv",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.OrderedForest.thinParentEdges",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/ForestThinning.lean",
+    "declaration": "BoringMilliken.OrderedForest.thin_edges_injective",
+    "blob": "1eb3c89bd3d6d7f967d6570b1e1752eb0444ce09",
+    "status": "partial",
+    "marker": "lem:sd-ds retained-level reduction"
+  },
+  {
+    "path": "BoringMilliken/HLDiagonal.lean",
+    "declaration": "BoringMilliken.HLDiagonal.bound_le_upTo",
+    "blob": "e83a59c3d2aa5d772db5fd70c2e16d7b888f788f",
+    "status": "partial",
+    "marker": "lem:sd-ds finite-bound and color selection"
+  },
+  {
+    "path": "BoringMilliken/HLDiagonal.lean",
+    "declaration": "BoringMilliken.HLDiagonal.schedule_strict",
+    "blob": "e83a59c3d2aa5d772db5fd70c2e16d7b888f788f",
+    "status": "partial",
+    "marker": "lem:sd-ds finite-bound and color selection"
+  },
+  {
+    "path": "BoringMilliken/HLDiagonal.lean",
+    "declaration": "BoringMilliken.HLDiagonal.schedule_dominates",
+    "blob": "e83a59c3d2aa5d772db5fd70c2e16d7b888f788f",
+    "status": "partial",
+    "marker": "lem:sd-ds finite-bound and color selection"
+  },
+  {
+    "path": "BoringMilliken/HLDiagonal.lean",
+    "declaration": "BoringMilliken.HLDiagonal.cofinal_one_colour",
+    "blob": "e83a59c3d2aa5d772db5fd70c2e16d7b888f788f",
+    "status": "partial",
+    "marker": "lem:sd-ds finite-bound and color selection"
+  },
+  {
+    "path": "BoringMilliken/RequirementFusion.lean",
+    "declaration": "BoringMilliken.RequirementPlan.finiteStage",
+    "blob": "e7c3c12db69711ec01fc85916474e6d82b3a2c91",
+    "status": "partial",
+    "marker": "claim:stabilize generic protected fusion"
+  },
+  {
+    "path": "BoringMilliken/RequirementFusion.lean",
+    "declaration": "BoringMilliken.RequirementPlan.exists_step",
+    "blob": "e7c3c12db69711ec01fc85916474e6d82b3a2c91",
+    "status": "partial",
+    "marker": "claim:stabilize generic protected fusion"
+  },
+  {
+    "path": "BoringMilliken/RequirementFusion.lean",
+    "declaration": "BoringMilliken.RequirementPlan.step_mem",
+    "blob": "e7c3c12db69711ec01fc85916474e6d82b3a2c91",
+    "status": "partial",
+    "marker": "claim:stabilize generic protected fusion"
+  },
+  {
+    "path": "BoringMilliken/RequirementFusion.lean",
+    "declaration": "BoringMilliken.RequirementPlan.step_holds",
+    "blob": "e7c3c12db69711ec01fc85916474e6d82b3a2c91",
+    "status": "partial",
+    "marker": "claim:stabilize generic protected fusion"
+  },
+  {
+    "path": "BoringMilliken/RequirementFusion.lean",
+    "declaration": "BoringMilliken.RequirementPlan.sequence_isFusion",
+    "blob": "e7c3c12db69711ec01fc85916474e6d82b3a2c91",
+    "status": "partial",
+    "marker": "claim:stabilize generic protected fusion"
+  },
+  {
+    "path": "BoringMilliken/RequirementFusion.lean",
+    "declaration": "BoringMilliken.RequirementPlan.fuse",
+    "blob": "e7c3c12db69711ec01fc85916474e6d82b3a2c91",
+    "status": "partial",
+    "marker": "claim:stabilize generic protected fusion"
   }
 ]

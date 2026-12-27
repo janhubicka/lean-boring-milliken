@@ -83,25 +83,43 @@ for dependencies that are currently supplied implicitly.
    endpoints. Package the one-gap result as the manuscript's infinite induced system, including its
    initial root map, and convert cone families before proving refinement and
    dense transfer.
+   `LongGapSafety` and `ForestThinning` now construct ordered safety when all
+   ambient nodes at a sequence of retained levels are kept. Safe paths use
+   only earlier prescriptions, all descendants on the next level are
+   available, and the compressed predicate is exactly the original long-map
+   predicate. The compressed level system has unique parents and can be
+   thinned again. Packaging it as actual rooted cone trees and transporting
+   colorings and homogeneous-map witnesses are still needed for `SD → DS`.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
    at selected source levels of a strong subtree into a fresh `AmbientTree`,
    and `CompressedSourceRank` identifies its ranks with the selected source
-   indices. `GeneralTree.BoundaryCones` provides the synchronized strong
-   cone families. These are promising bridges, but their dependent modules
-   and the required order/boringness transport have not been locally replayed
-   here; earlier comments in `CompressedSourceFrame` predate the later
-   bundling modules.
+   indices. The proposed next bridge is to apply it coordinatewise to
+   `identityStrongSubtree (T i)` using `retainedLevel 0 jump` as the selection;
+   positive jumps prove strictness and its initial value is zero. Then identify
+   its compressed level nodes and local successor orders with `thinEvolution`,
+   and transfer the boring predicates, colorings and witnesses. This proposed
+   bridge has not been checked here. `GeneralTree.BoundaryCones` provides the
+   synchronized strong cone families. These are promising bridges, but their
+   dependent modules and the required order/boringness transport have not been
+   locally replayed here; earlier comments in `CompressedSourceFrame` predate
+   the later bundling modules.
 3. Formalize `SD₁`, `SD_d → DS_d → SS_d`, stabilization and branch
    diagonalization, and the dimension induction. Reuse prior fusion and
    heterogeneous HL geometry where the statements match, not its Ramsey
-   conclusion as a black box. This is the main new combinatorial obligation.
+   conclusion as a black box. `HLDiagonal` supplies the finite-bound schedule
+   and cofinal finite-color selection. `RequirementFusion` supplies protected
+   fusion from fusion completeness and a separate local-refinement hypothesis;
+   upstream closedness plus finitization gives fusion completeness without A.4.
+   Proving that the actual tree requirements satisfy the local hypothesis is open.
+   This is the main new combinatorial obligation.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the
    existing RamseySpace API. Then apply abstract Ellentuck and the
    projection transfer; the finite Ramsey consequences follow from the
    existing generic finite-approximation colouring lemma.
-5. For density, formalize the weighted random-walk distributions and
+5. Density is deferred while the manuscript's density argument develops.
+   Later, formalize the weighted random-walk distributions and
    mixed grids, Jensen/AM–GM and coverage fractions. Connect their
    per-level potential difference to the checked telescoping lemma,
    count pairs along branches, and connect the finite average directly
