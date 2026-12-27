@@ -134,9 +134,58 @@
   },
   {
     "path": "BoringMilliken/ProjectionCore.lean",
-    "declaration": "BoringMilliken.projection_transfer",
-    "blob": "7eac5f27ec5e3028d227e77a7f272f97e24e2c02",
+    "declaration": "RamseySpace.projection_transfer",
+    "blob": "4a0530e3d9b3509d00a1d173eee471f741351b79",
     "status": "partial",
     "marker": "lem:ramsey-projection"
+  },
+  {
+    "path": "BoringMilliken/ConditionedCompletion.lean",
+    "declaration": "BoringMilliken.OrderedSafety.conditioned_complete",
+    "blob": "be2e6bba2fb7da10c0da88b8d367a86abea08028",
+    "status": "relative",
+    "marker": "claim:branches one-step induced conditioned system"
+  },
+  {
+    "path": "BoringMilliken/SuffixConditioning.lean",
+    "declaration": "BoringMilliken.OrderedSafety.conditionedSuffix",
+    "blob": "1a076fca9b98d50bdc630a62897d2cdd16a5d9f9",
+    "status": "relative",
+    "marker": "claim:branches one-step induced conditioned system"
+  },
+  {
+    "path": "BoringMilliken/SuffixConditioning.lean",
+    "declaration": "BoringMilliken.OrderedSafety.conditionedSuffix_boring",
+    "blob": "1a076fca9b98d50bdc630a62897d2cdd16a5d9f9",
+    "status": "relative",
+    "marker": "claim:branches one-step induced conditioned system"
+  },
+  {
+    "path": ".lake/packages/ramsey-space-todorcevic/RamseySpace/ApproximationProjection.lean",
+    "declaration": "RamseySpace.NeighborhoodProjection.isOpenMap",
+    "blob": "b72aea31f3189f49f94e44b54fe68c2980194d49",
+    "status": "relative",
+    "marker": "lem:ramsey-projection approximation-system interface"
+  },
+  {
+    "path": ".lake/packages/ramsey-space-todorcevic/RamseySpace/ApproximationProjection.lean",
+    "declaration": "RamseySpace.NeighborhoodProjection.continuous",
+    "blob": "b72aea31f3189f49f94e44b54fe68c2980194d49",
+    "status": "relative",
+    "marker": "lem:ramsey-projection approximation-system interface"
+  },
+  {
+    "path": ".lake/packages/ramsey-space-todorcevic/RamseySpace/ApproximationProjection.lean",
+    "declaration": "RamseySpace.NeighborhoodProjection.surjective",
+    "blob": "b72aea31f3189f49f94e44b54fe68c2980194d49",
+    "status": "relative",
+    "marker": "lem:ramsey-projection approximation-system interface"
+  },
+  {
+    "path": ".lake/packages/ramsey-space-todorcevic/RamseySpace/ApproximationProjection.lean",
+    "declaration": "RamseySpace.NeighborhoodProjection.topologicalRamseySpace",
+    "blob": "b72aea31f3189f49f94e44b54fe68c2980194d49",
+    "status": "relative",
+    "marker": "lem:ramsey-projection approximation-system interface"
   }
 ]

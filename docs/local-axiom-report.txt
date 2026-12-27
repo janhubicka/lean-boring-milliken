@@ -14,8 +14,8 @@
 'BoringMilliken.Density.infinite_extensions_of_finite_average' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-'BoringMilliken.RamseyConclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
-'BoringMilliken.projection_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseySpace.RamseyConclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseySpace.projection_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedSafety.completedChild_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedSafety.completedChild_left' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.LevelEvolution.completeMaps_boring' does not depend on any axioms
@@ -24,3 +24,12 @@
 'BoringMilliken.Examples.oneRight' depends on axioms: [propext]
 'BoringMilliken.Examples.no_two_rights' depends on axioms: [propext]
 'BoringMilliken.Examples.oneRight_not_independent' depends on axioms: [propext]
+'BoringMilliken.OrderedSafety.conditioned_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Prescription.liftSuffix_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Prescription.liftSuffix_insert' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedSafety.conditionedSuffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.conditionedSuffix_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseySpace.NeighborhoodProjection.isOpenMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseySpace.NeighborhoodProjection.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseySpace.NeighborhoodProjection.surjective' does not depend on any axioms
+'RamseySpace.NeighborhoodProjection.topologicalRamseySpace' depends on axioms: [propext, Classical.choice, Quot.sound]

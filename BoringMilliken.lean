@@ -5,3 +5,6 @@ import BoringMilliken.InfiniteExtraction
 import BoringMilliken.ProjectionCore
 import BoringMilliken.Paths
 import BoringMilliken.Examples
+import BoringMilliken.ConditionedCompletion
+import BoringMilliken.SuffixConditioning
+import RamseySpace.ApproximationProjection

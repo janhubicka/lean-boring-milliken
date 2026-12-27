@@ -7,8 +7,8 @@ runner budget is unavailable.
 
 ## Build and verification
 
-The project pins Lean 4.35.0-rc3, Mathlib, `lean-milliken`, and the same
-`lean-ramsey-space-todorcevic` revision that Milliken uses. To reproduce:
+The project pins Lean 4.35.0-rc3, Mathlib, `lean-milliken`, and a newer `lean-ramsey-space-todorcevic` revision than Milliken’s own pin.
+The full Milliken library has not yet been rebuilt against this newer revision. To reproduce:
 
 ```sh
 lake update
@@ -26,21 +26,23 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 * `OrderedSafety`: dependent partial prescriptions on a finite ordered level;
   right-to-left total completion, original-prefix rule, preservation of
   prescriptions and leftmost completion.
-* `Conditioning`: restriction and one-level conditioning by a fixed
-  prescription, plus independent singleton insertion.
+* `Conditioning`, `ConditionedCompletion` and `SuffixConditioning`: fixed
+  admissible prescriptions, joint completion on free coordinates, and the
+  induced ordered-safety system on all lexicographically later nodes.
+  A coupled two-node example is checked by the local gate.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the left-path property. The variables
   have different child types at each node, with no global branching bound.
 * `Examples`: the at-most-one-right system is ordered-safe but not independent.
 * `Density` and `InfiniteExtraction`: reusable weighted telescoping, averaging,
   and the finite-to-infinite density extraction lemma.
-* `ProjectionCore`: abstract continuous-open projection transfer of the two
-  Ramsey conclusions, using Mathlib's Baire category pullback theorems.
+* `ProjectionCore`: backwards-compatible re-export of the general projection
+  transfer in `RamseySpace.NeighborhoodProjection`.
 
-The `drafts/` directory contains **unverified** adapters to the existing
-ambient-tree and abstract Ramsey-space APIs. Neither is imported by the
-public root. The abstract projection transfer is checked, but the concrete
-neighbourhood lift for full boring schemes is not yet formalized.
+The `drafts/` directory contains an **unverified** adapter to the existing
+ambient-tree geometry. The approximation-system projection theorem is
+checked upstream and imported directly; the concrete neighbourhood lift for
+full boring schemes is not yet formalized.
 
 See [the manuscript crosswalk](docs/manuscript-validation.md) and
 [the roadmap](docs/roadmap.md) for precise verification boundaries.

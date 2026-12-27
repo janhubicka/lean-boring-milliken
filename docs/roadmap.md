@@ -26,15 +26,13 @@ restricting to admissible maps.
 
 `RamseySpace.ApproximationSystem`, `Finitization`, `AbstractRamseySpace`,
 `abstractEllentuck_textbook`, and `finiteApproximationColouring` are the
-right shared APIs. Mathlib gives `BaireMeasurableSet.preimage` and
-`IsMeagre.preimage_of_isOpenMap`; both are already used directly by the
-checked projection core. Once `drafts/Projection.lean` is checked against
-the pinned full API, the generic projection interface can be moved to
-`lean-ramsey-space-todorcevic` without changes to existing declarations.
-Then re-pin this library and any other downstream consumers. The dependency
-build was interrupted after several modules because its umbrella Mathlib
-imports take minutes per module; no claim of a new exact-head verification
-of the upstream theorems is made here.
+right shared APIs. The new `RamseySpace.ApproximationProjection` API checks
+open and continuous images and the Ramsey transfer under the exact
+neighborhood image and lift hypotheses. `ProjectionCore.lean` re-exports
+the upstream generic theorem under the original local names. The crucial
+geometric image and lifting hypotheses for boring schemes remain to be proved.
+The project uses the newer RamseySpace revision at the root; the complete
+Milliken library has not yet been rebuilt against this revision.
 
 ## Proof obligations, in order
 

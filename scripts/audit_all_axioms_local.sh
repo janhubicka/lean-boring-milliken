@@ -8,6 +8,10 @@ python3 scripts/check_project_source_integrity.py
 python3 -m unittest discover -s scripts -p 'test_*.py'
 lake build BoringMilliken
 mkdir -p proof-audit
+lake env lean scripts/CheckConditionedExample.lean
+lake env lean .lake/packages/ramsey-space-todorcevic/scripts/CheckApproximationProjection.lean > proof-audit/approximation.log 2>&1
+python3 scripts/check_axiom_report.py .lake/packages/ramsey-space-todorcevic/scripts/CheckApproximationProjection.lean proof-audit/approximation.log
+mkdir -p proof-audit
 lake env lean scripts/CheckCore.lean > proof-audit/core.log 2>&1
 python3 scripts/check_axiom_report.py scripts/CheckCore.lean proof-audit/core.log
 python3 scripts/check_manuscript_linked_declarations.py proof-audit/core.log

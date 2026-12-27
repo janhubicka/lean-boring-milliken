@@ -3,8 +3,11 @@ import BoringMilliken.Conditioning
 import BoringMilliken.Density
 import BoringMilliken.InfiniteExtraction
 import BoringMilliken.ProjectionCore
+import RamseySpace.ApproximationProjection
 import BoringMilliken.Paths
 import BoringMilliken.Examples
+import BoringMilliken.ConditionedCompletion
+import BoringMilliken.SuffixConditioning
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -20,8 +23,8 @@ import BoringMilliken.Examples
 #print axioms BoringMilliken.Density.telescope_loss
 #print axioms BoringMilliken.Density.exists_ge_of_weighted_sum
 #print axioms BoringMilliken.Density.infinite_extensions_of_finite_average
-#print axioms BoringMilliken.RamseyConclusions
-#print axioms BoringMilliken.projection_transfer
+#print axioms RamseySpace.RamseyConclusions
+#print axioms RamseySpace.projection_transfer
 #print axioms BoringMilliken.OrderedSafety.completedChild_agrees
 #print axioms BoringMilliken.OrderedSafety.completedChild_left
 #print axioms BoringMilliken.LevelEvolution.completeMaps_boring
@@ -30,3 +33,12 @@ import BoringMilliken.Examples
 #print axioms BoringMilliken.Examples.oneRight
 #print axioms BoringMilliken.Examples.no_two_rights
 #print axioms BoringMilliken.Examples.oneRight_not_independent
+#print axioms BoringMilliken.OrderedSafety.conditioned_complete
+#print axioms BoringMilliken.Prescription.liftSuffix_before
+#print axioms BoringMilliken.Prescription.liftSuffix_insert
+#print axioms BoringMilliken.OrderedSafety.conditionedSuffix
+#print axioms BoringMilliken.OrderedSafety.conditionedSuffix_boring
+#print axioms RamseySpace.NeighborhoodProjection.isOpenMap
+#print axioms RamseySpace.NeighborhoodProjection.continuous
+#print axioms RamseySpace.NeighborhoodProjection.surjective
+#print axioms RamseySpace.NeighborhoodProjection.topologicalRamseySpace
