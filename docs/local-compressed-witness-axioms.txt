@@ -22,3 +22,6 @@
 'BoringMilliken.ProductSomewhereDenseStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.ProductDenseStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.productSomewhereDense_implies_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

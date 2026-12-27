@@ -1,4 +1,5 @@
 import BoringMilliken.CompressedOriginalHomogeneous
+import BoringMilliken.CompressedProductNodes
 
 #print axioms BoringMilliken.LevelEvolution.gapEvolution
 #print axioms BoringMilliken.LevelEvolution.gapEvolution_lift
@@ -16,3 +17,4 @@ import BoringMilliken.CompressedOriginalHomogeneous
 #print axioms BoringMilliken.ProductSomewhereDenseStatement
 #print axioms BoringMilliken.ProductDenseStatement
 #print axioms BoringMilliken.productSomewhereDense_implies_dense
+#print axioms BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv_nodes

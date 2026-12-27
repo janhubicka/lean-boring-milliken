@@ -98,7 +98,8 @@ See `docs/local-verification.md` for the precise boundary.
   prescribed paths. Its unique-parent interface permits repeated thinning.
   `CompressedForest` packages the retained levels as actual ambient trees.
   `GenericThinPaths` also supports arbitrary ordered evolutions with unique
-  dependent edge names.
+  dependent edge names. `CompressedProductNodes` checks that the boring
+  product correspondence preserves every actual ambient node.
 * `HLDiagonal`: a strictly increasing schedule dominates finite families of
   failure bounds, and a finite-color/cofinal-witness lemma supplies one color
   at every level under downward closure.

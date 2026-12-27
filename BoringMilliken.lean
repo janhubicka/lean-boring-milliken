@@ -37,6 +37,7 @@ import BoringMilliken.CompressedForestTuples
 import BoringMilliken.CompressedForestHomogeneous
 import BoringMilliken.ThinPaths
 import BoringMilliken.CompressedForestBoring
+import BoringMilliken.CompressedProductNodes
 import BoringMilliken.GenericThinPaths
 import BoringMilliken.ThinTail
 import BoringMilliken.ThinTailLift

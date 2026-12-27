@@ -134,7 +134,9 @@ for dependencies that are currently supplied implicitly.
    directions. `CompressedForestBoring` identifies the original and
    compressed boring root tuples at retained levels, matches compressed
    tuple extension with original ancestry, and transports boring-product
-   colourings. `ThinTailLift` and `CompressedTailLift` lift boring path
+   colourings. `CompressedProductNodes` proves that this product equivalence
+   agrees with the actual ambient-node equivalence coordinate by coordinate.
+   `ThinTailLift` and `CompressedTailLift` lift boring path
    families from any retained level. `CompressedOriginalHomogeneous`
    transfers full homogeneous witnesses and proves the failure-schedule
    contradiction, first conditional on a homogeneous witness in each

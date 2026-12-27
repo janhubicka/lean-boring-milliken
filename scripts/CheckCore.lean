@@ -4,6 +4,7 @@ import BoringMilliken.RelabelEvolution
 import BoringMilliken.RelabelHasHomogeneous
 import BoringMilliken.CompressedForestHomogeneous
 import BoringMilliken.CompressedForestBoring
+import BoringMilliken.CompressedProductNodes
 import BoringMilliken.CompressedOriginalHomogeneous
 import BoringMilliken.StableColours
 import BoringMilliken.BoringNodeColours
@@ -521,3 +522,4 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.ProductSomewhereDenseStatement
 #print axioms BoringMilliken.ProductDenseStatement
 #print axioms BoringMilliken.productSomewhereDense_implies_dense
+#print axioms BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv_nodes

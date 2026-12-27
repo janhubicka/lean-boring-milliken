@@ -176,10 +176,15 @@ the universal somewhere-dense hypothesis supplies those compressed witnesses.
 This is the Lean interface's formulation of the manuscript's `SD_d → DS_d`;
 its precise manuscript correspondence still needs independent review.
 
-All 16 new exported declarations were locally kernel checked against the
+`CompressedProductNodes` additionally proves that the boring-product
+equivalence agrees coordinate by coordinate with the actual compressed-level
+node equivalence. This closes the distinction between preserving root indices
+and preserving the corresponding ambient nodes.
+
+All 17 new exported declarations were locally kernel checked against the
 reconstructed pinned sources and passed the transitive axiom whitelist; see
 `docs/local-compressed-witness-axioms.txt`. The 23 earlier original/compressed
-declarations were rechecked after the generic lifting refactor. The 331-entry
+declarations were rechecked after the generic lifting refactor. The 332-entry
 manuscript crosswalk was checked using those fresh reports together with the
 earlier checkpoint's reports; this is not a new whole-project axiom audit.
 The reduced-import facade limitation above still applies, and the standard

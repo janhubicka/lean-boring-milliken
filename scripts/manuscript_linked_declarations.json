@@ -2315,5 +2315,12 @@
     "blob": "c7afc2188318bbbe979414ffc6e8d8c8247dbd12",
     "status": "partial",
     "marker": "SD-to-DS ordered-forest implication"
+  },
+  {
+    "path": "BoringMilliken/CompressedProductNodes.lean",
+    "declaration": "BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv_nodes",
+    "blob": "a243ea45b404ed375f24c1f32aaef7b483a68593",
+    "status": "partial",
+    "marker": "SD-to-DS compressed product correspondence preserves actual nodes"
   }
 ]
