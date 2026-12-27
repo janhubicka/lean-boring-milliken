@@ -103,7 +103,12 @@ for dependencies that are currently supplied implicitly.
    also applies the partial-path theorem to actual forest endpoint maps.
    `ProductAssembly` joins those statements across the zero-shifted and
    unshifted indices, representing images by their actual root-indexed paths.
-   Use the compressed-tree equivalence to transport colorings and witnesses.
+   `RelabelEvolution` proves preservation and reflection of boring long maps,
+   tuples, tuple images and homogeneous witnesses under arbitrary dependent
+   child equivalences with fixed node indices. `RootPrefix` factors decoding
+   through intermediate levels and proves that a default-path extension of a
+   boring tuple is boring and retains its prefix. Instantiate this transport with the actual
+   compressed-tree equivalence to transfer colorings and witnesses.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
    at selected source levels of a strong subtree into a fresh `AmbientTree`,
    and `CompressedSourceRank` identifies its ranks with the selected source
@@ -126,6 +131,12 @@ for dependencies that are currently supplied implicitly.
    upstream closedness plus finitization gives fusion completeness without A.4.
    Proving that the actual tree requirements satisfy the local hypothesis is open.
    This is the main new combinatorial obligation.
+   For `SD₁`, `StableColours` proves the finite-color minimality argument
+   over an arbitrary preorder: above any point there is one whose reachable
+   color set remains constant over all extensions. `BoringNodeColours`
+   instantiates it on actual boring nodes of a one-coordinate ambient forest,
+   using the actual root-to-endpoint predicate and its boring root. Prove the
+   default-path fusion and finite construction.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

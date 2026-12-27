@@ -1,4 +1,8 @@
 import BoringMilliken.SafeForest
+import BoringMilliken.RootPrefix
+import BoringMilliken.RelabelEvolution
+import BoringMilliken.StableColours
+import BoringMilliken.BoringNodeColours
 import BoringMilliken.SafeInduced
 import BoringMilliken.ProductAssembly
 import BoringMilliken.MonotoneSafety
@@ -323,3 +327,38 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.LevelEvolution.gapSafety_safe
 #print axioms BoringMilliken.OrderedForest.strongChildSafety_safe
 #print axioms BoringMilliken.OrderedForest.strongBoundary_safe_endpoint
+#print axioms BoringMilliken.Prescription.mapChildren_symm_map
+#print axioms BoringMilliken.LevelEvolution.relabel
+#print axioms BoringMilliken.LevelEvolution.PathFamily.relabel
+#print axioms BoringMilliken.LevelEvolution.PathFamily.unlabel
+#print axioms BoringMilliken.LevelEvolution.PathFamily.relabel_induced
+#print axioms BoringMilliken.LevelEvolution.PathFamily.relabel_boring_iff
+#print axioms BoringMilliken.LevelEvolution.PathFamily.unlabel_induced
+#print axioms BoringMilliken.LevelEvolution.PathFamily.unlabel_boring_iff
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabel_boring_iff
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabelEquiv
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.relabel
+#print axioms BoringMilliken.LevelEvolution.PathFamily.relabelTail
+#print axioms BoringMilliken.LevelEvolution.PathFamily.relabelTail_boring_iff
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabel_extends_iff
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabel_image
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabel_homogeneous_iff
+#print axioms BoringMilliken.StableColours.upperColours
+#print axioms BoringMilliken.StableColours.mem_upperColours
+#print axioms BoringMilliken.StableColours.upperColours_anti
+#print axioms BoringMilliken.StableColours.exists_stable_upperColours
+#print axioms BoringMilliken.StableColours.stable_colour_reachable
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.root_add
+#print axioms BoringMilliken.LevelEvolution.defaultPathFamily
+#print axioms BoringMilliken.LevelEvolution.defaultPathFamily_node
+#print axioms BoringMilliken.LevelEvolution.defaultPathFamily_boring
+#print axioms BoringMilliken.LevelEvolution.RootTuple.default_image_boring
+#print axioms BoringMilliken.LevelEvolution.RootTuple.default_image_extends
+#print axioms BoringMilliken.singletonForest
+#print axioms BoringMilliken.singletonProduct
+#print axioms BoringMilliken.OrderedForest.NodeBoring
+#print axioms BoringMilliken.OrderedForest.nodeBoring_iff_endpoint
+#print axioms BoringMilliken.OrderedForest.nodeBoring_root
+#print axioms BoringMilliken.OrderedForest.BoringNode
+#print axioms BoringMilliken.OrderedForest.exists_stable_boringNode
+#print axioms BoringMilliken.OrderedForest.exists_stable_boringNode_any

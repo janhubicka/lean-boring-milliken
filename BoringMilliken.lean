@@ -33,6 +33,10 @@ import BoringMilliken.ForestThinning
 import BoringMilliken.RequirementFusion
 import BoringMilliken.ForestEndpoints
 import BoringMilliken.RootTuples
+import BoringMilliken.RootPrefix
+import BoringMilliken.RelabelEvolution
+import BoringMilliken.StableColours
+import BoringMilliken.BoringNodeColours
 import BoringMilliken.ForestTuples
 import BoringMilliken.ProductAssembly
 import BoringMilliken.ForestBoundaryGap

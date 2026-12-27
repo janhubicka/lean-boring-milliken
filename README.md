@@ -49,6 +49,11 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   any sequence of finite ordered child sets with unique parents.
 * `LeftStabilization`: the single finite-vector infinite-pigeonhole step used
   in the base-case fusion (not the whole fusion).
+* `StableColours`: for any finite coloring of a preorder, every point has
+  an extension above which the set of reachable colors remains constant.
+  `BoringNodeColours` instantiates this on actual boring nodes of a
+  one-coordinate ambient forest and shows that its root is boring. The
+  tree-specific default-path fusion remains to be constructed.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.
@@ -91,6 +96,14 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 * `HLDiagonal`: a strictly increasing schedule dominates finite families of
   failure bounds, and a finite-color/cofinal-witness lemma supplies one color
   at every level under downward closure.
+* `RelabelEvolution` and `RootPrefix`: relabel every edge of an ordered-level
+  evolution through node-dependent equivalences without changing its node
+  indices. Whole boring path families, boring root tuples, their images, and
+  homogeneous-map witnesses are preserved and reflected; parent decoding
+  across consecutive gaps factors through the intermediate level. Default
+  paths form a jointly boring map, and their image of a boring tuple remains
+  boring and extends the original tuple. The actual
+  compressed forest still needs to be identified with such a relabeling.
 * `RootTuples` and `ForestTuples`: jointly boring root-to-level paths,
   coordinatewise extension, and homogeneity for colorings defined on boring
   tuples. For a boring partial path map containing a tuple in its domain,

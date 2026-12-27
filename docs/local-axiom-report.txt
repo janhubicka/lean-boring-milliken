@@ -327,3 +327,46 @@
 'BoringMilliken.LevelEvolution.gapSafety_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedForest.strongChildSafety_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedForest.strongBoundary_safe_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Prescription.mapChildren_symm_map' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.relabel' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.relabel' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.unlabel' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.relabel_induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.relabel_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.unlabel_induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.unlabel_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.relabel_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.relabelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.relabel' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.relabelTail' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.relabelTail_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.relabel_extends_iff' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.relabel_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.relabel_homogeneous_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StableColours.upperColours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StableColours.mem_upperColours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StableColours.upperColours_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StableColours.exists_stable_upperColours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StableColours.stable_colour_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.root_add' does not depend on any axioms
+'BoringMilliken.LevelEvolution.defaultPathFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.defaultPathFamily_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.defaultPathFamily_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.default_image_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.default_image_extends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.singletonForest' does not depend on any axioms
+'BoringMilliken.singletonProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.NodeBoring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.nodeBoring_iff_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.nodeBoring_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.BoringNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.exists_stable_boringNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.exists_stable_boringNode_any' depends on axioms: [propext, Classical.choice, Quot.sound]

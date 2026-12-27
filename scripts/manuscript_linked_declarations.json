@@ -1384,5 +1384,250 @@
     "blob": "524b953d65386d51067e987b1cbc6a75b459b4d8",
     "status": "relative",
     "marker": "safe successor formula for one strong-subtree gap"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.Prescription.mapChildren_symm_map",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.relabel",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.relabel",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.unlabel",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.relabel_induced",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.relabel_boring_iff",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.unlabel_induced",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.unlabel_boring_iff",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.relabel_boring_iff",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.relabelEquiv",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.relabel",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.relabelTail",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.relabelTail_boring_iff",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.relabel_extends_iff",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.relabel_image",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RelabelEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.relabel_homogeneous_iff",
+    "blob": "dd647c18b3320577468a5e549a28d3db0f80e3aa",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/StableColours.lean",
+    "declaration": "BoringMilliken.StableColours.upperColours",
+    "blob": "c31d3cdd8072522a82391e2afb6fb24acb595411",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/StableColours.lean",
+    "declaration": "BoringMilliken.StableColours.mem_upperColours",
+    "blob": "c31d3cdd8072522a82391e2afb6fb24acb595411",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/StableColours.lean",
+    "declaration": "BoringMilliken.StableColours.upperColours_anti",
+    "blob": "c31d3cdd8072522a82391e2afb6fb24acb595411",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/StableColours.lean",
+    "declaration": "BoringMilliken.StableColours.exists_stable_upperColours",
+    "blob": "c31d3cdd8072522a82391e2afb6fb24acb595411",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/StableColours.lean",
+    "declaration": "BoringMilliken.StableColours.stable_colour_reachable",
+    "blob": "c31d3cdd8072522a82391e2afb6fb24acb595411",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RootPrefix.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.root_add",
+    "blob": "67a7a01c8dc88fd5844550a410f25b5c5fa0e230",
+    "status": "relative",
+    "marker": "homogeneous-map relabelling and finite-colour stabilization"
+  },
+  {
+    "path": "BoringMilliken/RootPrefix.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultPathFamily",
+    "blob": "67a7a01c8dc88fd5844550a410f25b5c5fa0e230",
+    "status": "relative",
+    "marker": "joint boringness and prefixes of default-path extensions"
+  },
+  {
+    "path": "BoringMilliken/RootPrefix.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultPathFamily_node",
+    "blob": "67a7a01c8dc88fd5844550a410f25b5c5fa0e230",
+    "status": "relative",
+    "marker": "joint boringness and prefixes of default-path extensions"
+  },
+  {
+    "path": "BoringMilliken/RootPrefix.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultPathFamily_boring",
+    "blob": "67a7a01c8dc88fd5844550a410f25b5c5fa0e230",
+    "status": "relative",
+    "marker": "joint boringness and prefixes of default-path extensions"
+  },
+  {
+    "path": "BoringMilliken/RootPrefix.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.default_image_boring",
+    "blob": "67a7a01c8dc88fd5844550a410f25b5c5fa0e230",
+    "status": "relative",
+    "marker": "joint boringness and prefixes of default-path extensions"
+  },
+  {
+    "path": "BoringMilliken/RootPrefix.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.default_image_extends",
+    "blob": "67a7a01c8dc88fd5844550a410f25b5c5fa0e230",
+    "status": "relative",
+    "marker": "joint boringness and prefixes of default-path extensions"
+  },
+  {
+    "path": "BoringMilliken/BoringNodeColours.lean",
+    "declaration": "BoringMilliken.singletonForest",
+    "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
+    "status": "relative",
+    "marker": "finite-color stabilization on actual boring nodes"
+  },
+  {
+    "path": "BoringMilliken/BoringNodeColours.lean",
+    "declaration": "BoringMilliken.singletonProduct",
+    "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
+    "status": "relative",
+    "marker": "finite-color stabilization on actual boring nodes"
+  },
+  {
+    "path": "BoringMilliken/BoringNodeColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.NodeBoring",
+    "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
+    "status": "relative",
+    "marker": "finite-color stabilization on actual boring nodes"
+  },
+  {
+    "path": "BoringMilliken/BoringNodeColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.nodeBoring_iff_endpoint",
+    "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
+    "status": "relative",
+    "marker": "finite-color stabilization on actual boring nodes"
+  },
+  {
+    "path": "BoringMilliken/BoringNodeColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.nodeBoring_root",
+    "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
+    "status": "relative",
+    "marker": "finite-color stabilization on actual boring nodes"
+  },
+  {
+    "path": "BoringMilliken/BoringNodeColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.BoringNode",
+    "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
+    "status": "relative",
+    "marker": "finite-color stabilization on actual boring nodes"
+  },
+  {
+    "path": "BoringMilliken/BoringNodeColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.exists_stable_boringNode",
+    "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
+    "status": "relative",
+    "marker": "finite-color stabilization on actual boring nodes"
+  },
+  {
+    "path": "BoringMilliken/BoringNodeColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.exists_stable_boringNode_any",
+    "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
+    "status": "relative",
+    "marker": "finite-color stabilization on actual boring nodes"
   }
 ]

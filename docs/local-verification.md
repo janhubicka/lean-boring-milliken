@@ -5,8 +5,8 @@ cache. No GitHub-hosted runner was used. `bash scripts/audit_all_axioms_local.sh
 completed successfully for the exported library at this checkpoint.
 
 The gate checks dependency pins and source hygiene, local module reachability,
-the exported library build, 198 exact manuscript-linked source/declaration
-references and 275 designated transitive axiom reports. The reports contained
+the exported library build, 233 exact manuscript-linked source/declaration
+references and 310 designated transitive axiom reports. The reports contained
 only the permitted standard axioms (`propext`, `Classical.choice`, and
 `Quot.sound`). It also ran 13 Python parser tests, the exhaustive two-node
 order-sensitivity computation, coupled finite conditioning examples including
@@ -16,8 +16,9 @@ partial-composition example, a binary endpoint reconstruction, a two-level
 coupled long-gap rejection example, a coupled nonboring root tuple whose
 partial extension remains nonboring, a three-node monotone-label example with
 no universally safe middle successor, a nonminimal default successor, an
-independent root permutation, a protected fusion of Boolean sequences, and
-the approximation-projection identity example in the Ramsey-space library.
+independent root permutation, a protected fusion of Boolean sequences, a
+coupled system with all edge labels flipped, a finite-color stabilization
+example, and the approximation-projection identity example in the Ramsey-space library.
 
 The forest adapter imports the original `Milliken.AmbientTree` and preserves
 actual ambient child edges. Its coherent level enumerations are now constructed
@@ -46,7 +47,12 @@ predicate agrees with the actual root-to-endpoint map. An actual boring
 partial endpoint map preserves and reflects tuple boringness when the tuple
 lies in its domain. The product and endpoint-map representations are joined
 across the zero shift, with the image represented by its actual root-indexed
-paths. Transport of colorings and witnesses through compression remains pending.
+paths. Child relabelings at fixed node indices preserve and reflect boring
+paths, tuples and homogeneous witnesses; relating that relabeling to the
+actual compressed ambient forest remains pending. Parent decoding factors
+across consecutive gaps, and default paths jointly extend boring tuples to
+boring tuples. The finite-color minimality argument is checked for
+actual boring nodes of a one-coordinate ambient forest, whose root is boring.
 Default successors, the boring full default map, the monotone-label example,
 the one-gap safe-successor formula for selected strong subtrees, and the
 default formulas for selected strong and retained levels are checked. The full
