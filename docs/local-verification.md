@@ -5,13 +5,13 @@ cache. No GitHub-hosted runner was used. `bash scripts/audit_all_axioms_local.sh
 completed successfully for the exported library at this checkpoint.
 
 The gate checks dependency pins and source hygiene, local module reachability,
-the exported library build, 83 exact manuscript-linked source/declaration
-references and 143 designated transitive axiom reports. The reports contained
+the exported library build, 94 exact manuscript-linked source/declaration
+references and 171 designated transitive axiom reports. The reports contained
 only the permitted standard axioms (`propext`, `Classical.choice`, and
 `Quot.sound`). It also ran 13 Python parser tests, the exhaustive two-node
 order-sensitivity computation, coupled finite conditioning examples including
 an interleaved non-contiguous sublevel and its ordered finite-set enumeration,
-a prefix-dependent long-map and
+a coupled system relabelled through child equivalences, a prefix-dependent long-map and
 partial-composition example, a binary endpoint reconstruction, and
 the approximation-projection identity example in the Ramsey-space library.
 
@@ -22,10 +22,12 @@ parent blocks and the order inside each block. Endpoint-defined extension maps
 at any two ambient levels now have choice-independent basic path maps, and
 restriction, safe adjoining, full boring completion, identity and ordinary
 partial composition are checked. Synchronized Milliken strong subtrees now
-provide the boundary endpoints at their next selected level. When that
-endpoint map is boring, the continuation and induced ordered-safety law are
-checked. Identifying this with the manuscript's full strong-subtree
-predicate and inherited successor order is still pending. The newer
+provide the boundary endpoints at their next selected level. These endpoints
+are the unique selected successors, and their bijection with ambient immediate
+children preserves the given order. When the boundary endpoint map is boring,
+the transported safety predicate is equivalent to boringness of a corresponding
+long path map with the prescribed actual endpoints. Packaging all levels as
+the complete manuscript system and proving its refinement laws are still pending. The newer
 `lean-ramsey-space-todorcevic` revision is pinned at the top level and is
 newer than the revision in the Milliken repository. Only the imported tree
 geometry, Ramsey-space projection and their dependencies were rebuilt for

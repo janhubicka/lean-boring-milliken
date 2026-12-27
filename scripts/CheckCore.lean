@@ -23,6 +23,8 @@ import BoringMilliken.ForestComposition
 import BoringMilliken.BoundaryGap
 import BoringMilliken.ForestBoundaryGap
 import BoringMilliken.StrongBoundary
+import BoringMilliken.SafetyTransport
+import BoringMilliken.StrongSuccessors
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -167,3 +169,31 @@ import BoringMilliken.StrongBoundary
 #print axioms BoringMilliken.OrderedForest.strongBoundaryMap_active
 #print axioms BoringMilliken.OrderedForest.strongBoundaryMap_selected
 #print axioms BoringMilliken.OrderedForest.strongSubtree_gap_exists
+#print axioms BoringMilliken.Prescription.mapChildren_empty
+#print axioms BoringMilliken.Prescription.mapChildren_restrict
+#print axioms BoringMilliken.Prescription.mapChildren_before
+#print axioms BoringMilliken.Prescription.mapChildren_insert
+#print axioms BoringMilliken.OrderedSafety.transport
+#print axioms BoringMilliken.OrderedSafety.transport_boring
+#print axioms BoringMilliken.OrderedForest.EndpointMap.endpoint_order
+#print axioms BoringMilliken.OrderedForest.selected_descendant_unique
+#print axioms BoringMilliken.OrderedForest.strongBoundaryMap_unique
+#print axioms BoringMilliken.OrderedForest.strongBoundaryMap_has_value
+#print axioms BoringMilliken.OrderedForest.strongChildIndex
+#print axioms BoringMilliken.OrderedForest.strongChildIndex_spec
+#print axioms BoringMilliken.OrderedForest.strongChildIndex_selected
+#print axioms BoringMilliken.OrderedForest.strongChildIndex_extends
+#print axioms BoringMilliken.OrderedForest.strongChildIndex_unique
+#print axioms BoringMilliken.OrderedForest.strongChildIndex_independent
+#print axioms BoringMilliken.OrderedForest.strongChildIndex_injective
+#print axioms BoringMilliken.OrderedForest.strongChildIndex_surjective
+#print axioms BoringMilliken.OrderedForest.StrongChildren
+#print axioms BoringMilliken.OrderedForest.strongChildNode_bijective
+#print axioms BoringMilliken.OrderedForest.strongChildEquiv
+#print axioms BoringMilliken.OrderedForest.strongChildIndex_order
+#print axioms BoringMilliken.OrderedForest.strongChildOrderIso
+#print axioms BoringMilliken.OrderedForest.strongChildPullback
+#print axioms BoringMilliken.OrderedForest.strongChildSafety
+#print axioms BoringMilliken.OrderedForest.strongChildSafety_boring_iff
+#print axioms BoringMilliken.OrderedForest.strongGraft_endpoint
+#print axioms BoringMilliken.OrderedForest.strongChildSafety_gap_exists

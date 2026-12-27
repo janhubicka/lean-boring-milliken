@@ -60,8 +60,17 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   their immediate-child boundary to the next selected level of synchronized
   Milliken strong subtrees, and complete its paths. If that map is boring,
   the completion yields an induced ordered-safety system without moving any
-  boundary path. Identifying the resulting child interface and assumptions
-  with all of the manuscript's strong-subtree definitions remains work.
+  boundary path. Packaging the result into the manuscript's complete infinite
+  strong-subtree system remains work.
+* `StrongSuccessors` and `SafetyTransport`: the immediate children of each
+  selected source node correspond bijectively and in order to its actual
+  selected descendants at the next level. Ordered safety transports to these
+  descendants. Assuming the boundary endpoint map is boring, the induced
+  predicate is equivalent to boringness of a corresponding long path map,
+  whose endpoints are exactly the prescribed selected descendants. This checks
+  one gap, not the infinite refinement or projection constructions. The source order of
+  `strongChildOrderIso` is the supplied local child order, not the ambient
+  tree's ancestor order.
 * `Examples`: the at-most-one-right system is ordered-safe but not independent.
 * `Density` and `InfiniteExtraction`: reusable weighted telescoping, averaging,
   and the finite-to-infinite density extraction lemma.
@@ -69,9 +78,8 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   transfer in `RamseySpace.NeighborhoodProjection`.
 
 The approximation-system projection theorem is checked upstream and imported
-directly. The concrete neighbourhood lift for full boring schemes and the
-correspondence with the manuscript's full strong-subtree and induced cone
-systems are not yet formalized.
+directly. The concrete neighbourhood lift for full boring schemes, the full
+infinite strong-subtree system, and induced cone systems are not yet formalized.
 
 For `O : OrderedForest T`, `B : O.BoringSystem`, and an endpoint map
 `F : O.EndpointMap s h`, the proposition `F.Boring B` checks the basic maps

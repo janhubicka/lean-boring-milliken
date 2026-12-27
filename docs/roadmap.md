@@ -38,6 +38,10 @@ the upstream generic theorem under the original local names. The crucial
 geometric image and lifting hypotheses for boring schemes remain to be proved.
 The project uses the newer RamseySpace revision at the root; the complete
 Milliken library has not yet been rebuilt against this revision.
+`Milliken.AmbientTree` currently imports the entire Mathlib umbrella, so
+local checks of modules using it take substantially longer than focused
+imports. A future upstream import cleanup should check downstream modules
+for dependencies that are currently supplied implicitly.
 
 ## Proof obligations, in order
 
@@ -71,10 +75,14 @@ Milliken library has not yet been rebuilt against this revision.
    restricts the second. `StrongBoundary` now enumerates the selected nodes of
    synchronized actual Milliken strong subtrees in ambient order and constructs
    the endpoint map from all their immediate children to their next selected
-   level. Assuming that map is boring, it gives the common continuation and
-   ordered-safety equivalence. Identify this map and hypothesis with the
-   manuscript's boring strong-subtree maps, transport the child order, and
-   convert actual cone families before proving refinement and dense transfer.
+   level. `StrongSuccessors` now proves that these are exactly the selected
+   descendants, constructs an order isomorphism with the ambient children,
+   and transports ordered safety to the actual selected successors. Assuming
+   the boundary map is boring, the induced predicate is equivalent to the
+   boringness of a corresponding long path map with the prescribed actual
+   endpoints. Package the one-gap result as the manuscript's infinite induced system, including its
+   initial root map, and convert cone families before proving refinement and
+   dense transfer.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
    at selected source levels of a strong subtree into a fresh `AmbientTree`,
    and `CompressedSourceRank` identifies its ranks with the selected source
