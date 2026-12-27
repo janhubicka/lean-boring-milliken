@@ -55,9 +55,13 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   Boring maps remain boring, and the zero-gap identity is full and boring.
   The resulting endpoint function does not depend on the safe-choice system
   used in its construction.
-* `GapTransport`: complete a boring boundary continuation and obtain the
-  induced ordered-safety system on selected source nodes. This is conditional
-  on representing the original strong-subtree gap by its boundary paths.
+* `GapTransport`, `BoundaryGap`, `ForestBoundaryGap`, and `StrongBoundary`:
+  enumerate actual selected nodes in ambient order, construct the map from
+  their immediate-child boundary to the next selected level of synchronized
+  Milliken strong subtrees, and complete its paths. If that map is boring,
+  the completion yields an induced ordered-safety system without moving any
+  boundary path. Identifying the resulting child interface and assumptions
+  with all of the manuscript's strong-subtree definitions remains work.
 * `Examples`: the at-most-one-right system is ordered-safe but not independent.
 * `Density` and `InfiniteExtraction`: reusable weighted telescoping, averaging,
   and the finite-to-infinite density extraction lemma.
@@ -66,8 +70,8 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 
 The approximation-system projection theorem is checked upstream and imported
 directly. The concrete neighbourhood lift for full boring schemes and the
-geometric encoding of strong-subtree gaps and induced cone systems are not
-yet formalized.
+correspondence with the manuscript's full strong-subtree and induced cone
+systems are not yet formalized.
 
 For `O : OrderedForest T`, `B : O.BoringSystem`, and an endpoint map
 `F : O.EndpointMap s h`, the proposition `F.Boring B` checks the basic maps

@@ -1,4 +1,5 @@
 import BoringMilliken.SublevelConditioning
+import BoringMilliken.BoundaryGap
 import BoringMilliken.Examples
 
 /-! A non-independent example with free nodes on both sides of a fixed node.
@@ -8,6 +9,19 @@ the fixed boring prescription. -/
 namespace BoringMilliken.SublevelExample
 
 open Examples
+
+/-- A selected level can skip nodes and still be enumerated in the
+ambient order, with exactly the intended range. -/
+def selectedIndices : Finset (Fin 4) := {0, 2}
+
+theorem selectedIndices_range (x : Fin 4) :
+    (∃ i, (OrderedSublevel.ofFinset selectedIndices).index i = x) ↔ x = 0 ∨ x = 2 := by
+  simp [selectedIndices]
+
+theorem selectedIndices_order (i j : Fin selectedIndices.card) :
+    (OrderedSublevel.ofFinset selectedIndices).index i <
+        (OrderedSublevel.ofFinset selectedIndices).index j ↔ i < j :=
+  (OrderedSublevel.ofFinset selectedIndices).lt_iff i j
 
 def evenNodes : OrderedSublevel 2 4 where
   index i := ⟨2 * i.val, by have := i.isLt; omega⟩

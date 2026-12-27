@@ -68,9 +68,13 @@ Milliken library has not yet been rebuilt against this revision.
    proves that identity maps are boring and ordinary partial composition
    preserves boringness, including exact domains and endpoints. At each level
    before the joint the glued step restricts the first map; after the joint it
-   restricts the second. Convert actual strong product subtrees and cone
-   families into the boundary representation, then prove refinement and dense
-   transfer.
+   restricts the second. `StrongBoundary` now enumerates the selected nodes of
+   synchronized actual Milliken strong subtrees in ambient order and constructs
+   the endpoint map from all their immediate children to their next selected
+   level. Assuming that map is boring, it gives the common continuation and
+   ordered-safety equivalence. Identify this map and hypothesis with the
+   manuscript's boring strong-subtree maps, transport the child order, and
+   convert actual cone families before proving refinement and dense transfer.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
    at selected source levels of a strong subtree into a fresh `AmbientTree`,
    and `CompressedSourceRank` identifies its ranks with the selected source

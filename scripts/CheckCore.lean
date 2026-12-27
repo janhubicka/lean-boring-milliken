@@ -20,6 +20,9 @@ import BoringMilliken.EndpointPaths
 import BoringMilliken.ForestEndpoints
 import BoringMilliken.PathComposition
 import BoringMilliken.ForestComposition
+import BoringMilliken.BoundaryGap
+import BoringMilliken.ForestBoundaryGap
+import BoringMilliken.StrongBoundary
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -149,3 +152,18 @@ import BoringMilliken.ForestComposition
 #print axioms BoringMilliken.OrderedForest.EndpointMap.compose_endpoint_independent
 #print axioms BoringMilliken.OrderedForest.identityEndpoint_boring
 #print axioms BoringMilliken.OrderedForest.identityEndpoint_full
+#print axioms BoringMilliken.OrderedSublevel.ofFinset
+#print axioms BoringMilliken.OrderedSublevel.mem_range_ofFinset
+#print axioms BoringMilliken.LevelEvolution.afterFirst_eq_tail
+#print axioms BoringMilliken.LevelEvolution.tail_afterFirst
+#print axioms BoringMilliken.OrderedForest.boundaryPaths_boring
+#print axioms BoringMilliken.OrderedForest.boundaryPaths_node
+#print axioms BoringMilliken.OrderedForest.endpoint_gap_exists
+#print axioms BoringMilliken.OrderedForest.selectedNodes
+#print axioms BoringMilliken.OrderedForest.selectedSublevel_mem
+#print axioms BoringMilliken.OrderedForest.strongSuccessor_exists
+#print axioms BoringMilliken.OrderedForest.strongBoundary_exists
+#print axioms BoringMilliken.OrderedForest.strongBoundaryMap
+#print axioms BoringMilliken.OrderedForest.strongBoundaryMap_active
+#print axioms BoringMilliken.OrderedForest.strongBoundaryMap_selected
+#print axioms BoringMilliken.OrderedForest.strongSubtree_gap_exists

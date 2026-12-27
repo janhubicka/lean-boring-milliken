@@ -16,7 +16,10 @@ import BoringMilliken.ForestEnumeration
 import BoringMilliken.LongMaps
 import BoringMilliken.ForestLongMaps
 import BoringMilliken.GapTransport
+import BoringMilliken.BoundaryGap
 import BoringMilliken.EndpointPaths
 import BoringMilliken.ForestEndpoints
+import BoringMilliken.ForestBoundaryGap
+import BoringMilliken.StrongBoundary
 import BoringMilliken.PathComposition
 import BoringMilliken.ForestComposition

@@ -509,5 +509,75 @@
     "blob": "6ceafd413da85b9f7bba571c912480523c2a89b2",
     "status": "relative",
     "marker": "identity extension maps are full"
+  },
+  {
+    "path": "BoringMilliken/BoundaryGap.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.ofFinset",
+    "blob": "f262696017a7b4e503f2a5c296d6483b684b9924",
+    "status": "relative",
+    "marker": "induced system: ordered selected source nodes"
+  },
+  {
+    "path": "BoringMilliken/BoundaryGap.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.mem_range_ofFinset",
+    "blob": "f262696017a7b4e503f2a5c296d6483b684b9924",
+    "status": "relative",
+    "marker": "induced system: ordered selected source nodes"
+  },
+  {
+    "path": "BoringMilliken/ForestBoundaryGap.lean",
+    "declaration": "BoringMilliken.OrderedForest.boundaryPaths_node",
+    "blob": "279d9e5ca1e81902ed86b07945bb5a215681e029",
+    "status": "partial",
+    "marker": "induced system: represented ambient boundary endpoints"
+  },
+  {
+    "path": "BoringMilliken/ForestBoundaryGap.lean",
+    "declaration": "BoringMilliken.OrderedForest.endpoint_gap_exists",
+    "blob": "279d9e5ca1e81902ed86b07945bb5a215681e029",
+    "status": "partial",
+    "marker": "induced system: represented ambient boundary endpoints"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedSublevel_mem",
+    "blob": "5b0da3e0f52398283f61f75cd579c676b105c932",
+    "status": "partial",
+    "marker": "induced system: strong-subtree boundary map"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongSuccessor_exists",
+    "blob": "5b0da3e0f52398283f61f75cd579c676b105c932",
+    "status": "partial",
+    "marker": "induced system: strong-subtree boundary map"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundaryMap_active",
+    "blob": "5b0da3e0f52398283f61f75cd579c676b105c932",
+    "status": "partial",
+    "marker": "induced system: strong-subtree boundary map"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundaryMap_selected",
+    "blob": "5b0da3e0f52398283f61f75cd579c676b105c932",
+    "status": "partial",
+    "marker": "induced system: strong-subtree boundary map"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongSubtree_gap_exists",
+    "blob": "5b0da3e0f52398283f61f75cd579c676b105c932",
+    "status": "partial",
+    "marker": "induced system: strong-subtree boundary map"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundaryMap",
+    "blob": "5b0da3e0f52398283f61f75cd579c676b105c932",
+    "status": "relative",
+    "marker": "induced system: actual selected boundary endpoints"
   }
 ]
