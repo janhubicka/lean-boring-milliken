@@ -1,4 +1,5 @@
 import BoringMilliken.HomogeneousRestriction
+import BoringMilliken.RelabelHasHomogeneous
 
 /-! A two-root binary evolution with a coupled initial safety rule. -/
 
@@ -143,5 +144,41 @@ example : ∃ (R : (E.tail (0 + 1)).PathFamily) (hR : R.Boring (fun _ => True) (
   intro y hy
   have hc := hh y hy
   simpa only [RootTuple.colour_cast] using hc
+
+/-- Flip the labels without changing the actual binary-tree targets. -/
+def flippedLabel : Bool ≃ Bool where
+  toFun := Bool.not
+  invFun := Bool.not
+  left_inv := by intro b; cases b <;> rfl
+  right_inv := by intro b; cases b <;> rfl
+
+abbrev flippedEvolution : LevelEvolution :=
+  E.relabel (fun _ _ => Bool) (fun _ _ => flippedLabel)
+
+/-- Construct the decoder directly, independently of the transport operation. -/
+def flippedDecoder : flippedEvolution.ParentEdges where
+  parent := D.parent
+  child k y := !(D.child k y)
+  target_eq := by
+    intro k y
+    change E.target k (D.parent k y) (Bool.not (Bool.not (D.child k y))) = y
+    simpa using D.target_eq k y
+
+theorem binary_target_injective (k : Nat) (x : Fin (E.width k)) :
+    Function.Injective (E.target k x) := by
+  intro a b hab
+  have hv := congrArg Fin.val hab
+  change 2 * x.val + (if a then 1 else 0) =
+    2 * x.val + (if b then 1 else 0) at hv
+  cases a <;> cases b <;> simp_all
+
+/-- The nonconstant parity colouring still has its homogeneous witness after
+the coupled system's child labels and decoder are changed. -/
+example : RootTuple.HasHomogeneous flippedEvolution flippedDecoder 0
+    (RootTuple.relabelEquiv E (fun _ _ => Bool) (fun _ _ => flippedLabel) 0 base)
+    (RootTuple.relabelColour E (fun _ _ => Bool) (fun _ _ => flippedLabel) colour) 2 true := by
+  apply (RootTuple.relabel_hasHomogeneous_iff_anyDecoder E (fun _ _ => Bool)
+    (fun _ _ => flippedLabel) D flippedDecoder binary_target_injective 0 base colour 2 true).2
+  exact ⟨1, laterMap, laterBoring, laterHomogeneous⟩
 
 end BoringMilliken.LongGapExample

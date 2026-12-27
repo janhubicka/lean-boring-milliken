@@ -1,0 +1,5 @@
+import BoringMilliken.RelabelHasHomogeneous
+
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabelColour
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabel_hasHomogeneous_iff
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabel_hasHomogeneous_iff_anyDecoder

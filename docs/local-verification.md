@@ -99,3 +99,20 @@ This additional check does not validate the compressed-tree construction or
 the SD-to-DS transfer. The complete audit recorded above predates this new
 module and must be rerun for the resulting full project snapshot. The local
 Mathlib dependency cache was lost before that rerun could be completed.
+
+## Homogeneous witnesses under relabelling
+
+The import closure of `RelabelEvolution` and `HomogeneousRestriction` was
+reconstructed from the pinned source revisions and rebuilt locally with the
+pinned Lean compiler. `RelabelHasHomogeneous.lean` proves that existence of a
+full homogeneous witness is equivalent in both directions under dependent
+child relabellings, preserving the base, source level and colour. If the
+original edge targets are injective, the parent decoder on the relabelled
+evolution may be independently constructed. The test in
+`scripts/CheckHomogeneousRestriction.lean` applies this result to a coupled
+two-root binary system with a nonconstant parity colouring and flipped child
+labels. The transitive axiom report is `docs/local-relabel-homogeneous-axioms.txt`.
+
+This checks the generic witness transport against the real, pinned library
+definitions. It does not construct the compressed forest, prove the complete
+SD-to-DS implication, or replace a full local Lake audit of the project.

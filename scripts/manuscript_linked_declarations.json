@@ -2147,5 +2147,12 @@
     "blob": "9f21cef591c0c12656f0563dc96fd2dd6bdedc5b",
     "status": "partial",
     "marker": "SD-to-DS decoder uniqueness (local auxiliary result)"
+  },
+  {
+    "path": "BoringMilliken/RelabelHasHomogeneous.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.relabel_hasHomogeneous_iff_anyDecoder",
+    "blob": "98b01a819ab48025444dced1bbfe6e43e6a2a605",
+    "status": "partial",
+    "marker": "SD-to-DS homogeneous witness transport under relabelling"
   }
 ]

@@ -105,7 +105,11 @@ for dependencies that are currently supplied implicitly.
    unshifted indices, representing images by their actual root-indexed paths.
    `RelabelEvolution` proves preservation and reflection of boring long maps,
    tuples, tuple images and homogeneous witnesses under arbitrary dependent
-   child equivalences with fixed node indices. `HomogeneousRestriction` proves
+   child equivalences with fixed node indices. `RelabelHasHomogeneous` also
+   transports existence of a homogeneous witness, preserving the base,
+   source level and colour; when the target edges are injective, the decoder
+   on the relabelled evolution may be chosen independently.
+   `HomogeneousRestriction` proves
    full default-path restriction and the common-color consequence, and
    `ForestHomogeneousRestriction` checks the same for actual full endpoint maps.
    `ProductColourTransport` identifies actual boring products and their

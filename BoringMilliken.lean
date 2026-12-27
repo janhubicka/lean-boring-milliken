@@ -36,6 +36,7 @@ import BoringMilliken.ForestEndpoints
 import BoringMilliken.RootTuples
 import BoringMilliken.RootPrefix
 import BoringMilliken.RelabelEvolution
+import BoringMilliken.RelabelHasHomogeneous
 import BoringMilliken.StableColours
 import BoringMilliken.BoringNodeColours
 import BoringMilliken.HomogeneousRestriction

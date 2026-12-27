@@ -1,6 +1,7 @@
 import BoringMilliken.SafeForest
 import BoringMilliken.RootPrefix
 import BoringMilliken.RelabelEvolution
+import BoringMilliken.RelabelHasHomogeneous
 import BoringMilliken.StableColours
 import BoringMilliken.BoringNodeColours
 import BoringMilliken.HomogeneousRestriction
@@ -132,6 +133,9 @@ import BoringMilliken.StrongSuccessors
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.parent_target
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.eq_of_child_target_injective
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.eq_of_edges_injective
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabelColour
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabel_hasHomogeneous_iff
+#print axioms BoringMilliken.LevelEvolution.RootTuple.relabel_hasHomogeneous_iff_anyDecoder
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.root_node
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.node_eq_of_end
 #print axioms BoringMilliken.LevelEvolution.ParentEdges.induced_eq_of_endpoints

@@ -1,0 +1,7 @@
+'BoringMilliken.LevelEvolution.RootTuple.relabelColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.relabel_hasHomogeneous_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.relabel_hasHomogeneous_iff_anyDecoder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
