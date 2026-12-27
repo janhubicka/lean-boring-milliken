@@ -2322,5 +2322,54 @@
     "blob": "a243ea45b404ed375f24c1f32aaef7b483a68593",
     "status": "partial",
     "marker": "SD-to-DS compressed product correspondence preserves actual nodes"
+  },
+  {
+    "path": "BoringMilliken/FinitePriority.lean",
+    "declaration": "BoringMilliken.LevelEvolution.complete_single_path",
+    "blob": "1435ff7a17f0aa2ce2be7a45eda61dab291c1f0d",
+    "status": "partial",
+    "marker": "base case safely completes a prescribed path with defaults to the left"
+  },
+  {
+    "path": "BoringMilliken/FinitePriority.lean",
+    "declaration": "BoringMilliken.LevelEvolution.finite_priority",
+    "blob": "1435ff7a17f0aa2ce2be7a45eda61dab291c1f0d",
+    "status": "partial",
+    "marker": "base case ordered finite processing"
+  },
+  {
+    "path": "BoringMilliken/OneDimensionalBase.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.below_trans",
+    "blob": "3d184727333f2b8cb4b19c1c29c1a9b87a6c4cda",
+    "status": "partial",
+    "marker": "base case boring extension is transitive"
+  },
+  {
+    "path": "BoringMilliken/OneDimensionalBase.lean",
+    "declaration": "BoringMilliken.LevelEvolution.default_colour_stable_of_step",
+    "blob": "3d184727333f2b8cb4b19c1c29c1a9b87a6c4cda",
+    "status": "partial",
+    "marker": "base case default stability extends to long paths"
+  },
+  {
+    "path": "BoringMilliken/OneDimensionalBase.lean",
+    "declaration": "BoringMilliken.LevelEvolution.one_dimensional_homogeneous_of_stable",
+    "blob": "3d184727333f2b8cb4b19c1c29c1a9b87a6c4cda",
+    "status": "partial",
+    "marker": "base case homogeneous map from a stable base and reachable color"
+  },
+  {
+    "path": "BoringMilliken/OneDimensionalBase.lean",
+    "declaration": "BoringMilliken.LevelEvolution.one_dimensional_somewhereDense_of_defaultStep",
+    "blob": "3d184727333f2b8cb4b19c1c29c1a9b87a6c4cda",
+    "status": "partial",
+    "marker": "base case somewhere dense under default successor stability"
+  },
+  {
+    "path": "BoringMilliken/ForestBase.lean",
+    "declaration": "BoringMilliken.OrderedForest.oneDimensional_product_somewhereDense_of_defaultStep",
+    "blob": "ec23cdebcd5198323dd97e7a41165eacf04a375f",
+    "status": "partial",
+    "marker": "base case actual forest product somewhere dense under default successor stability"
   }
 ]

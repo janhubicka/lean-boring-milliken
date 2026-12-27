@@ -189,3 +189,25 @@ manuscript crosswalk was checked using those fresh reports together with the
 earlier checkpoint's reports; this is not a new whole-project axiom audit.
 The reduced-import facade limitation above still applies, and the standard
 full Lake build of this snapshot remains open.
+
+## The finite one-dimensional base-case construction
+
+`FinitePriority` completes a single boring path to a full boring map while
+keeping every earlier node on its default path, and iterates this in order.
+It needs no independence between nodes. `OneDimensionalBase` forms a
+preorder of boring root tuples, uses finite-color minimality to choose the
+stable base and color, and proves that stability under one default successor
+implies the required homogeneous map. `ForestBase` transports the result to
+actual boring products and full endpoint maps in a one-coordinate forest.
+
+The one-step default-color stability is an explicit hypothesis, not a proof
+that the manuscript's stabilized strong subtree exists. The infinite fusion
+and transfer from that strong subtree to the original forest are still open.
+The coupled at-most-one-right binary example checks a nonconstant coloring,
+verifies non-independence, and applies the conditional theorem locally.
+All 13 new exported declarations were replayed against the pinned source
+reconstruction and separately checked for transitive axioms in
+`docs/local-one-dimensional-axioms.txt`. The 339-entry manuscript crosswalk
+was checked using these new reports alongside the prior checkpoint reports,
+not a fresh whole-project audit. The standard complete Lake build is still
+pending, as explained above.

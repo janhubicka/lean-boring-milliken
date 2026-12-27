@@ -1,0 +1,15 @@
+import BoringMilliken.ForestBase
+
+#print axioms BoringMilliken.LevelEvolution.complete_single_path
+#print axioms BoringMilliken.LevelEvolution.finite_priority
+#print axioms BoringMilliken.LevelEvolution.RootTuple.Below
+#print axioms BoringMilliken.LevelEvolution.RootTuple.below_refl
+#print axioms BoringMilliken.LevelEvolution.RootTuple.below_trans
+#print axioms BoringMilliken.LevelEvolution.BoringPoint
+#print axioms BoringMilliken.LevelEvolution.boringPointPreorder
+#print axioms BoringMilliken.LevelEvolution.default_colour_stable_of_step
+#print axioms BoringMilliken.LevelEvolution.one_dimensional_homogeneous_of_stable
+#print axioms BoringMilliken.LevelEvolution.one_dimensional_somewhereDense_of_defaultStable
+#print axioms BoringMilliken.LevelEvolution.one_dimensional_somewhereDense_of_defaultStep
+#print axioms BoringMilliken.OrderedForest.singleton_width_zero
+#print axioms BoringMilliken.OrderedForest.oneDimensional_product_somewhereDense_of_defaultStep

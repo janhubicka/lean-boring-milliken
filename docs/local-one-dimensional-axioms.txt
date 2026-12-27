@@ -1,0 +1,21 @@
+'BoringMilliken.LevelEvolution.complete_single_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.finite_priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.Below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.below_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.below_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BoringPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.boringPointPreorder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.default_colour_stable_of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.one_dimensional_homogeneous_of_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.one_dimensional_somewhereDense_of_defaultStable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.one_dimensional_somewhereDense_of_defaultStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.singleton_width_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.oneDimensional_product_somewhereDense_of_defaultStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

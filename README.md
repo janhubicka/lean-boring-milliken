@@ -59,6 +59,13 @@ See `docs/local-verification.md` for the precise boundary.
   `BoringNodeColours` instantiates this on actual boring nodes of a
   one-coordinate ambient forest and shows that its root is boring. The
   tree-specific default-path fusion remains to be constructed.
+* `FinitePriority`, `OneDimensionalBase`, and `ForestBase`: a single boring
+  path can be completed while nodes to its left follow defaults; processing
+  finitely many nodes in order preserves earlier good images. For a
+  one-coordinate actual forest, the somewhere-dense conclusion follows if
+  the colouring is stable under every boring node's default successor.
+  The construction of such a stable strong subtree and transfer back to the
+  original forest remain open.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.

@@ -17,6 +17,7 @@ lake env lean scripts/CheckLongGapSafety.lean
 lake env lean scripts/CheckMonotoneSafety.lean
 lake env lean scripts/CheckContinuation.lean
 lake env lean scripts/CheckHomogeneousRestriction.lean
+lake env lean scripts/CheckOneDimensionalBase.lean
 lake env lean scripts/CheckRequirementFusion.lean
 lake env lean scripts/CheckBinaryEndpoint.lean
 lake env lean scripts/CheckAbstractEllentuck.lean > proof-audit/abstract-ellentuck.log 2>&1

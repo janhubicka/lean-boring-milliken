@@ -56,6 +56,9 @@ import BoringMilliken.ForestHomogeneousRestriction
 import BoringMilliken.ProductColourTransport
 import BoringMilliken.ProductHomogeneousRestriction
 import BoringMilliken.ProductFailureSchedule
+import BoringMilliken.FinitePriority
+import BoringMilliken.OneDimensionalBase
+import BoringMilliken.ForestBase
 import BoringMilliken.ForestTuples
 import BoringMilliken.ProductAssembly
 import BoringMilliken.ForestBoundaryGap
