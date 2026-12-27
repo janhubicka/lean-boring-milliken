@@ -5,8 +5,8 @@ cache. No GitHub-hosted runner was used. `bash scripts/audit_all_axioms_local.sh
 completed successfully for the exported library at this checkpoint.
 
 The gate checks dependency pins and source hygiene, local module reachability,
-the exported library build, 233 exact manuscript-linked source/declaration
-references and 310 designated transitive axiom reports. The reports contained
+the exported library build, 306 exact manuscript-linked source/declaration
+references and 383 designated transitive axiom reports. The reports contained
 only the permitted standard axioms (`propext`, `Classical.choice`, and
 `Quot.sound`). It also ran 13 Python parser tests, the exhaustive two-node
 order-sensitivity computation, coupled finite conditioning examples including
@@ -18,7 +18,8 @@ partial extension remains nonboring, a three-node monotone-label example with
 no universally safe middle successor, a nonminimal default successor, an
 independent root permutation, a protected fusion of Boolean sequences, a
 coupled system with all edge labels flipped, a finite-color stabilization
-example, and the approximation-projection identity example in the Ramsey-space library.
+example, a two-root binary restriction with a nonconstant parity coloring,
+and the approximation-projection identity example in the Ramsey-space library.
 
 The forest adapter imports the original `Milliken.AmbientTree` and preserves
 actual ambient child edges. Its coherent level enumerations are now constructed
@@ -51,7 +52,15 @@ paths. Child relabelings at fixed node indices preserve and reflect boring
 paths, tuples and homogeneous witnesses; relating that relabeling to the
 actual compressed ambient forest remains pending. Parent decoding factors
 across consecutive gaps, and default paths jointly extend boring tuples to
-boring tuples. The finite-color minimality argument is checked for
+boring tuples. Default-path restriction of full homogeneous endpoint maps,
+including the exact composite endpoint formula and finite-color cofinal
+consequence, is checked both for root-indexed tuples and for actual boring
+products, whose componentwise extension and colorings agree under the
+correspondence. Product images agree with actual map endpoints in every tree
+coordinate. Failure of the dense homogeneous conclusion yields a strictly
+increasing schedule on which no homogeneous endpoint map exists above an
+earlier scheduled base; transport from compressed trees is still pending.
+The finite-color minimality argument is checked for
 actual boring nodes of a one-coordinate ambient forest, whose root is boring.
 Default successors, the boring full default map, the monotone-label example,
 the one-gap safe-successor formula for selected strong subtrees, and the

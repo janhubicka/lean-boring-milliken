@@ -105,10 +105,22 @@ for dependencies that are currently supplied implicitly.
    unshifted indices, representing images by their actual root-indexed paths.
    `RelabelEvolution` proves preservation and reflection of boring long maps,
    tuples, tuple images and homogeneous witnesses under arbitrary dependent
-   child equivalences with fixed node indices. `RootPrefix` factors decoding
-   through intermediate levels and proves that a default-path extension of a
-   boring tuple is boring and retains its prefix. Instantiate this transport with the actual
-   compressed-tree equivalence to transfer colorings and witnesses.
+   child equivalences with fixed node indices. `HomogeneousRestriction` proves
+   full default-path restriction and the common-color consequence, and
+   `ForestHomogeneousRestriction` checks the same for actual full endpoint maps.
+   `ProductColourTransport` identifies actual boring products and their
+   colorings with boring root tuples, matches componentwise product extension
+   to root-tuple extension, and proves the homogeneity correspondence.
+   `ProductHomogeneousRestriction` checks the endpoint formula, restriction,
+   and cofinal fixed-color consequence on those actual products.
+   `ProductFailureSchedule` derives the positive failure bounds from failure
+   of the dense conclusion and constructs a strictly increasing schedule on
+   which no homogeneous endpoint map exists above an earlier scheduled base.
+   The next selected level is exactly the maximum of all earlier failure
+   bounds, as in the manuscript. Its left paths are called default paths in
+   the Lean interfaces.
+   Instantiate the somewhere-dense witness transport with the actual compressed
+   trees to complete the contradiction.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
    at selected source levels of a strong subtree into a fresh `AmbientTree`,
    and `CompressedSourceRank` identifies its ranks with the selected source

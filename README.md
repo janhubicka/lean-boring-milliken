@@ -31,7 +31,9 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   necessarily the least child. The full default map is boring; defaults
   agree with original default paths across retained levels and with the
   boundary-map images of ambient defaults in selected strong subtrees.
-  Older `left`-named declarations remain available for compatibility.
+  The current manuscript calls this choice `Left`; the Lean `default` names
+  refer to the same distinguished successor. `left`-named declarations also
+  remain available.
 * `SafeInduced` and `SafeForest`: for one selected-level gap, the induced
   safe successor for any prescription is the boundary-map image of the
   ambient safe successor for the pulled-back prescription.
@@ -96,6 +98,16 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 * `HLDiagonal`: a strictly increasing schedule dominates finite families of
   failure bounds, and a finite-color/cofinal-witness lemma supplies one color
   at every level under downward closure.
+* `HomogeneousRestriction` and `ForestHomogeneousRestriction`: a full boring
+  homogeneous endpoint map can be restricted to an earlier source level by
+  first following default paths. The endpoint formula, boringness, base and
+  color are preserved. Cofinally many such maps admit one common color at all
+  earlier source levels. `ProductHomogeneousRestriction` states these results
+  for actual boring products and componentwise extension.
+* `ProductFailureSchedule`: if the dense homogeneous conclusion fails, the
+  finite sets of boring products yield a strictly increasing schedule starting
+  at zero on which no later-level homogeneous map exists above an earlier
+  scheduled base. Transporting a witness from the compressed forest remains.
 * `RelabelEvolution` and `RootPrefix`: relabel every edge of an ordered-level
   evolution through node-dependent equivalences without changing its node
   indices. Whole boring path families, boring root tuples, their images, and
@@ -114,8 +126,11 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   preserves and reflects root-tuple boringness on its domain, and the path
   images are its actual endpoints. `ProductAssembly` joins the product and
   endpoint-map representations across the zero shift: the product-tuple
-  image is represented by its actual root-indexed paths. Transporting
-  homogeneous colorings through compression remains work.
+  image is represented by its actual root-indexed paths.
+  `ProductColourTransport` identifies actual boring level products with
+  boring root tuples, transports colorings bijectively, and identifies
+  coordinatewise product extension with root-tuple extension. Transporting
+  witnesses through compression remains work.
 * `RequirementFusion`: a generic protected fusion meets finitely many
   hereditary, locally refinable requirements at each stage, assuming fusion
   completeness. Upstream `Finitization.fusionComplete_of_isMetricallyClosed`

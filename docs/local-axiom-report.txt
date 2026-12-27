@@ -370,3 +370,118 @@
 'BoringMilliken.OrderedForest.BoringNode' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedForest.exists_stable_boringNode' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedForest.exists_stable_boringNode_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.castLevel' does not depend on any axioms
+'BoringMilliken.LevelEvolution.RootTuple.castLevel_apply_heq' does not depend on any axioms
+'BoringMilliken.LevelEvolution.RootTuple.castBoringLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.boring_extends_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.defaultImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.default_image_extends_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.defaultImageAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.defaultImageAbove_extends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.homogeneous_default_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.castIndex' does not depend on any axioms
+'BoringMilliken.LevelEvolution.castIndex_heq' does not depend on any axioms
+'BoringMilliken.LevelEvolution.transport_path_boring_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.compose_default_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.homogeneous_restrict_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.colour_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.HasHomogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.hasHomogeneous_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.cofinal_homogeneous_one_colour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.fullEndpointOfPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.fullEndpointOfPaths_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.fullEndpointOfPaths_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.fullEndpointOfPaths_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.fullPaths_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.full_endpoint_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.fullEndpointOfPaths_homogeneous_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.endpoint_homogeneous_restrict_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.EndpointHasHomogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.endpointHasHomogeneous_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.endpointHasHomogeneous_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.endpoint_cofinal_homogeneous_one_colour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.BoringProductTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringProductTailEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringProductRootEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productColourToRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productColourToRoots_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.parent_unique' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.root_unique' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.extends_decoder_iff' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.RootTuple.transportEvolution' does not depend on any axioms
+'BoringMilliken.LevelEvolution.ParentEdges.transportEvolution' does not depend on any axioms
+'BoringMilliken.LevelEvolution.RootTuple.extends_transport' does not depend on any axioms
+'BoringMilliken.OrderedForest.zeroShift_path_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringProduct_extends_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringProduct_extends_iff_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringProductImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringProductImage_root_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.ProductHomogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productHomogeneous_iff_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.castBoringProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringProductRootEquiv_symm_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringProductImage_endpoint_root_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.productEndpoint_homogeneous_restrict_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.ProductEndpointHasHomogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productEndpointHasHomogeneous_iff_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.productEndpointHasHomogeneous_down' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.productEndpoint_cofinal_homogeneous_one_colour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringProductRootEquiv_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringProductImage_endpoint_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringProductFintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.NoDenseProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.ProductDenseConclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.noDenseProduct_of_notDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productEndpoint_eventual_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.productFailureBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productFailureBound_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productFailureLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productFailureLevels_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productFailureLevels_dominate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productFailureLevels_no_homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.productFailureSchedule_of_notDense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringProduct_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.maxProductFailureBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productFailureLevels_succ_eq_boundUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

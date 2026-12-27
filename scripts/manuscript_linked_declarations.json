@@ -1629,5 +1629,516 @@
     "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
     "status": "relative",
     "marker": "finite-color stabilization on actual boring nodes"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.castLevel",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.castLevel_apply_heq",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.castBoringLevel",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.boring_extends_trans",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.defaultImage",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.default_image_extends_base",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.defaultImageAbove",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.defaultImageAbove_extends",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.homogeneous_default_image",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.castIndex",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.castIndex_heq",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.transport_path_boring_full",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.compose_default_paths",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.homogeneous_restrict_default",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.colour_cast",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.HasHomogeneous",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.hasHomogeneous_down",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/HomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.cofinal_homogeneous_one_colour",
+    "blob": "b52cf4d4cb1dcee7e264c705bce64089fed4178a",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.fullEndpointOfPaths",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.fullEndpointOfPaths_endpoint",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.fullEndpointOfPaths_active",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.fullEndpointOfPaths_boring_iff",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.fullPaths_boring",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.full_endpoint_spec",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.fullEndpointOfPaths_homogeneous_iff",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.endpoint_homogeneous_restrict_default",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointHasHomogeneous",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.endpointHasHomogeneous_iff",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.endpointHasHomogeneous_down",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ForestHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.endpoint_cofinal_homogeneous_one_colour",
+    "blob": "f1ef432b44b42b9dabb8d131b0892f6bdd77cc78",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.BoringProductTuple",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProductTailEquiv",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProductRootEquiv",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.productColourToRoots",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.productColourToRoots_apply",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction and color transport"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.parent_unique",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.root_unique",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.extends_decoder_iff",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.transportEvolution",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.transportEvolution",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.extends_transport",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.zeroShift_path_ancestor",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProduct_extends_iff",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProduct_extends_iff_root",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProductImage",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProductImage_root_spec",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.ProductHomogeneous",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.productHomogeneous_iff_root",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.castBoringProduct",
+    "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProductRootEquiv_symm_cast",
+    "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProductImage_endpoint_root_spec",
+    "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.productEndpoint_homogeneous_restrict_default",
+    "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.ProductEndpointHasHomogeneous",
+    "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.productEndpointHasHomogeneous_iff_root",
+    "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.productEndpointHasHomogeneous_down",
+    "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.productEndpoint_cofinal_homogeneous_one_colour",
+    "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+    "status": "relative",
+    "marker": "homogeneous restriction for actual boring products"
+  },
+  {
+    "path": "BoringMilliken/ProductColourTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProductRootEquiv_component",
+    "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+    "status": "relative",
+    "marker": "componentwise actual product endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProductImage_endpoint_component",
+    "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+    "status": "relative",
+    "marker": "componentwise actual product endpoint correspondence"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProductFintype",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.NoDenseProduct",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.ProductDenseConclusion",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.noDenseProduct_of_notDense",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.productEndpoint_eventual_failure",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.productFailureBound",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.productFailureBound_spec",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.productFailureLevels",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.productFailureLevels_strict",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.productFailureLevels_dominate",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.productFailureLevels_no_homogeneous",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.productFailureSchedule_of_notDense",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringProduct_nonempty",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.maxProductFailureBound",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
+  },
+  {
+    "path": "BoringMilliken/ProductFailureSchedule.lean",
+    "declaration": "BoringMilliken.OrderedForest.productFailureLevels_succ_eq_boundUpTo",
+    "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+    "status": "relative",
+    "marker": "SD-to-DS failure bounds and retained schedule"
   }
 ]

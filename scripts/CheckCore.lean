@@ -3,6 +3,11 @@ import BoringMilliken.RootPrefix
 import BoringMilliken.RelabelEvolution
 import BoringMilliken.StableColours
 import BoringMilliken.BoringNodeColours
+import BoringMilliken.HomogeneousRestriction
+import BoringMilliken.ForestHomogeneousRestriction
+import BoringMilliken.ProductColourTransport
+import BoringMilliken.ProductHomogeneousRestriction
+import BoringMilliken.ProductFailureSchedule
 import BoringMilliken.SafeInduced
 import BoringMilliken.ProductAssembly
 import BoringMilliken.MonotoneSafety
@@ -362,3 +367,76 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.BoringNode
 #print axioms BoringMilliken.OrderedForest.exists_stable_boringNode
 #print axioms BoringMilliken.OrderedForest.exists_stable_boringNode_any
+#print axioms BoringMilliken.LevelEvolution.RootTuple.castLevel
+#print axioms BoringMilliken.LevelEvolution.RootTuple.castLevel_apply_heq
+#print axioms BoringMilliken.LevelEvolution.RootTuple.castBoringLevel
+#print axioms BoringMilliken.LevelEvolution.RootTuple.boring_extends_trans
+#print axioms BoringMilliken.LevelEvolution.RootTuple.defaultImage
+#print axioms BoringMilliken.LevelEvolution.RootTuple.default_image_extends_base
+#print axioms BoringMilliken.LevelEvolution.RootTuple.defaultImageAbove
+#print axioms BoringMilliken.LevelEvolution.RootTuple.defaultImageAbove_extends
+#print axioms BoringMilliken.LevelEvolution.RootTuple.homogeneous_default_image
+#print axioms BoringMilliken.LevelEvolution.castIndex
+#print axioms BoringMilliken.LevelEvolution.castIndex_heq
+#print axioms BoringMilliken.LevelEvolution.transport_path_boring_full
+#print axioms BoringMilliken.LevelEvolution.compose_default_paths
+#print axioms BoringMilliken.LevelEvolution.RootTuple.homogeneous_restrict_default
+#print axioms BoringMilliken.LevelEvolution.RootTuple.colour_cast
+#print axioms BoringMilliken.LevelEvolution.RootTuple.HasHomogeneous
+#print axioms BoringMilliken.LevelEvolution.RootTuple.hasHomogeneous_down
+#print axioms BoringMilliken.LevelEvolution.RootTuple.cofinal_homogeneous_one_colour
+#print axioms BoringMilliken.OrderedForest.fullEndpointOfPaths
+#print axioms BoringMilliken.OrderedForest.fullEndpointOfPaths_endpoint
+#print axioms BoringMilliken.OrderedForest.fullEndpointOfPaths_active
+#print axioms BoringMilliken.OrderedForest.fullEndpointOfPaths_boring_iff
+#print axioms BoringMilliken.OrderedForest.EndpointMap.fullPaths_boring
+#print axioms BoringMilliken.OrderedForest.EndpointMap.full_endpoint_spec
+#print axioms BoringMilliken.OrderedForest.fullEndpointOfPaths_homogeneous_iff
+#print axioms BoringMilliken.OrderedForest.endpoint_homogeneous_restrict_default
+#print axioms BoringMilliken.OrderedForest.EndpointHasHomogeneous
+#print axioms BoringMilliken.OrderedForest.endpointHasHomogeneous_iff
+#print axioms BoringMilliken.OrderedForest.endpointHasHomogeneous_down
+#print axioms BoringMilliken.OrderedForest.endpoint_cofinal_homogeneous_one_colour
+#print axioms BoringMilliken.OrderedForest.BoringProductTuple
+#print axioms BoringMilliken.OrderedForest.boringProductTailEquiv
+#print axioms BoringMilliken.OrderedForest.boringProductRootEquiv
+#print axioms BoringMilliken.OrderedForest.productColourToRoots
+#print axioms BoringMilliken.OrderedForest.productColourToRoots_apply
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.parent_unique
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.root_unique
+#print axioms BoringMilliken.LevelEvolution.RootTuple.extends_decoder_iff
+#print axioms BoringMilliken.LevelEvolution.RootTuple.transportEvolution
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.transportEvolution
+#print axioms BoringMilliken.LevelEvolution.RootTuple.extends_transport
+#print axioms BoringMilliken.OrderedForest.zeroShift_path_ancestor
+#print axioms BoringMilliken.OrderedForest.boringProduct_extends_iff
+#print axioms BoringMilliken.OrderedForest.boringProduct_extends_iff_root
+#print axioms BoringMilliken.OrderedForest.boringProductImage
+#print axioms BoringMilliken.OrderedForest.boringProductImage_root_spec
+#print axioms BoringMilliken.OrderedForest.ProductHomogeneous
+#print axioms BoringMilliken.OrderedForest.productHomogeneous_iff_root
+#print axioms BoringMilliken.OrderedForest.castBoringProduct
+#print axioms BoringMilliken.OrderedForest.boringProductRootEquiv_symm_cast
+#print axioms BoringMilliken.OrderedForest.boringProductImage_endpoint_root_spec
+#print axioms BoringMilliken.OrderedForest.productEndpoint_homogeneous_restrict_default
+#print axioms BoringMilliken.OrderedForest.ProductEndpointHasHomogeneous
+#print axioms BoringMilliken.OrderedForest.productEndpointHasHomogeneous_iff_root
+#print axioms BoringMilliken.OrderedForest.productEndpointHasHomogeneous_down
+#print axioms BoringMilliken.OrderedForest.productEndpoint_cofinal_homogeneous_one_colour
+#print axioms BoringMilliken.OrderedForest.boringProductRootEquiv_component
+#print axioms BoringMilliken.OrderedForest.boringProductImage_endpoint_component
+#print axioms BoringMilliken.OrderedForest.boringProductFintype
+#print axioms BoringMilliken.OrderedForest.NoDenseProduct
+#print axioms BoringMilliken.OrderedForest.ProductDenseConclusion
+#print axioms BoringMilliken.OrderedForest.noDenseProduct_of_notDense
+#print axioms BoringMilliken.OrderedForest.productEndpoint_eventual_failure
+#print axioms BoringMilliken.OrderedForest.productFailureBound
+#print axioms BoringMilliken.OrderedForest.productFailureBound_spec
+#print axioms BoringMilliken.OrderedForest.productFailureLevels
+#print axioms BoringMilliken.OrderedForest.productFailureLevels_strict
+#print axioms BoringMilliken.OrderedForest.productFailureLevels_dominate
+#print axioms BoringMilliken.OrderedForest.productFailureLevels_no_homogeneous
+#print axioms BoringMilliken.OrderedForest.productFailureSchedule_of_notDense
+#print axioms BoringMilliken.OrderedForest.boringProduct_nonempty
+#print axioms BoringMilliken.OrderedForest.maxProductFailureBound
+#print axioms BoringMilliken.OrderedForest.productFailureLevels_succ_eq_boundUpTo
