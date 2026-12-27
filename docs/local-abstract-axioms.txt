@@ -1,0 +1,5 @@
+'RamseySpace.abstractEllentuck_textbook' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamseySpace.ApproximationSystem.isTychonoffClosed_iff_isClosedApproximationImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RamseySpace.AbstractRamseySpace.ofPublishedAxioms' depends on axioms: [propext, Classical.choice, Quot.sound]

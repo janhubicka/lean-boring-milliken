@@ -31,8 +31,8 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   necessarily the least child. The full default map is boring; defaults
   agree with original default paths across retained levels and with the
   boundary-map images of ambient defaults in selected strong subtrees.
-  The current manuscript calls this choice `Left`; the Lean `default` names
-  refer to the same distinguished successor. `left`-named declarations also
+  The current manuscript calls this choice the default successor; older
+  `left`-named declarations refer to the same distinguished successor and
   remain available.
 * `SafeInduced` and `SafeForest`: for one selected-level gap, the induced
   safe successor for any prescription is the boundary-map image of the

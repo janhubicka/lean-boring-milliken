@@ -117,8 +117,8 @@ for dependencies that are currently supplied implicitly.
    of the dense conclusion and constructs a strictly increasing schedule on
    which no homogeneous endpoint map exists above an earlier scheduled base.
    The next selected level is exactly the maximum of all earlier failure
-   bounds, as in the manuscript. Its left paths are called default paths in
-   the Lean interfaces.
+   bounds, as in the manuscript. Its distinguished paths are called default
+   paths in both the current manuscript and the Lean interfaces.
    Instantiate the somewhere-dense witness transport with the actual compressed
    trees to complete the contradiction.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes

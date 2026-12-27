@@ -21,6 +21,12 @@ coupled system with all edge labels flipped, a finite-color stabilization
 example, a two-root binary restriction with a nonconstant parity coloring,
 and the approximation-projection identity example in the Ramsey-space library.
 
+The upstream `RamseySpace.abstractEllentuck_textbook` theorem and its
+source-facing closedness and published-axiom interfaces are also rebuilt and
+directly checked for transitive axioms by `scripts/CheckAbstractEllentuck.lean`.
+This verifies the abstract theorem, not the manuscript's boring-scheme
+instance of its hypotheses. The report is `docs/local-abstract-axioms.txt`.
+
 The forest adapter imports the original `Milliken.AmbientTree` and preserves
 actual ambient child edges. Its coherent level enumerations are now constructed
 from the prescribed root and local child orders, preserving both the order of

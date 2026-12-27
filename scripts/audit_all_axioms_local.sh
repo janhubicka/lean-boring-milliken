@@ -7,7 +7,7 @@ python3 scripts/check_lean_module_graph.py
 python3 scripts/check_project_source_integrity.py
 python3 -m unittest discover -s scripts -p 'test_*.py'
 python3 scripts/check_order_sensitivity.py
-lake build BoringMilliken
+lake build BoringMilliken RamseySpace.AbstractEllentuck
 mkdir -p proof-audit
 lake env lean scripts/CheckConditionedExample.lean
 lake env lean scripts/CheckSafetyTransport.lean
@@ -19,6 +19,8 @@ lake env lean scripts/CheckContinuation.lean
 lake env lean scripts/CheckHomogeneousRestriction.lean
 lake env lean scripts/CheckRequirementFusion.lean
 lake env lean scripts/CheckBinaryEndpoint.lean
+lake env lean scripts/CheckAbstractEllentuck.lean > proof-audit/abstract-ellentuck.log 2>&1
+python3 scripts/check_axiom_report.py scripts/CheckAbstractEllentuck.lean proof-audit/abstract-ellentuck.log
 lake env lean .lake/packages/ramsey-space-todorcevic/scripts/CheckApproximationProjection.lean > proof-audit/approximation.log 2>&1
 python3 scripts/check_axiom_report.py .lake/packages/ramsey-space-todorcevic/scripts/CheckApproximationProjection.lean proof-audit/approximation.log
 mkdir -p proof-audit
