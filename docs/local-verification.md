@@ -5,18 +5,22 @@ cache. No GitHub-hosted runner was used. `bash scripts/audit_all_axioms_local.sh
 completed successfully for the exported library at this checkpoint.
 
 The gate checks dependency pins and source hygiene, local module reachability,
-the exported library build, 39 exact manuscript-linked source/declaration
-references and 53 designated transitive axiom reports. The reports contained
+the exported library build, 66 exact manuscript-linked source/declaration
+references and 108 designated transitive axiom reports. The reports contained
 only the permitted standard axioms (`propext`, `Classical.choice`, and
 `Quot.sound`). It also ran 13 Python parser tests, the exhaustive two-node
 order-sensitivity computation, coupled finite conditioning examples including
-an interleaved non-contiguous sublevel, and
+an interleaved non-contiguous sublevel, a prefix-dependent long-map example,
+a binary endpoint reconstruction, and
 the approximation-projection identity example in the Ramsey-space library.
 
 The forest adapter imports the original `Milliken.AmbientTree` and preserves
 actual ambient child edges. Its coherent level enumerations are now constructed
 from the prescribed root and local child orders, preserving both the order of
-parent blocks and the order inside each block. The newer
+parent blocks and the order inside each block. Endpoint-defined extension maps
+at any two ambient levels now have choice-independent basic path maps, and
+restriction, safe adjoining and full boring completion are checked. The
+strong-subtree boundary-gap encoding is still pending. The newer
 `lean-ramsey-space-todorcevic` revision is pinned at the top level and is
 newer than the revision in the Milliken repository. Only the imported tree
 geometry, Ramsey-space projection and their dependencies were rebuilt for

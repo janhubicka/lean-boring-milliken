@@ -56,9 +56,20 @@ Milliken library has not yet been rebuilt against this revision.
    prove the laws for thinned levels and boring strong product subtrees.
    An arbitrary replacement of the given child order is invalid because
    ordered safety depends on that order.
-2. Define long extension maps, boring tuples and strong product subtrees
-   using actual child cones, not just embeddings. Connect their induced
-   partial basic maps to `Paths`. Prove refinement and dense transfer.
+2. `ForestEndpoints` constructs paths for arbitrary endpoint-defined ambient
+   extension maps between any two levels, proves that their induced basic maps
+   and boringness are independent of the chosen path family, and verifies
+   restriction, safe addition and full boring completion. The new path sees
+   only original earlier paths, and before the original domain it follows the
+   distinguished left path. `GapTransport` proves the induced ordered-safety law when the
+   entire strong-subtree boundary gap is already given as a boring path family:
+   its completion preserves all boundary paths, and the remaining levels are
+   restrictions of that fixed full continuation. Next prove composition of
+   endpoint maps: at each level before the joint, use a restriction of the
+   first map's basic step, and after the joint use a restriction of the second;
+   `boring_restrict` supplies both cases. Convert actual strong product subtrees
+   and cone families into the boundary representation, then prove refinement
+   and dense transfer.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
    at selected source levels of a strong subtree into a fresh `AmbientTree`,
    and `CompressedSourceRank` identifies its ranks with the selected source

@@ -53,3 +53,76 @@
 'BoringMilliken.Forest.childEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.Forest.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.Forest.ordered_child_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.completedChild_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.tail' does not depend on any axioms
+'BoringMilliken.LevelEvolution.PathFamily.node_injective' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.induced_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.induced_restriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.boring_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.completion_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.completion_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.prefix_eq_earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.completion_unassigned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.completion_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.completed_selection_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.adjoin_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.completion_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.pathNode_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.forestCompletion_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.forestCompletion_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.target_child_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.graft_induced_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.graft_induced_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.graft_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.fullContinuation_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.gapSafety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.gapSafety_path_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.induced_gap_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.parent_target' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.root_node' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.node_eq_of_end' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.induced_eq_of_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.boring_iff_of_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.exists_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.ParentEdges.endpointPaths_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Forest.Ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.ancestor_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.stageEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.parentEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.shiftedEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.shifted_root_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.shifted_root_eq_of_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.shiftedEndpointPaths_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.shifted_edges_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.shifted_boring_iff_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.paths_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.boring_iff_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.restrict_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.complete_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.complete_missing_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.complete_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.complete_descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.completionMap_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.completionMap_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.completionMap_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.adjoin_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.adjoin_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.adjoin_new' depends on axioms: [propext, Classical.choice, Quot.sound]

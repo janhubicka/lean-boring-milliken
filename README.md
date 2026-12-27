@@ -42,6 +42,17 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the left-path property. The variables
   have different child types at each node, with no global branching bound.
+* `LongMaps` and `ForestLongMaps`: construct the basic maps traced by a
+  family of long paths, prove restriction and completion laws, and add a
+  path using only the original earlier prescriptions. The forest bridge
+  identifies these transitions with actual ambient-tree edges.
+* `EndpointPaths` and `ForestEndpoints`: reconstruct paths from actual
+  endpoint-defined partial extension maps at any starting level; prove that
+  boringness is independent of the chosen paths; and provide restriction,
+  safe one-node extension, and full boring completion of such maps.
+* `GapTransport`: complete a boring boundary continuation and obtain the
+  induced ordered-safety system on selected source nodes. This is conditional
+  on representing the original strong-subtree gap by its boundary paths.
 * `Examples`: the at-most-one-right system is ordered-safe but not independent.
 * `Density` and `InfiniteExtraction`: reusable weighted telescoping, averaging,
   and the finite-to-infinite density extraction lemma.
@@ -50,7 +61,16 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
 
 The approximation-system projection theorem is checked upstream and imported
 directly. The concrete neighbourhood lift for full boring schemes and the
-transport of boringness to induced cone systems are not yet formalized.
+geometric encoding of strong-subtree gaps and induced cone systems are not
+yet formalized.
+
+For `O : OrderedForest T`, `B : O.BoringSystem`, and an endpoint map
+`F : O.EndpointMap s h`, the proposition `F.Boring B` checks the basic maps
+on the unique ambient paths. Given `hf : F.Boring B`,
+`F.completionMap_boring B hf` proves that `F.completionMap B` is boring;
+`F.completionMap_full B` and `F.completionMap_agrees B` give fullness and
+preservation of the original endpoints. `F.complete_missing_step B` records
+the dependence on the original earlier paths.
 
 See [the manuscript crosswalk](docs/manuscript-validation.md) and
 [the roadmap](docs/roadmap.md) for precise verification boundaries.

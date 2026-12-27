@@ -271,5 +271,194 @@
     "blob": "a7b32bba9103f2ebf76ea181d3adcb92e1fab69c",
     "status": "relative",
     "marker": "claim:branches and induced one-level subfamilies"
+  },
+  {
+    "path": "BoringMilliken/LongMaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.induced_domain",
+    "blob": "aa60c41cb0d90ae75387305c73f64a12ccb51c65",
+    "status": "relative",
+    "marker": "long path-induced basic maps have exact domains"
+  },
+  {
+    "path": "BoringMilliken/LongMaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.boring_restrict",
+    "blob": "aa60c41cb0d90ae75387305c73f64a12ccb51c65",
+    "status": "relative",
+    "marker": "restriction of long path maps"
+  },
+  {
+    "path": "BoringMilliken/LongMaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.completion_boring",
+    "blob": "aa60c41cb0d90ae75387305c73f64a12ccb51c65",
+    "status": "relative",
+    "marker": "completion of long path maps"
+  },
+  {
+    "path": "BoringMilliken/LongMaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.completion_agrees",
+    "blob": "aa60c41cb0d90ae75387305c73f64a12ccb51c65",
+    "status": "relative",
+    "marker": "completion preserves original long paths"
+  },
+  {
+    "path": "BoringMilliken/LongMaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.prefix_eq_earlier",
+    "blob": "aa60c41cb0d90ae75387305c73f64a12ccb51c65",
+    "status": "relative",
+    "marker": "long completion depends on originally earlier paths"
+  },
+  {
+    "path": "BoringMilliken/LongMaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.completion_missing",
+    "blob": "aa60c41cb0d90ae75387305c73f64a12ccb51c65",
+    "status": "relative",
+    "marker": "safe addition of a path"
+  },
+  {
+    "path": "BoringMilliken/LongMaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.adjoin_boring",
+    "blob": "aa60c41cb0d90ae75387305c73f64a12ccb51c65",
+    "status": "relative",
+    "marker": "safe addition preserves boringness"
+  },
+  {
+    "path": "BoringMilliken/LongMaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.completion_left",
+    "blob": "aa60c41cb0d90ae75387305c73f64a12ccb51c65",
+    "status": "relative",
+    "marker": "long completion to the left of the original domain"
+  },
+  {
+    "path": "BoringMilliken/ForestLongMaps.lean",
+    "declaration": "BoringMilliken.OrderedForest.pathNode_step",
+    "blob": "d690df7d570ba6d7160f0881a26339c8286926af",
+    "status": "relative",
+    "marker": "actual ambient forest path edges"
+  },
+  {
+    "path": "BoringMilliken/ForestLongMaps.lean",
+    "declaration": "BoringMilliken.OrderedForest.forestCompletion_missing",
+    "blob": "d690df7d570ba6d7160f0881a26339c8286926af",
+    "status": "relative",
+    "marker": "safe addition on actual forest nodes"
+  },
+  {
+    "path": "BoringMilliken/GapTransport.lean",
+    "declaration": "BoringMilliken.LevelEvolution.fullContinuation_exists",
+    "blob": "19c0bf39b8f14c5fd2320acfc7d31ab0717843f2",
+    "status": "partial",
+    "marker": "completion of a boring gap continuation"
+  },
+  {
+    "path": "BoringMilliken/GapTransport.lean",
+    "declaration": "BoringMilliken.LevelEvolution.gapSafety_path_iff",
+    "blob": "19c0bf39b8f14c5fd2320acfc7d31ab0717843f2",
+    "status": "partial",
+    "marker": "induced gap system represented by paths"
+  },
+  {
+    "path": "BoringMilliken/GapTransport.lean",
+    "declaration": "BoringMilliken.LevelEvolution.induced_gap_exists",
+    "blob": "19c0bf39b8f14c5fd2320acfc7d31ab0717843f2",
+    "status": "partial",
+    "marker": "boundary path encoding of induced strong-subtree system"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.shiftedEndpointPaths_spec",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "endpoint-defined map has paths at any initial level"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.shifted_boring_iff_endpoints",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "endpoint paths have choice-independent boringness"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.paths_agree",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "ambient endpoint-defined paths"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.boring_iff_paths",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "endpoint boringness independent of path representation"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.restrict_boring",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "restriction of ambient boring extension maps"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.complete_descends",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "completed endpoints are actual descendants"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.completionMap_full",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "ambient long-map completion is full"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.completionMap_agrees",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "ambient long-map completion preserves endpoints"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.completionMap_boring",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "ambient long-map completion is boring"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.complete_missing_step",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "new ambient path depends on originally earlier paths"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.complete_left",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "completion follows left path before original domain"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.adjoin_boring",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "adjoining one new ambient path preserves boringness"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.adjoin_agrees",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "adjoining a path retains original endpoints"
+  },
+  {
+    "path": "BoringMilliken/ForestEndpoints.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.adjoin_new",
+    "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+    "status": "relative",
+    "marker": "adjoined path has the chosen endpoint"
   }
 ]

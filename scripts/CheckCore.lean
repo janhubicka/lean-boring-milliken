@@ -13,6 +13,11 @@ import BoringMilliken.LeftStabilization
 import BoringMilliken.SublevelConditioning
 import BoringMilliken.LevelEnumeration
 import BoringMilliken.ForestEnumeration
+import BoringMilliken.LongMaps
+import BoringMilliken.ForestLongMaps
+import BoringMilliken.GapTransport
+import BoringMilliken.EndpointPaths
+import BoringMilliken.ForestEndpoints
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -67,3 +72,58 @@ import BoringMilliken.ForestEnumeration
 #print axioms BoringMilliken.Forest.childEquiv
 #print axioms BoringMilliken.Forest.ordered
 #print axioms BoringMilliken.Forest.ordered_child_order
+#print axioms BoringMilliken.OrderedSafety.completedChild_missing
+#print axioms BoringMilliken.LevelEvolution.tail
+#print axioms BoringMilliken.LevelEvolution.PathFamily.node_injective
+#print axioms BoringMilliken.LevelEvolution.PathFamily.induced_domain
+#print axioms BoringMilliken.LevelEvolution.PathFamily.induced_restriction
+#print axioms BoringMilliken.LevelEvolution.PathFamily.boring_restrict
+#print axioms BoringMilliken.LevelEvolution.PathFamily.completion_boring
+#print axioms BoringMilliken.LevelEvolution.PathFamily.completion_agrees
+#print axioms BoringMilliken.LevelEvolution.PathFamily.prefix_eq_earlier
+#print axioms BoringMilliken.LevelEvolution.PathFamily.completion_unassigned
+#print axioms BoringMilliken.LevelEvolution.PathFamily.completion_missing
+#print axioms BoringMilliken.LevelEvolution.PathFamily.completed_selection_boring
+#print axioms BoringMilliken.LevelEvolution.PathFamily.adjoin_boring
+#print axioms BoringMilliken.LevelEvolution.PathFamily.completion_left
+#print axioms BoringMilliken.OrderedForest.pathNode_step
+#print axioms BoringMilliken.OrderedForest.forestCompletion_agrees
+#print axioms BoringMilliken.OrderedForest.forestCompletion_missing
+#print axioms BoringMilliken.OrderedForest.target_child_injective
+#print axioms BoringMilliken.LevelEvolution.graft_induced_zero
+#print axioms BoringMilliken.LevelEvolution.graft_induced_succ
+#print axioms BoringMilliken.LevelEvolution.graft_boring_iff
+#print axioms BoringMilliken.LevelEvolution.fullContinuation_exists
+#print axioms BoringMilliken.LevelEvolution.gapSafety
+#print axioms BoringMilliken.LevelEvolution.gapSafety_path_iff
+#print axioms BoringMilliken.LevelEvolution.induced_gap_exists
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.parent_target
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.root_node
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.node_eq_of_end
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.induced_eq_of_endpoints
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.boring_iff_of_endpoints
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.exists_route
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.endpointPaths_spec
+#print axioms BoringMilliken.Forest.Ancestor
+#print axioms BoringMilliken.Forest.ancestor_unique
+#print axioms BoringMilliken.OrderedForest.stageEquiv
+#print axioms BoringMilliken.OrderedForest.parentEdges
+#print axioms BoringMilliken.OrderedForest.shiftedEdges
+#print axioms BoringMilliken.OrderedForest.shifted_root_ancestor
+#print axioms BoringMilliken.OrderedForest.shifted_root_eq_of_ancestor
+#print axioms BoringMilliken.OrderedForest.shiftedEndpointPaths_spec
+#print axioms BoringMilliken.OrderedForest.shifted_edges_injective
+#print axioms BoringMilliken.OrderedForest.shifted_boring_iff_endpoints
+#print axioms BoringMilliken.OrderedForest.EndpointMap.paths_agree
+#print axioms BoringMilliken.OrderedForest.EndpointMap.boring_iff_paths
+#print axioms BoringMilliken.OrderedForest.EndpointMap.restrict_boring
+#print axioms BoringMilliken.OrderedForest.EndpointMap.complete_agrees
+#print axioms BoringMilliken.OrderedForest.EndpointMap.complete_missing_step
+#print axioms BoringMilliken.OrderedForest.EndpointMap.complete_left
+#print axioms BoringMilliken.OrderedForest.EndpointMap.complete_descends
+#print axioms BoringMilliken.OrderedForest.EndpointMap.completionMap_full
+#print axioms BoringMilliken.OrderedForest.EndpointMap.completionMap_agrees
+#print axioms BoringMilliken.OrderedForest.EndpointMap.completionMap_boring
+#print axioms BoringMilliken.OrderedForest.EndpointMap.adjoin_boring
+#print axioms BoringMilliken.OrderedForest.EndpointMap.adjoin_agrees
+#print axioms BoringMilliken.OrderedForest.EndpointMap.adjoin_new

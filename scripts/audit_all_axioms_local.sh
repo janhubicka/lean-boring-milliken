@@ -11,6 +11,8 @@ lake build BoringMilliken
 mkdir -p proof-audit
 lake env lean scripts/CheckConditionedExample.lean
 lake env lean scripts/CheckSublevelExample.lean
+lake env lean scripts/CheckLongMapExample.lean
+lake env lean scripts/CheckBinaryEndpoint.lean
 lake env lean .lake/packages/ramsey-space-todorcevic/scripts/CheckApproximationProjection.lean > proof-audit/approximation.log 2>&1
 python3 scripts/check_axiom_report.py .lake/packages/ramsey-space-todorcevic/scripts/CheckApproximationProjection.lean proof-audit/approximation.log
 mkdir -p proof-audit
