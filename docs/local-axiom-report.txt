@@ -1,0 +1,26 @@
+'BoringMilliken.OrderedSafety' does not depend on any axioms
+'BoringMilliken.OrderedSafety.boring_empty' depends on axioms: [Quot.sound]
+'BoringMilliken.OrderedSafety.complete_boring' does not depend on any axioms
+'BoringMilliken.OrderedSafety.complete_extends' depends on axioms: [propext]
+'BoringMilliken.OrderedSafety.complete_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.complete_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.complete_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.conditioned_restrict' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedSafety.conditioned_insert' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedSafety.Independent' does not depend on any axioms
+'BoringMilliken.OrderedSafety.independent_insert' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.Density.telescope_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.exists_ge_of_weighted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.infinite_extensions_of_finite_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.RamseyConclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.projection_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.completedChild_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.completedChild_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.completeMaps_boring' does not depend on any axioms
+'BoringMilliken.LevelEvolution.walk_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.walk_left_of_before_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Examples.oneRight' depends on axioms: [propext]
+'BoringMilliken.Examples.no_two_rights' depends on axioms: [propext]
+'BoringMilliken.Examples.oneRight_not_independent' depends on axioms: [propext]

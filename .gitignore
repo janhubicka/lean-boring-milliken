@@ -1,0 +1,6 @@
+.lake/
+*.olean
+*.ilean
+proof-audit/
+__pycache__/
+*.pyc

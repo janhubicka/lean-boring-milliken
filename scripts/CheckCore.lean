@@ -1,0 +1,32 @@
+import BoringMilliken.OrderedSafety
+import BoringMilliken.Conditioning
+import BoringMilliken.Density
+import BoringMilliken.InfiniteExtraction
+import BoringMilliken.ProjectionCore
+import BoringMilliken.Paths
+import BoringMilliken.Examples
+
+#print axioms BoringMilliken.OrderedSafety
+#print axioms BoringMilliken.OrderedSafety.boring_empty
+#print axioms BoringMilliken.OrderedSafety.complete_boring
+#print axioms BoringMilliken.OrderedSafety.complete_extends
+#print axioms BoringMilliken.OrderedSafety.complete_full
+#print axioms BoringMilliken.OrderedSafety.complete_missing
+#print axioms BoringMilliken.OrderedSafety.complete_left
+#print axioms BoringMilliken.OrderedSafety.conditioned_restrict
+#print axioms BoringMilliken.OrderedSafety.conditioned_insert
+#print axioms BoringMilliken.OrderedSafety.Independent
+#print axioms BoringMilliken.OrderedSafety.independent_insert
+#print axioms BoringMilliken.Density.telescope_loss
+#print axioms BoringMilliken.Density.exists_ge_of_weighted_sum
+#print axioms BoringMilliken.Density.infinite_extensions_of_finite_average
+#print axioms BoringMilliken.RamseyConclusions
+#print axioms BoringMilliken.projection_transfer
+#print axioms BoringMilliken.OrderedSafety.completedChild_agrees
+#print axioms BoringMilliken.OrderedSafety.completedChild_left
+#print axioms BoringMilliken.LevelEvolution.completeMaps_boring
+#print axioms BoringMilliken.LevelEvolution.walk_agrees
+#print axioms BoringMilliken.LevelEvolution.walk_left_of_before_domain
+#print axioms BoringMilliken.Examples.oneRight
+#print axioms BoringMilliken.Examples.no_two_rights
+#print axioms BoringMilliken.Examples.oneRight_not_independent

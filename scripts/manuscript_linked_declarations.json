@@ -1,0 +1,142 @@
+[
+  {
+    "path": "BoringMilliken/OrderedSafety.lean",
+    "declaration": "BoringMilliken.OrderedSafety",
+    "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
+    "status": "relative",
+    "marker": "boring extension system"
+  },
+  {
+    "path": "BoringMilliken/OrderedSafety.lean",
+    "declaration": "BoringMilliken.OrderedSafety.complete_boring",
+    "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
+    "status": "partial",
+    "marker": "completion of extension maps"
+  },
+  {
+    "path": "BoringMilliken/OrderedSafety.lean",
+    "declaration": "BoringMilliken.OrderedSafety.complete_full",
+    "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
+    "status": "partial",
+    "marker": "completion of extension maps"
+  },
+  {
+    "path": "BoringMilliken/OrderedSafety.lean",
+    "declaration": "BoringMilliken.OrderedSafety.complete_extends",
+    "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
+    "status": "partial",
+    "marker": "completion of extension maps"
+  },
+  {
+    "path": "BoringMilliken/OrderedSafety.lean",
+    "declaration": "BoringMilliken.OrderedSafety.complete_missing",
+    "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
+    "status": "partial",
+    "marker": "completion of extension maps"
+  },
+  {
+    "path": "BoringMilliken/OrderedSafety.lean",
+    "declaration": "BoringMilliken.OrderedSafety.complete_left",
+    "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
+    "status": "partial",
+    "marker": "completion of extension maps"
+  },
+  {
+    "path": "BoringMilliken/Paths.lean",
+    "declaration": "BoringMilliken.LevelEvolution.completeMaps_boring",
+    "blob": "53418c3bf1128eb3139ffab1c161b4aed4a462cb",
+    "status": "relative",
+    "marker": "completion and left paths in ordered-level representation"
+  },
+  {
+    "path": "BoringMilliken/Paths.lean",
+    "declaration": "BoringMilliken.LevelEvolution.walk_agrees",
+    "blob": "53418c3bf1128eb3139ffab1c161b4aed4a462cb",
+    "status": "relative",
+    "marker": "completion and left paths in ordered-level representation"
+  },
+  {
+    "path": "BoringMilliken/Paths.lean",
+    "declaration": "BoringMilliken.LevelEvolution.walk_left_of_before_domain",
+    "blob": "53418c3bf1128eb3139ffab1c161b4aed4a462cb",
+    "status": "relative",
+    "marker": "completion and left paths in ordered-level representation"
+  },
+  {
+    "path": "BoringMilliken/Conditioning.lean",
+    "declaration": "BoringMilliken.OrderedSafety.conditioned_restrict",
+    "blob": "db1a48ce7a1d3713038cff93607192602c55a289",
+    "status": "partial",
+    "marker": "claim:branches"
+  },
+  {
+    "path": "BoringMilliken/Conditioning.lean",
+    "declaration": "BoringMilliken.OrderedSafety.conditioned_insert",
+    "blob": "db1a48ce7a1d3713038cff93607192602c55a289",
+    "status": "partial",
+    "marker": "claim:branches"
+  },
+  {
+    "path": "BoringMilliken/Conditioning.lean",
+    "declaration": "BoringMilliken.OrderedSafety.Independent",
+    "blob": "db1a48ce7a1d3713038cff93607192602c55a289",
+    "status": "relative",
+    "marker": "def:independent-boring"
+  },
+  {
+    "path": "BoringMilliken/Conditioning.lean",
+    "declaration": "BoringMilliken.OrderedSafety.independent_insert",
+    "blob": "db1a48ce7a1d3713038cff93607192602c55a289",
+    "status": "relative",
+    "marker": "def:independent-boring"
+  },
+  {
+    "path": "BoringMilliken/Examples.lean",
+    "declaration": "BoringMilliken.Examples.oneRight",
+    "blob": "d6c8504f9ff70d35a28f500a92c14b337562a056",
+    "status": "partial",
+    "marker": "at most one right density obstruction"
+  },
+  {
+    "path": "BoringMilliken/Examples.lean",
+    "declaration": "BoringMilliken.Examples.no_two_rights",
+    "blob": "d6c8504f9ff70d35a28f500a92c14b337562a056",
+    "status": "partial",
+    "marker": "at most one right density obstruction"
+  },
+  {
+    "path": "BoringMilliken/Examples.lean",
+    "declaration": "BoringMilliken.Examples.oneRight_not_independent",
+    "blob": "d6c8504f9ff70d35a28f500a92c14b337562a056",
+    "status": "partial",
+    "marker": "at most one right density obstruction"
+  },
+  {
+    "path": "BoringMilliken/Density.lean",
+    "declaration": "BoringMilliken.Density.telescope_loss",
+    "blob": "7bc4d8aa3dc3242089fb45c1b1bc4cb4798bb1b2",
+    "status": "partial",
+    "marker": "lem:grid-amplification"
+  },
+  {
+    "path": "BoringMilliken/Density.lean",
+    "declaration": "BoringMilliken.Density.exists_ge_of_weighted_sum",
+    "blob": "7bc4d8aa3dc3242089fb45c1b1bc4cb4798bb1b2",
+    "status": "partial",
+    "marker": "lem:dense-extensions"
+  },
+  {
+    "path": "BoringMilliken/InfiniteExtraction.lean",
+    "declaration": "BoringMilliken.Density.infinite_extensions_of_finite_average",
+    "blob": "41c9bf26143cf241288e5413fed2b77eba38a84e",
+    "status": "relative",
+    "marker": "lem:dense-extensions infinite implication"
+  },
+  {
+    "path": "BoringMilliken/ProjectionCore.lean",
+    "declaration": "BoringMilliken.projection_transfer",
+    "blob": "7eac5f27ec5e3028d227e77a7f272f97e24e2c02",
+    "status": "partial",
+    "marker": "lem:ramsey-projection"
+  }
+]
