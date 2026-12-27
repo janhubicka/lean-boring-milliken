@@ -1,4 +1,5 @@
 import BoringMilliken.GapTransport
+import BoringMilliken.PathComposition
 
 /-! A genuinely prefix-dependent safety rule on two ordered nodes. A right
 choice at the first node forces a right choice at the second. The example is
@@ -113,5 +114,38 @@ example : (evolution.graft (fun a => (evolution.safety 0).completedChild firstRi
   right
   change (none : Option Bool) ≠ some false
   decide
+
+def tailPaths : (evolution.tail 1).PathFamily where
+  node := fun a _ => a
+  child := fun _ _ => false
+  start := by intro a; rfl
+  step := by intro a k; rfl
+
+theorem tail_boring : tailPaths.Boring active 2 := by
+  intro k hk
+  left
+  have ha : active (0 : Fin 2) := rfl
+  have hv := tailPaths.induced_selected active (0 : Fin 2) ha k
+  change tailPaths.induced active k (0 : Fin 2) = some false at hv
+  rw [hv]
+  decide
+
+/-- A right-going first segment and a left-going second segment compose
+on the shared partial domain, even for the coupled safety rule. -/
+example : ∃ R : evolution.PathFamily,
+    R.Boring active 3 ∧ R.node (0 : Fin 2) 3 = (0 : Fin 2) := by
+  have hp : paths.Boring active 1 := by
+    intro k hk
+    exact initial_boring k (by omega)
+  obtain ⟨R, hR, he⟩ := evolution.compose_paths paths 1 tailPaths active active 2 hp tail_boring
+  refine ⟨R, ?_, ?_⟩
+  · apply R.boring_restrict _ active 3 hR
+    intro a ha
+    change active a ∧ active (paths.node a 1)
+    exact ⟨ha, ha⟩
+  · have ha : evolution.compDomain paths 1 active active (0 : Fin 2) := by
+      change active (0 : Fin 2) ∧ active (paths.node (0 : Fin 2) 1)
+      exact ⟨rfl, rfl⟩
+    exact he (0 : Fin 2) ha
 
 end BoringMilliken.LongMapExample

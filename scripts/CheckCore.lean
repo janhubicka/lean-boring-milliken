@@ -18,6 +18,8 @@ import BoringMilliken.ForestLongMaps
 import BoringMilliken.GapTransport
 import BoringMilliken.EndpointPaths
 import BoringMilliken.ForestEndpoints
+import BoringMilliken.PathComposition
+import BoringMilliken.ForestComposition
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -127,3 +129,23 @@ import BoringMilliken.ForestEndpoints
 #print axioms BoringMilliken.OrderedForest.EndpointMap.adjoin_boring
 #print axioms BoringMilliken.OrderedForest.EndpointMap.adjoin_agrees
 #print axioms BoringMilliken.OrderedForest.EndpointMap.adjoin_new
+#print axioms BoringMilliken.LevelEvolution.tail_tail
+#print axioms BoringMilliken.LevelEvolution.glued_before
+#print axioms BoringMilliken.LevelEvolution.glued_after
+#print axioms BoringMilliken.LevelEvolution.glued_boring
+#print axioms BoringMilliken.LevelEvolution.glued_before_agrees
+#print axioms BoringMilliken.LevelEvolution.glued_after_agrees
+#print axioms BoringMilliken.LevelEvolution.glued_completed_boring
+#print axioms BoringMilliken.LevelEvolution.compose_paths
+#print axioms BoringMilliken.OrderedForest.alignTailPaths_boring
+#print axioms BoringMilliken.OrderedForest.alignTailPaths_node
+#print axioms BoringMilliken.OrderedForest.EndpointMap.composedPaths_boring
+#print axioms BoringMilliken.OrderedForest.EndpointMap.compose_boring
+#print axioms BoringMilliken.OrderedForest.EndpointMap.compose_some
+#print axioms BoringMilliken.OrderedForest.EndpointMap.compose_none_left
+#print axioms BoringMilliken.OrderedForest.EndpointMap.compose_none_right
+#print axioms BoringMilliken.OrderedForest.EndpointMap.compose_endpoint
+#print axioms BoringMilliken.OrderedForest.EndpointMap.compose_active
+#print axioms BoringMilliken.OrderedForest.EndpointMap.compose_endpoint_independent
+#print axioms BoringMilliken.OrderedForest.identityEndpoint_boring
+#print axioms BoringMilliken.OrderedForest.identityEndpoint_full

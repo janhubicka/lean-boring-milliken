@@ -126,3 +126,27 @@
 'BoringMilliken.OrderedForest.EndpointMap.adjoin_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedForest.EndpointMap.adjoin_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BoringMilliken.OrderedForest.EndpointMap.adjoin_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.tail_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.glued_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.glued_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.glued_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.glued_before_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.glued_after_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.glued_completed_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.compose_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.alignTailPaths_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.alignTailPaths_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.composedPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.compose_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.compose_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.compose_none_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.compose_none_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.compose_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.compose_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.compose_endpoint_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.identityEndpoint_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.identityEndpoint_full' depends on axioms: [propext, Classical.choice, Quot.sound]

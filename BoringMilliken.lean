@@ -18,3 +18,5 @@ import BoringMilliken.ForestLongMaps
 import BoringMilliken.GapTransport
 import BoringMilliken.EndpointPaths
 import BoringMilliken.ForestEndpoints
+import BoringMilliken.PathComposition
+import BoringMilliken.ForestComposition

@@ -460,5 +460,54 @@
     "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
     "status": "relative",
     "marker": "adjoined path has the chosen endpoint"
+  },
+  {
+    "path": "BoringMilliken/PathComposition.lean",
+    "declaration": "BoringMilliken.LevelEvolution.compose_paths",
+    "blob": "c0357f8105a340d4eea1544efb37dbbbc55c7e63",
+    "status": "relative",
+    "marker": "composition of boring long paths"
+  },
+  {
+    "path": "BoringMilliken/ForestComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.compose_boring",
+    "blob": "6ceafd413da85b9f7bba571c912480523c2a89b2",
+    "status": "relative",
+    "marker": "composition of ambient boring extension maps"
+  },
+  {
+    "path": "BoringMilliken/ForestComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.compose_endpoint",
+    "blob": "6ceafd413da85b9f7bba571c912480523c2a89b2",
+    "status": "relative",
+    "marker": "composition gives the ordinary partial endpoint map"
+  },
+  {
+    "path": "BoringMilliken/ForestComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.compose_active",
+    "blob": "6ceafd413da85b9f7bba571c912480523c2a89b2",
+    "status": "relative",
+    "marker": "composition has the ordinary partial-map domain"
+  },
+  {
+    "path": "BoringMilliken/ForestComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.compose_endpoint_independent",
+    "blob": "6ceafd413da85b9f7bba571c912480523c2a89b2",
+    "status": "relative",
+    "marker": "composition endpoint map does not depend on the safety system"
+  },
+  {
+    "path": "BoringMilliken/ForestComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.identityEndpoint_boring",
+    "blob": "6ceafd413da85b9f7bba571c912480523c2a89b2",
+    "status": "relative",
+    "marker": "identity extension maps are boring"
+  },
+  {
+    "path": "BoringMilliken/ForestComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.identityEndpoint_full",
+    "blob": "6ceafd413da85b9f7bba571c912480523c2a89b2",
+    "status": "relative",
+    "marker": "identity extension maps are full"
   }
 ]

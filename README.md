@@ -50,6 +50,11 @@ and source blobs, and each transitive `#print axioms` result. Only `propext`,
   endpoint-defined partial extension maps at any starting level; prove that
   boringness is independent of the chosen paths; and provide restriction,
   safe one-node extension, and full boring completion of such maps.
+* `PathComposition` and `ForestComposition`: compose partial long maps at
+  a common level, with the exact partial-function domain and endpoints.
+  Boring maps remain boring, and the zero-gap identity is full and boring.
+  The resulting endpoint function does not depend on the safe-choice system
+  used in its construction.
 * `GapTransport`: complete a boring boundary continuation and obtain the
   induced ordered-safety system on selected source nodes. This is conditional
   on representing the original strong-subtree gap by its boundary paths.

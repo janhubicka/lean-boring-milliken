@@ -64,12 +64,13 @@ Milliken library has not yet been rebuilt against this revision.
    distinguished left path. `GapTransport` proves the induced ordered-safety law when the
    entire strong-subtree boundary gap is already given as a boring path family:
    its completion preserves all boundary paths, and the remaining levels are
-   restrictions of that fixed full continuation. Next prove composition of
-   endpoint maps: at each level before the joint, use a restriction of the
-   first map's basic step, and after the joint use a restriction of the second;
-   `boring_restrict` supplies both cases. Convert actual strong product subtrees
-   and cone families into the boundary representation, then prove refinement
-   and dense transfer.
+   restrictions of that fixed full continuation. `ForestComposition` now
+   proves that identity maps are boring and ordinary partial composition
+   preserves boringness, including exact domains and endpoints. At each level
+   before the joint the glued step restricts the first map; after the joint it
+   restricts the second. Convert actual strong product subtrees and cone
+   families into the boundary representation, then prove refinement and dense
+   transfer.
    Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
    at selected source levels of a strong subtree into a fresh `AmbientTree`,
    and `CompressedSourceRank` identifies its ranks with the selected source
