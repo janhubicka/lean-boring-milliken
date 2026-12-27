@@ -1,0 +1,25 @@
+import BoringMilliken.CompressedForestBoring
+
+#print axioms BoringMilliken.LevelEvolution.PathFamily.tailCompletion
+#print axioms BoringMilliken.LevelEvolution.PathFamily.tailCompletion_node
+#print axioms BoringMilliken.LevelEvolution.PathFamily.tailCompletion_boring
+#print axioms BoringMilliken.OrderedForest.thinPathFamily
+#print axioms BoringMilliken.OrderedForest.thinPathFamily_node
+#print axioms BoringMilliken.OrderedForest.thinPathFamily_endpoint
+#print axioms BoringMilliken.OrderedForest.thinPathFamily_active_iff
+#print axioms BoringMilliken.OrderedForest.thinEndpointMap_induced_selected
+#print axioms BoringMilliken.OrderedForest.thinPathFamily_gap_boring
+#print axioms BoringMilliken.OrderedForest.thinPathFamily_boring
+#print axioms BoringMilliken.OrderedForest.thinRootTuple_boring_of_original
+#print axioms BoringMilliken.OrderedForest.thinPathFamily_lift
+#print axioms BoringMilliken.OrderedForest.thinRootTuple_boring_iff_original
+#print axioms BoringMilliken.OrderedForest.compressedRootTuple_boring_of_original
+#print axioms BoringMilliken.OrderedForest.compressedRootTuple_boring_iff_original
+#print axioms BoringMilliken.OrderedForest.compressedRootTuple_extends_iff_original_ancestor
+#print axioms BoringMilliken.OrderedForest.originalCompressedRootTupleEquiv
+#print axioms BoringMilliken.OrderedForest.compressedOriginalRootColour
+#print axioms BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv
+#print axioms BoringMilliken.OrderedForest.compressedRootIndexEquiv_apply
+#print axioms BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv_root
+#print axioms BoringMilliken.OrderedForest.compressedOriginalProductColour
+#print axioms BoringMilliken.OrderedForest.compressedOriginalProductColour_apply

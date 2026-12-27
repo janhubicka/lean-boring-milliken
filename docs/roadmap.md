@@ -130,10 +130,13 @@ for dependencies that are currently supplied implicitly.
    `CompressedForestHomogeneous` transports homogeneous witnesses both ways.
    These statements have been replayed locally against pinned source modules
    using reduced-import Mathlib facades; the standard full build is still due.
-   The remaining SD-to-DS bridge must compare multi-gap boring tuples,
-   colourings and homogeneous maps of `thinEvolution` with the original
-   uncompressed evolution, and then use the failure schedule for the
-   contradiction.
+   `ThinPaths` now samples and lifts finite boring path families in both
+   directions. `CompressedForestBoring` identifies the original and
+   compressed boring root tuples at retained levels, matches compressed
+   tuple extension with original ancestry, and transports boring-product
+   colourings. The remaining SD-to-DS bridge must transport full homogeneous
+   witnesses to original uncompressed maps and use the failure schedule for
+   the contradiction.
    `GeneralTree.BoundaryCones` provides the
    synchronized strong cone families. These are promising bridges, but their
    dependent modules and the required order/boringness transport have not been

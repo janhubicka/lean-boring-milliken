@@ -24,6 +24,7 @@ import BoringMilliken.ForestRootOrder
 import BoringMilliken.DefaultForest
 import BoringMilliken.SafeForest
 import BoringMilliken.LongMaps
+import BoringMilliken.PathFamilyTail
 import BoringMilliken.ForestLongMaps
 import BoringMilliken.GapTransport
 import BoringMilliken.BoundaryGap
@@ -34,6 +35,8 @@ import BoringMilliken.ForestThinning
 import BoringMilliken.CompressedForest
 import BoringMilliken.CompressedForestTuples
 import BoringMilliken.CompressedForestHomogeneous
+import BoringMilliken.ThinPaths
+import BoringMilliken.CompressedForestBoring
 import BoringMilliken.RequirementFusion
 import BoringMilliken.ForestEndpoints
 import BoringMilliken.RootTuples

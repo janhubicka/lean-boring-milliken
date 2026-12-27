@@ -1,5 +1,6 @@
 import BoringMilliken.HomogeneousRestriction
 import BoringMilliken.RelabelHasHomogeneous
+import BoringMilliken.PathFamilyTail
 
 /-! A two-root binary evolution with a coupled initial safety rule. -/
 
@@ -91,6 +92,26 @@ theorem allRight_boring : allRightPaths.Boring (fun _ => True) 1 := by
   rw [allRightPaths.start, hc] at hi
   rw [hi]
   decide
+
+theorem allRight_boring_two : allRightPaths.Boring (fun _ => True) 2 := by
+  intro k hk
+  by_cases hk0 : k = 0
+  · subst k
+    exact allRight_boring 0 (by decide)
+  · have hk1 : k = 1 := by omega
+    subst k
+    change True
+    trivial
+
+/-- Cutting the coupled paths at level one gives a boring full continuation
+which retains their original endpoints at level two. -/
+example : (allRightPaths.tailCompletion (fun _ => True) 1).Boring (fun _ => True) 1 ∧
+    ∀ a, (allRightPaths.tailCompletion (fun _ => True) 1).node
+      (allRightPaths.node a 1) 1 = allRightPaths.node a 2 := by
+  constructor
+  · exact allRightPaths.tailCompletion_boring (fun _ => True) 1 1 (fun _ => True) allRight_boring_two
+  · intro a
+    exact allRightPaths.tailCompletion_node (fun _ => True) 1 a trivial 1
 
 noncomputable def leftTuple : E.BoringRootTuple 1 :=
   RootTuple.defaultImage E (h := 1) base

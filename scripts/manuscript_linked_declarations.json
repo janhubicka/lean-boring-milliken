@@ -2189,5 +2189,47 @@
     "blob": "7605814f4036102723578e3b4cb891ed73e10926",
     "status": "partial",
     "marker": "SD-to-DS compressed-to-thin homogeneous witnesses"
+  },
+  {
+    "path": "BoringMilliken/ThinPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.thinPathFamily_boring",
+    "blob": "769780bf67ada8ed2606be1ca1fb72fc544f899b",
+    "status": "partial",
+    "marker": "SD-to-DS sampling original boring paths"
+  },
+  {
+    "path": "BoringMilliken/ThinPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.thinPathFamily_lift",
+    "blob": "769780bf67ada8ed2606be1ca1fb72fc544f899b",
+    "status": "partial",
+    "marker": "SD-to-DS lifting thinned boring paths"
+  },
+  {
+    "path": "BoringMilliken/CompressedForestBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedRootTuple_boring_iff_original",
+    "blob": "64f39f9f25e86c16e40aa7b7777afe84a0b70c0e",
+    "status": "partial",
+    "marker": "SD-to-DS compressed and original boring root tuples"
+  },
+  {
+    "path": "BoringMilliken/CompressedForestBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedRootTuple_extends_iff_original_ancestor",
+    "blob": "64f39f9f25e86c16e40aa7b7777afe84a0b70c0e",
+    "status": "partial",
+    "marker": "SD-to-DS compressed extension and original ancestry"
+  },
+  {
+    "path": "BoringMilliken/CompressedForestBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv",
+    "blob": "64f39f9f25e86c16e40aa7b7777afe84a0b70c0e",
+    "status": "partial",
+    "marker": "SD-to-DS original and compressed boring products"
+  },
+  {
+    "path": "BoringMilliken/CompressedForestBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedOriginalProductColour_apply",
+    "blob": "64f39f9f25e86c16e40aa7b7777afe84a0b70c0e",
+    "status": "partial",
+    "marker": "SD-to-DS original colouring on compressed products"
   }
 ]

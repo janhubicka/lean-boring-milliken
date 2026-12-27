@@ -133,6 +133,25 @@ local reduced-import facade for the `Mathlib` and `Mathlib.Tactic` umbrellas.
 The facades contain only imports of real pinned Mathlib modules and introduce
 no definitions or axioms. A standard full Lake build against the complete
 Mathlib umbrella remains to be run. The new equivalence is between the actual
-compressed forest and `thinEvolution`; comparison of multi-gap boring tuples,
-colourings and witnesses with the original uncompressed evolution is still
-needed before the SD-to-DS proof is complete.
+compressed forest and `thinEvolution`; the subsequent checkpoint below compares
+their tuples and colourings with the original uncompressed evolution.
+
+## Original and compressed boring tuples
+
+`PathFamilyTail` cuts a partial path family at any level, safely completes its
+continuation and retains every selected original path. `ThinPaths` proves that
+sampling original boring paths preserves boringness and, conversely, that every
+finite boring thinned path family lifts to boring original paths with the same
+selected endpoints. Thus original and thinned root tuples have the same boring
+predicate at every retained level. `CompressedForestBoring` combines this with
+the actual compressed forest: it identifies boring root tuples in both
+directions, relates compressed tuple extension to original ancestry, and
+provides corresponding boring-product and colour interfaces with the same
+root-indexed endpoints. The 23 designated declarations passed the transitive
+axiom whitelist; see `docs/local-original-compressed-axioms.txt`. The coupled
+binary example also checks a cut at an intermediate level, including the
+boringness of the completed continuation and its endpoint.
+
+These checks use the same reduced-import reconstruction described above.
+Transport of full homogeneous witnesses from compressed to original maps,
+the final SD-to-DS contradiction and a standard full Lake build remain open.

@@ -1,0 +1,49 @@
+'BoringMilliken.LevelEvolution.PathFamily.tailCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.tailCompletion_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.tailCompletion_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.thinPathFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinPathFamily_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinPathFamily_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinPathFamily_active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinEndpointMap_induced_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.thinPathFamily_gap_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinPathFamily_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinRootTuple_boring_of_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.thinPathFamily_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.thinRootTuple_boring_iff_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedRootTuple_boring_of_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedRootTuple_boring_iff_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedRootTuple_extends_iff_original_ancestor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.originalCompressedRootTupleEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedOriginalRootColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedRootIndexEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedOriginalProductColour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedOriginalProductColour_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
