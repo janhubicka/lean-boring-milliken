@@ -116,3 +116,23 @@ labels. The transitive axiom report is `docs/local-relabel-homogeneous-axioms.tx
 This checks the generic witness transport against the real, pinned library
 definitions. It does not construct the compressed forest, prove the complete
 SD-to-DS implication, or replace a full local Lake audit of the project.
+
+## Compressed forests and homogeneous witnesses
+
+The actual compressed ambient tree was instantiated in every forest
+coordinate using the pinned Milliken compression of the identity strong
+subtree. Lean checked the level and product equivalences, ancestry, the
+correspondence between compressed children and original next-retained-level
+descendants, inherited ordered safety, one-gap endpoint boringness, tuple
+extension, and transport of homogeneous witnesses to the existing
+`thinEvolution`. All 29 designated declarations passed the transitive axiom
+whitelist; see `docs/local-compressed-forest-axioms.txt`.
+
+This replay used the actual pinned project and Mathlib source modules but a
+local reduced-import facade for the `Mathlib` and `Mathlib.Tactic` umbrellas.
+The facades contain only imports of real pinned Mathlib modules and introduce
+no definitions or axioms. A standard full Lake build against the complete
+Mathlib umbrella remains to be run. The new equivalence is between the actual
+compressed forest and `thinEvolution`; comparison of multi-gap boring tuples,
+colourings and witnesses with the original uncompressed evolution is still
+needed before the SD-to-DS proof is complete.

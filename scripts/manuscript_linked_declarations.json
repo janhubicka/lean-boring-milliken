@@ -2154,5 +2154,40 @@
     "blob": "98b01a819ab48025444dced1bbfe6e43e6a2a605",
     "status": "partial",
     "marker": "SD-to-DS homogeneous witness transport under relabelling"
+  },
+  {
+    "path": "BoringMilliken/CompressedForest.lean",
+    "declaration": "BoringMilliken.Forest.compressedLevelEquiv",
+    "blob": "d06d5fb521e65f7276247b43f1dcf8695c64b37d",
+    "status": "partial",
+    "marker": "SD-to-DS retained forest level correspondence"
+  },
+  {
+    "path": "BoringMilliken/CompressedForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedChildEquiv",
+    "blob": "d06d5fb521e65f7276247b43f1dcf8695c64b37d",
+    "status": "partial",
+    "marker": "SD-to-DS retained forest child correspondence"
+  },
+  {
+    "path": "BoringMilliken/CompressedForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedBoring_iff_endpoint",
+    "blob": "d06d5fb521e65f7276247b43f1dcf8695c64b37d",
+    "status": "partial",
+    "marker": "SD-to-DS boringness across one retained gap"
+  },
+  {
+    "path": "BoringMilliken/CompressedForestTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedRootTuple_extends_iff",
+    "blob": "8f3cb5fba0b88be98ddc718af1c4d5548610d14d",
+    "status": "partial",
+    "marker": "SD-to-DS compressed root-tuple extension"
+  },
+  {
+    "path": "BoringMilliken/CompressedForestHomogeneous.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedHasHomogeneous_iff",
+    "blob": "7605814f4036102723578e3b4cb891ed73e10926",
+    "status": "partial",
+    "marker": "SD-to-DS compressed-to-thin homogeneous witnesses"
   }
 ]

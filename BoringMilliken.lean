@@ -31,6 +31,9 @@ import BoringMilliken.EndpointPaths
 import BoringMilliken.ParentDecoderUniqueness
 import BoringMilliken.LongGapSafety
 import BoringMilliken.ForestThinning
+import BoringMilliken.CompressedForest
+import BoringMilliken.CompressedForestTuples
+import BoringMilliken.CompressedForestHomogeneous
 import BoringMilliken.RequirementFusion
 import BoringMilliken.ForestEndpoints
 import BoringMilliken.RootTuples

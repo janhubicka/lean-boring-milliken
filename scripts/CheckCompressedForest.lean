@@ -1,0 +1,31 @@
+import BoringMilliken.CompressedForestHomogeneous
+
+#print axioms BoringMilliken.CompressedSourceBridge.levelEquiv
+#print axioms BoringMilliken.CompressedSourceBridge.identityLevelEquiv
+#print axioms BoringMilliken.CompressedSourceBridge.ambientLevelEquiv
+#print axioms BoringMilliken.CompressedSourceBridge.ambientLevelEquiv_le_iff
+#print axioms BoringMilliken.CompressedSourceBridge.ambientLevelEquiv_covBy_iff
+#print axioms BoringMilliken.Forest.retention
+#print axioms BoringMilliken.Forest.compressed
+#print axioms BoringMilliken.Forest.compressedLevelEquiv
+#print axioms BoringMilliken.Forest.compressedProductEquiv
+#print axioms BoringMilliken.Forest.compressedLevelEquiv_ancestor_iff
+#print axioms BoringMilliken.Forest.exists_child_of_ancestor
+#print axioms BoringMilliken.Forest.nextNode_injective
+#print axioms BoringMilliken.OrderedForest.compressedOrdered
+#print axioms BoringMilliken.OrderedForest.compressedChildToThin
+#print axioms BoringMilliken.OrderedForest.compressedChildToThin_target
+#print axioms BoringMilliken.OrderedForest.compressedChildToThin_injective
+#print axioms BoringMilliken.OrderedForest.compressedChildToThin_surjective
+#print axioms BoringMilliken.OrderedForest.compressedChildEquiv
+#print axioms BoringMilliken.OrderedForest.compressedBoringSystem
+#print axioms BoringMilliken.OrderedForest.compressedBoring_iff_endpoint
+#print axioms BoringMilliken.OrderedForest.compressedTarget_eq
+#print axioms BoringMilliken.OrderedForest.compressedEvolution_eq_relabel
+#print axioms BoringMilliken.OrderedForest.compressedRootTuple_boring_iff
+#print axioms BoringMilliken.OrderedForest.compressedRootTupleEquiv
+#print axioms BoringMilliken.OrderedForest.compressedRelabelParentEdges
+#print axioms BoringMilliken.OrderedForest.compressedParentEdges_eq
+#print axioms BoringMilliken.OrderedForest.compressedRootTuple_extends_iff
+#print axioms BoringMilliken.OrderedForest.compressedRootColour
+#print axioms BoringMilliken.OrderedForest.compressedHasHomogeneous_iff

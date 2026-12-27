@@ -92,9 +92,9 @@ for dependencies that are currently supplied implicitly.
    ambient nodes at a sequence of retained levels are kept. Safe paths use
    only earlier prescriptions, all descendants on the next level are
    available, and the compressed predicate is exactly the original long-map
-   predicate. The compressed level system has unique parents and can be
-   thinned again. Packaging it as actual rooted cone trees and transporting
-   colorings and homogeneous-map witnesses are still needed for `SD → DS`.
+   predicate for each retained gap. `CompressedForest` packages those levels
+   as actual ambient trees and identifies their children, order and boring
+   basic maps with the existing thinned level evolution.
    `RootTuples` defines jointly boring tuples, their prefix relation, and
    homogeneity over a boring base. It proves that a boring partial path map
    preserves and reflects tuple boringness on its domain. `ForestTuples`
@@ -123,20 +123,17 @@ for dependencies that are currently supplied implicitly.
    The next selected level is exactly the maximum of all earlier failure
    bounds, as in the manuscript. Its distinguished paths are called default
    paths in both the current manuscript and the Lean interfaces.
-   Instantiate the somewhere-dense witness transport with the actual compressed
-   trees to complete the contradiction.
-   Upstream `GeneralTree.CompressedSourceAmbient` already bundles all nodes
-   at selected source levels of a strong subtree into a fresh `AmbientTree`,
-   and `CompressedSourceRank` identifies its ranks with the selected source
-   indices. The proposed next bridge is to apply it coordinatewise to
-   `identityStrongSubtree (T i)` using `retainedLevel 0 jump` as the selection;
-   positive jumps prove strictness and its initial value is zero. Then identify
-   its compressed level nodes and local successor orders with `thinEvolution`,
-   and transfer the boring predicates, colorings and witnesses.
-   `ParentDecoderUniqueness` proves that decoders coincide whenever the edge
-   targets are injective, so an actual forest decoder and a transported decoder
-   can be identified once both have been constructed for the same evolution.
-   The proposed forest bridge itself has not been checked here.
+   `CompressedForest` applies the upstream `CompressedSourceAmbient` and
+   `CompressedSourceRank` constructions to `identityStrongSubtree (T i)` in
+   each coordinate. `CompressedForestTuples` identifies the root tuples and
+   their extension relation with `thinEvolution`, and
+   `CompressedForestHomogeneous` transports homogeneous witnesses both ways.
+   These statements have been replayed locally against pinned source modules
+   using reduced-import Mathlib facades; the standard full build is still due.
+   The remaining SD-to-DS bridge must compare multi-gap boring tuples,
+   colourings and homogeneous maps of `thinEvolution` with the original
+   uncompressed evolution, and then use the failure schedule for the
+   contradiction.
    `GeneralTree.BoundaryCones` provides the
    synchronized strong cone families. These are promising bridges, but their
    dependent modules and the required order/boringness transport have not been

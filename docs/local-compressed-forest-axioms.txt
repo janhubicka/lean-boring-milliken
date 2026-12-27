@@ -1,0 +1,39 @@
+'BoringMilliken.CompressedSourceBridge.levelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.CompressedSourceBridge.identityLevelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.CompressedSourceBridge.ambientLevelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.CompressedSourceBridge.ambientLevelEquiv_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.CompressedSourceBridge.ambientLevelEquiv_covBy_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Forest.retention' does not depend on any axioms
+'BoringMilliken.Forest.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.compressedLevelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.compressedProductEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.compressedLevelEquiv_ancestor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.exists_child_of_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.nextNode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedChildToThin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedChildToThin_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedChildToThin_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedChildToThin_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedChildEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedBoringSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedBoring_iff_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedTarget_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedEvolution_eq_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedRootTuple_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedRootTupleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedRelabelParentEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedParentEdges_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedRootTuple_extends_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressedRootColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedHasHomogeneous_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
