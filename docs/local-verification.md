@@ -745,8 +745,9 @@ All 22 new declarations passed their direct axiom report. The fresh partial
 non-density audit covers 1075 declarations; 15 density, projection and generic
 fusion declarations in the crosswalk retain historical reports. These checks
 again use the reduced-import local reconstruction, not a complete Lake build.
-The arbitrary-level protected graft, preservation of earlier stability
-requirements, fusion, and the concrete Ellentuck instance remain open.
+At that checkpoint, the arbitrary-level protected graft, preservation of
+earlier stability requirements, fusion, and the concrete Ellentuck instance
+remained open.
 
 ## Completion above an arbitrary ambient level
 
@@ -764,12 +765,38 @@ the all-cone forest with its original nodes, order and safety system.
 proves that it agrees exactly with the original selected product, and proves
 the root and boundary default-path properties to the left. An integration
 check uses the actual non-omitted cones and the established one-dimensional
-strong theorem at an arbitrary ambient level. This does not yet graft the
-result onto the original finite prefix or prove persistence of stability and
-fusion.
+strong theorem at an arbitrary ambient level. At that checkpoint, grafting
+onto the original finite prefix and persistence of stability and fusion had
+not yet been proved.
 
 The 60 new declarations passed direct axiom checks. The fresh partial
 non-density audit covers 1135 declarations; the 15 density, projection and
 generic fusion declarations in the manuscript crosswalk retain historical
 reports. The local reconstruction still uses reduced Mathlib imports; a
 complete standard Lake build and complete fresh audit remain pending.
+
+## Protected arbitrary-level refinement
+
+`AllLevelGraftExact` constructs a boring synchronized strong product in the
+original forest, fixes every level below the protected level, and identifies
+its entire tail with the input all-cone product. `BoringConeRefinement`
+applies this to the completed free-cone product and proves exact carrier
+agreement on every originally selected cone. Its root extension is total,
+boring and injective, with image exactly the first selected tail level. Its
+action on original tuples preserves and reflects ambient boringness.
+
+The integration test applies the existing one-dimensional strong theorem to
+actual cones, then checks the homogeneous selected product, protected graft,
+exact carrier agreement and root-map properties in a single construction.
+It is uniform in the protected level, including zero. The 67 new declarations
+passed a direct axiom audit; the fresh partial non-density audit covers 1202
+declarations. The crosswalk checks 551 exact source declarations, with 15
+density, projection and generic fusion reports retained from the earlier
+checkpoint. The source graph, root-only source hygiene, 13 checker tests and
+the order-sensitivity regression pass. The dependency-integrity check cannot
+run on the reconstructed dependencies because their Git metadata is absent;
+the complete standard Lake build and a complete fresh audit remain pending.
+
+The manuscript comparison between ambient and refined-product tuple
+boringness, preservation of earlier stability requirements, fusion and the
+concrete Ellentuck instance still need to be connected.

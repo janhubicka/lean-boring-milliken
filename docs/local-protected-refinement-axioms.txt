@@ -1,0 +1,115 @@
+'BoringMilliken.LevelEvolution.PathFamily.completeActive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.completeActive_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.completeActive_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allLevelUnlabelPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allLevelUnlabelPaths_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allLevelUnlabelPaths_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allLevelUnlabelRootTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allLevelUnlabelRootTuple_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.gap_before' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.cross_source' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.gap_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.tail_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.gap_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedRootPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedRootPaths_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedRootPaths_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedGraftRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedGraftRoot_zero_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedGraftPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedGraftPaths_cross_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedGraftPaths_tail_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedGraftPaths_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedPathGraft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedPathGraft_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedPathGraft_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.protectedPathGraft_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConeStrongRootTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConeOriginalRootTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConeFullBoundaryPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConeFullBoundaryPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConeFullBoundaryPaths_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConeOriginalBoundaryPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConeOriginalBoundaryPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConeOriginalBoundaryPaths_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongBoundary_iff_parent_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.protectedPathGraft_selected_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.protectedPathGraft_fullBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.protectedPathGraft_cross_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allLevelConeEnum_rootIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allLevelConeModel_rootIndexEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allLevelConeModel_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConeStrongAmbientRootTuple_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConeOriginalRootTuple_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_cross_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_tail_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConeGraftSelectedCorrespondence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_firstLevel_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_firstLevel_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_nextLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_selectedLevels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allConePathGraft_tail_carrier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinement_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinement_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinement_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinement_selected_carrier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinementRootMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinementRootMap_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinementRootMap_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinementRootMap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinementRootMap_image_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringConeRefinementRootMap_tuple_ambient_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

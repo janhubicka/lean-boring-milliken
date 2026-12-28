@@ -3743,5 +3743,117 @@
     "blob": "dd778753a26dcffc385c213245996b30a0619e65",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.allConePathGraft_boring",
+    "blob": "7a4f205c34aa532ec8c2e075b5e85663cc44f247",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/AllLevelGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.allConePathGraft_prefix",
+    "blob": "7a4f205c34aa532ec8c2e075b5e85663cc44f247",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/ProtectedGraftBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedPathGraft_cross_endpoint",
+    "blob": "9b4b03427ce7ae46753214a1104d85650031d8ef",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/AllLevelGraftExact.lean",
+    "declaration": "BoringMilliken.OrderedForest.allConePathGraft_selectedLevels",
+    "blob": "fa419e673056d38208851d6f7448c445233e606e",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/AllLevelGraftExact.lean",
+    "declaration": "BoringMilliken.OrderedForest.allConePathGraft_tail_carrier_iff",
+    "blob": "fa419e673056d38208851d6f7448c445233e606e",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinement",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinement_levels",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinement_boring",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinement_prefix",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinement_selected_carrier_iff",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootMap",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootMap_boring",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootMap_total",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootMap_injective",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootMap_image_iff",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootMap_tuple_ambient_iff",
+    "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, protected graft"
   }
 ]
