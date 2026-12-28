@@ -652,10 +652,10 @@ than a distinguished tree by `FreeConeForest`, `PartialConeGeometry`, and
 `PartialConeVector`: ancestry, ordered safety, boring tuples, and actual
 ambient product endpoints agree. The resulting vector theorem applies the
 `d`-dimensional strong theorem on the actual `d`-forest without an extra tuple
-equivalence. Its input is a coloring of full root tuples of the shifted
-ambient evolution; compatibility with the manuscript's original product
-coloring and its common boring prefix remains to be proved. The protected
-local refinement and fusion producing a stable strong product also remain.
+equivalence. The initial result colors full root tuples of the shifted
+ambient evolution; the original product-coloring bridge is treated below.
+The protected local refinement and fusion producing a stable strong product
+remain to be established.
 
 Local checks include a coupled at-most-one-right system, where a free right
 move is compatible with an earlier default but not with an earlier right
@@ -666,9 +666,37 @@ transitive axiom checks in `docs/local-stabilization-components-axioms.txt`.
 The new two-tree integration check applies the proved one-dimensional strong
 theorem to two colours and two default branches without a tuple-equivalence
 premise. All 33 new declarations passed the direct checks recorded in
-`docs/local-partial-cone-axioms.txt`, and the fresh partial non-density audit
-covers 980 declarations. The same 15 density, projection, and generic fusion
+`docs/local-partial-cone-axioms.txt`, and that partial non-density audit
+covered 980 declarations. The same 15 density, projection, and generic fusion
 declarations use historical reports in the manuscript crosswalk. A standard
 complete Lake build, a fresh complete project-wide axiom audit, the remaining
 stabilization construction, and the concrete Ellentuck-space instance remain
 pending.
+
+## Original product colors and boring prefixes
+
+`TailPrefix` prepends an original boring tuple to a full shifted boring tuple
+and proves that the result extends the original prefix. `PrefixConeVector`
+uses a separate original prefix for each default branch, retaining that
+branch's default path and the selected free endpoints. It also proves that
+two prefixes with the same free source have the same free endpoint, even
+when their distinguished branches differ.
+
+`PartialConePrefix` converts actual boring product prefixes and their
+original product coloring into that vector. For a finite family of prefixes
+with the same free nodes and a lexicographically first distinguished tree,
+`partialCone_aligned_product_vector_homogeneous` applies the lower-dimensional
+strong theorem on the actual free cones. It proves simultaneous color
+homogeneity and identifies the resulting free endpoints with the actual
+ambient cone-product nodes. This is the color-vector step, not a proof of the
+protected refinement, persistence of earlier requirements, or fusion.
+
+The local integration check uses the established one-dimensional strong
+theorem with two product prefixes and two colors. A separate genuinely
+branching at-most-one-right example has two different boring prefixes sharing
+their free node and proves that the two vector entries can differ. The 23 new
+declarations passed the direct report in `docs/local-prefix-vector-axioms.txt`.
+The current fresh partial non-density audit covers 1003 declarations; 15
+density, projection and generic fusion declarations use historical reports
+in the manuscript crosswalk. A standard complete Lake build and a fresh
+complete project-wide audit remain pending.

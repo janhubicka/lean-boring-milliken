@@ -72,10 +72,12 @@ See `docs/local-verification.md` for the precise boundary.
   `FreeConeSelection`, `FreeConeForest`, and `PartialConeGeometry` realize the
   common free-cone evolution as the actual forest of cones in the other `d`
   components. `PartialConeVector` identifies its boring tuples and actual
-  endpoints, then applies the `d`-dimensional strong theorem to the finite
-  default-branch vector. It colors full root tuples of the shifted ambient
-  evolution; connecting the original product coloring and common prefix,
-  the protected local refinement, and fusion remain open.
+  endpoints. `PartialConePrefix` applies the `d`-dimensional strong theorem
+  to the original product coloring with a separate boring prefix for each
+  default branch. For prefixes sharing the free base nodes, it identifies
+  the resulting ambient free endpoints and derives the required left order
+  from the first-component order. Protected refinement and fusion remain
+  open.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child

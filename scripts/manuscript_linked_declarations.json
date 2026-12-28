@@ -3253,5 +3253,75 @@
     "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
     "status": "relative",
     "marker": "the empty prescription is boring by nonemptiness and heredity"
+  },
+  {
+    "path": "BoringMilliken/TailPrefix.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.prependTail",
+    "blob": "5a884faa61eea561b65165dfc350258129fee5a4",
+    "status": "relative",
+    "marker": "compose a boring original prefix with a full boring shifted tuple"
+  },
+  {
+    "path": "BoringMilliken/TailPrefix.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.prependTail_extends",
+    "blob": "5a884faa61eea561b65165dfc350258129fee5a4",
+    "status": "relative",
+    "marker": "the composed original tuple extends its boring prefix"
+  },
+  {
+    "path": "BoringMilliken/PrefixConeVector.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.rootSetPrefixTuple_branch",
+    "blob": "bb708295324eaf80e69887c935046a5599520407",
+    "status": "relative",
+    "marker": "the distinguished original coordinate follows its own default path"
+  },
+  {
+    "path": "BoringMilliken/PrefixConeVector.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.rootSetPrefixTuple_free",
+    "blob": "bb708295324eaf80e69887c935046a5599520407",
+    "status": "relative",
+    "marker": "the original free coordinates retain the selected cone endpoints"
+  },
+  {
+    "path": "BoringMilliken/PrefixConeVector.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.rootSetPrefixTuple_free_eq",
+    "blob": "bb708295324eaf80e69887c935046a5599520407",
+    "status": "relative",
+    "marker": "different prefixes with a common free source give the same free endpoint"
+  },
+  {
+    "path": "BoringMilliken/PrefixConeVector.lean",
+    "declaration": "BoringMilliken.LevelEvolution.rootSetPrefixColourVector",
+    "blob": "bb708295324eaf80e69887c935046a5599520407",
+    "status": "relative",
+    "marker": "each default branch uses its own original boring prefix in the finite color vector"
+  },
+  {
+    "path": "BoringMilliken/PartialConePrefix.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialCone_lex_first_left",
+    "blob": "f12c603f37dd9276f9fcbd59115c55cc339daebf",
+    "status": "relative",
+    "marker": "a lexicographically first component lies before the free cone roots"
+  },
+  {
+    "path": "BoringMilliken/PartialConePrefix.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialCone_product_base_index",
+    "blob": "f12c603f37dd9276f9fcbd59115c55cc339daebf",
+    "status": "relative",
+    "marker": "actual product prefixes identify their chosen free cone roots"
+  },
+  {
+    "path": "BoringMilliken/PartialConePrefix.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialCone_product_prefix_free_endpoint",
+    "blob": "f12c603f37dd9276f9fcbd59115c55cc339daebf",
+    "status": "relative",
+    "marker": "the original product tuple has the actual selected free cone endpoint"
+  },
+  {
+    "path": "BoringMilliken/PartialConePrefix.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialCone_aligned_product_vector_homogeneous",
+    "blob": "f12c603f37dd9276f9fcbd59115c55cc339daebf",
+    "status": "partial",
+    "marker": "lower-dimensional strong theorem homogenizes the original color vector on actual free cones; refinement and fusion remain"
   }
 ]

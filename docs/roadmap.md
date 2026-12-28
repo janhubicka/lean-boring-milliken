@@ -242,12 +242,14 @@ for dependencies that are currently supplied implicitly.
    `ConeForestGeometry` supplies actual product cones, and
    `FreeConeForest` and `PartialConeGeometry` identify the common free
    evolution with the actual cone forest outside one component, including
-   boring tuples and their original ambient endpoints. `PartialConeVector`
-   applies the lower-dimensional strong theorem to the finite default-branch
-   vector there. Its coloring is on full root tuples in the shifted ambient
-   forest. Connect the manuscript's original product coloring and common
-   boring prefix to this vector, then build and fuse the protected
-   refinements into a stabilizing strong product.
+   boring tuples and their original ambient endpoints. `PartialConePrefix`
+   applies the lower-dimensional strong theorem to the original product
+   coloring using a separate boring prefix per default branch. For prefixes
+   sharing the free base nodes, it proves that the free endpoints are the
+   actual selected cone nodes and that a lexicographically first component
+   supplies the required left order. Build and fuse the protected refinements
+   into a stabilizing strong product; the one-step vector theorem alone does
+   not produce that refinement or stability.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

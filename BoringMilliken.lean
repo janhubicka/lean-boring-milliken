@@ -143,3 +143,6 @@ import BoringMilliken.FreeConeParents
 import BoringMilliken.FreeConeForest
 import BoringMilliken.PartialConeGeometry
 import BoringMilliken.PartialConeVector
+import BoringMilliken.TailPrefix
+import BoringMilliken.PrefixConeVector
+import BoringMilliken.PartialConePrefix

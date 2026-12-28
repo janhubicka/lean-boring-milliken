@@ -3,6 +3,9 @@ import BoringMilliken.FreeConeParents
 import BoringMilliken.FreeConeForest
 import BoringMilliken.PartialConeGeometry
 import BoringMilliken.PartialConeVector
+import BoringMilliken.TailPrefix
+import BoringMilliken.PrefixConeVector
+import BoringMilliken.PartialConePrefix
 import BoringMilliken.ForestConeSelection
 import BoringMilliken.RootSetDefaultVector
 import BoringMilliken.DefaultBranchVector
@@ -1108,3 +1111,26 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.partialConeModel
 #print axioms BoringMilliken.OrderedForest.partialConeModel_product_endpoint
 #print axioms BoringMilliken.OrderedForest.partialCone_vector_homogeneous
+#print axioms BoringMilliken.LevelEvolution.RootTuple.prependTail
+#print axioms BoringMilliken.LevelEvolution.RootTuple.prependTail_apply
+#print axioms BoringMilliken.LevelEvolution.RootTuple.prependTail_extends
+#print axioms BoringMilliken.LevelEvolution.RootTuple.prefixColour
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetIndex_zero_mem_iff
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetAdjoinDefault
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetAdjoinDefault_branch
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetAdjoinDefault_free
+#print axioms BoringMilliken.LevelEvolution.RootTuple.rootSetPrefixTuple
+#print axioms BoringMilliken.LevelEvolution.RootTuple.rootSetPrefixTuple_extends
+#print axioms BoringMilliken.LevelEvolution.RootTuple.rootSetPrefixTuple_branch
+#print axioms BoringMilliken.LevelEvolution.RootTuple.rootSetPrefixTuple_free
+#print axioms BoringMilliken.LevelEvolution.RootTuple.rootSetPrefixTuple_free_eq
+#print axioms BoringMilliken.LevelEvolution.rootSetPrefixColourVector
+#print axioms BoringMilliken.OrderedForest.boringProductRootEquiv_component_label
+#print axioms BoringMilliken.OrderedForest.partialCone_lex_first_left
+#print axioms BoringMilliken.OrderedForest.partialCone_product_base_index
+#print axioms BoringMilliken.OrderedForest.partialCone_root_index
+#print axioms BoringMilliken.OrderedForest.partialCone_prefix_free_endpoint
+#print axioms BoringMilliken.OrderedForest.partialCone_product_prefix_free_endpoint
+#print axioms BoringMilliken.OrderedForest.partialCone_prefix_vector_homogeneous
+#print axioms BoringMilliken.OrderedForest.partialCone_product_vector_homogeneous
+#print axioms BoringMilliken.OrderedForest.partialCone_aligned_product_vector_homogeneous
