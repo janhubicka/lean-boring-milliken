@@ -1,0 +1,13 @@
+import BoringMilliken.DefaultStrongChild
+
+#print axioms BoringMilliken.OrderedForest.nodeIndex
+#print axioms BoringMilliken.OrderedForest.nodeBoring_of_boring_path
+#print axioms BoringMilliken.OrderedForest.nodeBoring_of_boring_child
+#print axioms BoringMilliken.OrderedForest.nodeIndex_enum
+#print axioms BoringMilliken.OrderedForest.nodeBoring_of_indexed_boring_child
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_target_node
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_boring_step
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_boringTuple_node
+#print axioms BoringMilliken.OrderedForest.defaultStrongBoringColour
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolutionColour_extend
+#print axioms BoringMilliken.OrderedForest.exists_defaultStrongEvolution_boring_homogeneous

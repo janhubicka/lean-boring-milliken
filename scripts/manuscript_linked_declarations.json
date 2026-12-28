@@ -2546,5 +2546,40 @@
     "blob": "8a64b3b6b3f6ca0c81cbd250dbccf99ad621bb3f",
     "status": "partial",
     "marker": "base case selected-evolution homogeneous witness"
+  },
+  {
+    "path": "BoringMilliken/NodeBoringPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.nodeBoring_of_boring_path",
+    "blob": "5cb7c913e7c9bf50d92edd5e9e0250a7d57a25ff",
+    "status": "partial",
+    "marker": "boring nodes along boring paths"
+  },
+  {
+    "path": "BoringMilliken/NodeBoringPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.nodeBoring_of_indexed_boring_child",
+    "blob": "5cb7c913e7c9bf50d92edd5e9e0250a7d57a25ff",
+    "status": "partial",
+    "marker": "boring nodes along boring edges"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongChild.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_boring_step",
+    "blob": "b6e4820bbc401b8c44c08050a2578cd2931c8006",
+    "status": "partial",
+    "marker": "selected boring edge preserves ambient boringness"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongChild.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_boringTuple_node",
+    "blob": "b6e4820bbc401b8c44c08050a2578cd2931c8006",
+    "status": "partial",
+    "marker": "selected boring tuple is ambient boring"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongChild.lean",
+    "declaration": "BoringMilliken.OrderedForest.exists_defaultStrongEvolution_boring_homogeneous",
+    "blob": "b6e4820bbc401b8c44c08050a2578cd2931c8006",
+    "status": "partial",
+    "marker": "base case selected witness with original coloring"
   }
 ]

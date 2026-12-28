@@ -79,8 +79,10 @@ See `docs/local-verification.md` for the precise boundary.
   parent decoder and identify the roots of the selected evolution.
   `DefaultStrongBase` combines these results with the stabilized default
   paths and obtains a homogeneous witness in the selected evolution. Its
-  colouring extends the original colouring of ambient boring nodes; proving
-  boring-root-tuple correspondence and transferring the witness remain open.
+  `NodeBoringPaths` and `DefaultStrongChild` prove that a selected boring
+  root tuple represents an ambient boring node, so the witness uses the
+  original coloring directly. The converse boringness comparison and transfer
+  of the witness to the original forest remain open.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.

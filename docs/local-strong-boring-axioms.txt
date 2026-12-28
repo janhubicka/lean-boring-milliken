@@ -1,0 +1,23 @@
+'BoringMilliken.OrderedForest.nodeIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.nodeBoring_of_boring_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.nodeBoring_of_boring_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.nodeIndex_enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.nodeBoring_of_indexed_boring_child' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongEvolution_target_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongEvolution_boring_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongEvolution_boringTuple_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongBoringColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongEvolutionColour_extend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.exists_defaultStrongEvolution_boring_homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

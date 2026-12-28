@@ -294,13 +294,35 @@ with the previously checked default-path stabilization and finite-priority
 construction. For any finite coloring originally defined on ambient boring
 nodes, it extends the coloring to all ambient nodes and obtains a homogeneous
 witness in the selected evolution. The extension provably agrees on boring
-nodes. This result is not yet a witness in the original forest: the selected
-evolution's boring root tuples have not yet been compared with ambient boring
-nodes, and the witness has not been transferred.
+nodes. At this checkpoint the comparison with ambient boring nodes was
+still open. The next section records one direction of that comparison and
+the use of the original coloring.
 
 All 14 new exported declarations were locally kernel checked using the
 pinned-source reconstruction and separately passed the transitive axiom
 whitelist in `docs/local-strong-base-axioms.txt`. The manuscript crosswalk
+combines these results with earlier checkpoint reports, rather than a new
+whole-project audit. The standard complete Lake build of this snapshot
+remains pending.
+
+
+## Selected boring nodes and the original coloring
+
+`NodeBoringPaths` proves that following any boring path from an ambient
+boring node yields an ambient boring node, and specializes this to a boring
+immediate edge. `DefaultStrongChild` identifies every selected child as an
+ambient immediate child followed by default successors. It uses this to prove
+that a selected boring edge preserves ambient boringness, then inducts along
+selected paths to show that every boring root tuple of the one-coordinate
+selected evolution denotes an ambient boring node. Consequently its
+homogeneous-witness theorem applies the original coloring directly, without
+claiming the selected witness has already transferred to the original forest.
+
+The converse, that every ambient boring node on a selected level is boring
+in the selected evolution, and transfer of homogeneous witnesses remain
+open. All 11 new exported declarations were locally kernel checked using
+the pinned-source reconstruction and separately passed the transitive axiom
+whitelist in `docs/local-strong-boring-axioms.txt`. The manuscript crosswalk
 combines these results with earlier checkpoint reports, rather than a new
 whole-project audit. The standard complete Lake build of this snapshot
 remains pending.
