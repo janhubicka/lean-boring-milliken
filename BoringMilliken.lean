@@ -90,6 +90,15 @@ import BoringMilliken.StrongTupleComparison
 import BoringMilliken.StrongBoundaryTuple
 import BoringMilliken.StrongRootProduct
 import BoringMilliken.StrongHomogeneousTransfer
+import BoringMilliken.ForestPathChoice
+import BoringMilliken.SelectedForestPaths
+import BoringMilliken.DefaultStrongProduct
+import BoringMilliken.DenseWitnessSchedule
+import BoringMilliken.DenseStrongProduct
+import BoringMilliken.SelectedForestPreimage
+import BoringMilliken.DenseStrongMonochrome
+import BoringMilliken.SelectedTupleCoverage
+import BoringMilliken.DenseImpliesStrong
 import BoringMilliken.ForestTuples
 import BoringMilliken.ProductAssembly
 import BoringMilliken.ForestBoundaryGap

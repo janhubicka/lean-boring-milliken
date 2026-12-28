@@ -1,0 +1,81 @@
+'BoringMilliken.OrderedForest.forestPathNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.forestPathNode_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPathData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_next_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_rootProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_ambient_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_root_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_boundary_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_boundary_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_boundary_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongProductRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongProductPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongProduct_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongProduct_root_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongProduct_boundary_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongProduct_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.HomogeneousWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.chooseHomogeneousWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseSelectedLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseSelectedLevel_next_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.denseSelectedLevel_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseFirstRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseFirstRoot_colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseScheduledGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseScheduledPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseScheduledPath_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.denseScheduledPath_homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.productDense_rootWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseProductLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseProductLevels_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseProductRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseProductPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseStrongProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseStrongProduct_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseStrongProduct_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseStrongProduct_root_colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseStrongProduct_root_ancestor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestPaths_boring_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.denseStrongProduct_selected_monochromatic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedProduct_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedBoringTuple_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.denseStrongProduct_monochromatic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.ProductStrongConclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productDense_implies_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.ProductStrongStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productDenseStatement_implies_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productSomewhereDense_implies_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productStrong_one' depends on axioms: [propext, Classical.choice, Quot.sound]

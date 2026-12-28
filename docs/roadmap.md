@@ -149,7 +149,9 @@ for dependencies that are currently supplied implicitly.
    locally replayed here; earlier comments in `CompressedSourceFrame` predate
    the later bundling modules.
 3. Formalize `SD₁`, `SD_d → DS_d → SS_d`, stabilization and branch
-   diagonalization, and the dimension induction. Reuse prior fusion and
+   diagonalization, and the dimension induction. `SD₁` and both implications
+   through `SS_d` are now proved in the ordered-forest product interface;
+   the dimension induction remains open. Reuse prior fusion and
    heterogeneous HL geometry where the statements match, not its Ramsey
    conclusion as a black box. `HLDiagonal` supplies the finite-bound schedule
    and cofinal finite-color selection. `RequirementFusion` supplies protected
@@ -201,8 +203,13 @@ for dependencies that are currently supplied implicitly.
    boundary successor tuple is jointly boring, and
    `StrongHomogeneousTransfer` transfers the witness for a boring strong
    product and original product colouring. The root condition is identified
-   with the actual root extension map. Review the manuscript correspondence,
-   then continue with the local refinement and dimension induction.
+   with the actual root extension map. `SelectedForestPaths` constructs a
+   strong product from full path families, and `DefaultStrongProduct` shows
+   the default construction is boring in any finite dimension.
+   `DenseImpliesStrong` constructs a monochromatic boring strong product from
+   dense homogeneous witnesses, including the actual product colouring.
+   Review the manuscript correspondence, then continue with the local
+   refinement and dimension induction.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

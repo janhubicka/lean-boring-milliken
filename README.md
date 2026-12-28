@@ -99,6 +99,14 @@ See `docs/local-verification.md` for the precise boundary.
   generality, using the original product colouring. Its assumptions are
   packaged as boringness of the root map and all boundary maps. The
   manuscript-fidelity review and a complete standard build remain open.
+* `SelectedForestPaths` constructs synchronized strong products from a
+  boring root product and ambient path families. `DefaultStrongProduct`
+  specializes this to default paths in any finite dimension.
+  `DenseWitnessSchedule` chooses successive homogeneous maps with a common
+  color, and `DenseImpliesStrong` uses them to derive a monochromatic boring
+  strong product from the dense homogeneous conclusion. The statement is
+  expressed using actual forest products and original colorings; the
+  manuscript-fidelity review and a standard Lake build remain open.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.

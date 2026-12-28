@@ -439,3 +439,33 @@ in `docs/local-product-transfer-axioms.txt`. The two-coordinate integration
 example uses nonconsecutive selected levels and an arbitrary boring system.
 The combined manuscript crosswalk uses historical and new local reports;
 this is not a fresh whole-project audit or a complete standard Lake build.
+
+
+## From dense witnesses to a strong product
+
+`ForestPathChoice` reads each ambient path endpoint in its original tree
+coordinate. `SelectedForestPaths` turns a boring root product and full
+ambient boundary-path families into actual synchronized strong subtrees;
+jointly boring paths give a boring strong product. `DefaultStrongProduct`
+uses original default paths to obtain this construction in any finite
+dimension, including selected levels above the ambient roots.
+
+`DenseWitnessSchedule` selects the successive homogeneous maps and proves
+the required arithmetic, boringness, and preservation of the common color.
+`SelectedForestPreimage` pulls every later boring selected tuple back to a
+jointly boring boundary tuple above the selected root. The root itself is
+above the dense base. `DenseStrongMonochrome` and `SelectedTupleCoverage`
+then show that every actual boring product tuple in the generated subtrees
+has the common color. `DenseImpliesStrong` proves DS implies SS for the
+actual product interface, composes it with the existing SD-to-DS theorem,
+and obtains the one-dimensional strong-product conclusion.
+
+All 55 new exported declarations were locally kernel checked against the
+pinned-source reconstruction and directly checked against the transitive
+axiom whitelist in `docs/local-dense-implies-strong-axioms.txt`. The local
+two-coordinate default-path example includes a selected root above the
+ambient root and nonconsecutive levels; another example checks the
+one-coordinate strong-product corollary. A fresh complete root build and
+whole-project axiom audit were attempted but the local reduced dependency
+closure lacks project modules including `Density` and `SafeForest`. A full
+standard Lake build and manuscript-fidelity review remain outstanding.
