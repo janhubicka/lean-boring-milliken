@@ -176,9 +176,11 @@ for dependencies that are currently supplied implicitly.
    ambient boring nodes. `DefaultStrongColours` proves the selected root is
    boring, the default continuation stays in the subtree, and finite
    colorings of ambient boring nodes stabilize along these continuations.
-   Package the subtree's induced boring system and identify its default maps
-   with these paths; then transfer a homogeneous map back to the original
-   forest.
+   `StrongEvolution` packages all selected levels into an induced ordered
+   evolution, and `DefaultStrongEvolution` identifies its default steps
+   with original default paths and proves they can be made color-stable.
+   Construct its parent decoder, compare its boring root tuples with the
+   ambient ones, and transfer homogeneous witnesses to the original forest.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

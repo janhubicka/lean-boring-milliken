@@ -1,0 +1,18 @@
+import BoringMilliken.DefaultStrongEvolution
+
+#print axioms BoringMilliken.OrderedForest.strongGap
+#print axioms BoringMilliken.OrderedForest.strongGap_eq
+#print axioms BoringMilliken.OrderedForest.castLevel
+#print axioms BoringMilliken.OrderedForest.strongEvolutionTarget
+#print axioms BoringMilliken.OrderedForest.strongEvolutionTarget_index
+#print axioms BoringMilliken.OrderedForest.strongEvolutionTarget_order
+#print axioms BoringMilliken.OrderedForest.strongEvolution
+#print axioms BoringMilliken.OrderedForest.strongEvolution_boring_iff
+#print axioms BoringMilliken.OrderedForest.strongEvolution_boring_iff_selected
+#print axioms BoringMilliken.OrderedForest.strongEvolution_defaultChild
+#print axioms BoringMilliken.OrderedForest.defaultStrongTree_boundary_default
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_default_target_index
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolutionNode
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolutionNode_mem
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_default_target_node
+#print axioms BoringMilliken.OrderedForest.exists_color_stable_defaultStrongEvolution

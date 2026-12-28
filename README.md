@@ -60,8 +60,12 @@ See `docs/local-verification.md` for the precise boundary.
   `DefaultNodeBoring`, and `DefaultStrongColours`: chosen continuations form
   an actual strong subtree. In one coordinate, suitable default paths have
   a boring root and boring boundary maps, and preserve the color of ambient
-  boring nodes while staying in the selected tree. Identification of the
-  subtree's induced system and witness transfer remain open.
+  boring nodes while staying in the selected tree.
+* `StrongEvolution` and `DefaultStrongEvolution`: all selected levels carry
+  an induced ordered level evolution, whose boring prescriptions agree with
+  the actual selected successors. On default strong trees, its default steps
+  are the original default paths; finite colorings stabilize along them.
+  The actual-forest interface and witness transfer remain open.
 * `StableColours`: for any finite coloring of a preorder, every point has
   an extension above which the set of reachable colors remains constant.
   `BoringNodeColours` instantiates this on actual boring nodes of a
@@ -71,8 +75,8 @@ See `docs/local-verification.md` for the precise boundary.
   finitely many nodes in order preserves earlier good images. For a
   one-coordinate actual forest, the somewhere-dense conclusion follows if
   the colouring is stable under every boring node's default successor.
-  Applying this inside the selected stable subtree requires the induced
-  system and transfer back to the original forest.
+  Applying this inside the selected stable subtree requires the decoder,
+  comparison of boring root tuples and transfer to the original forest.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.

@@ -247,12 +247,35 @@ whose default continuation remains in the next selected level, remains
 boring, and has the same color. The direct verification also checks an
 example with the initial level above the ambient root and nontrivial gaps.
 
-This does not yet construct the subtree's infinite induced boring system or
-identify its internal boring nodes and defaults with those of the original
-forest. Those interface results and homogeneous-witness transfer remain
-necessary to finish the one-dimensional manuscript lemma. All 38 new
+At this checkpoint the subtree's infinite induced evolution and its relation
+to the original forest had not yet been constructed. The next section gives
+an induced level evolution and identifies its default steps; the parent
+and boring-root-tuple comparisons and homogeneous-witness transfer remain. All 38 new
 exported declarations were locally kernel checked using the pinned-source
 reconstruction and separately passed the transitive axiom whitelist in
 `docs/local-default-strong-axioms.txt`. The manuscript crosswalk combines
+these results with earlier checkpoint reports, rather than a new whole-project
+audit. The standard complete Lake build of this snapshot remains pending.
+
+
+## Induced evolution on the selected strong tree
+
+`StrongEvolution` constructs an ordered level evolution simultaneously on
+all levels of any synchronized family of strong subtrees. Its labels are
+ambient immediate children, its target is the selected descendant in the
+child cone, and the level order is inherited from the ambient forest. A
+boring prescription agrees with both the ambient first-edge prescription
+and its image on the actual selected successors. `DefaultStrongEvolution`
+proves that in the default strong tree the boundary map follows the
+original default path and the induced default target is the corresponding
+actual ambient endpoint. It constructs selected levels for which every
+finite coloring of ambient nodes is preserved by these induced default steps.
+
+This is an abstract ordered level evolution; constructing its parent decoder,
+comparing its boring root tuples with the original forest, and transferring
+a homogeneous witness are still needed to complete the base case. All 16
+new exported declarations were locally kernel checked using the pinned-source
+reconstruction and separately passed the transitive axiom whitelist in
+`docs/local-strong-evolution-axioms.txt`. The manuscript crosswalk combines
 these results with earlier checkpoint reports, rather than a new whole-project
 audit. The standard complete Lake build of this snapshot remains pending.

@@ -2469,5 +2469,40 @@
     "blob": "ca5d700d533e6d146b4aa47dc4be0fd438ea3640",
     "status": "partial",
     "marker": "base-case default subtree"
+  },
+  {
+    "path": "BoringMilliken/StrongEvolution.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution",
+    "blob": "fb420ac2cfa3ccc2978bc202d2a85308c0bc7834",
+    "status": "partial",
+    "marker": "induced level evolution"
+  },
+  {
+    "path": "BoringMilliken/StrongEvolution.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_boring_iff_selected",
+    "blob": "fb420ac2cfa3ccc2978bc202d2a85308c0bc7834",
+    "status": "partial",
+    "marker": "induced selected successors"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongEvolution.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongTree_boundary_default",
+    "blob": "ba805c57c5a7709508fd3a926a491c833fccc570",
+    "status": "partial",
+    "marker": "default strong subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongEvolution.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_default_target_node",
+    "blob": "ba805c57c5a7709508fd3a926a491c833fccc570",
+    "status": "partial",
+    "marker": "base-case default subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongEvolution.lean",
+    "declaration": "BoringMilliken.OrderedForest.exists_color_stable_defaultStrongEvolution",
+    "blob": "ba805c57c5a7709508fd3a926a491c833fccc570",
+    "status": "partial",
+    "marker": "base-case default subtree"
   }
 ]
