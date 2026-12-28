@@ -1,0 +1,69 @@
+'BoringMilliken.OrderedForest.strongRootCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedRoot_index_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootCoord_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootCoordEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootToAmbient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootToAmbient_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.boring_of_extends' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_boring_of_ambient_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_path_boring_of_aligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_child_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_target_ancestor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_path_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.ambient_path_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_path_nodes_of_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_path_children_of_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_path_boring_of_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_decodedRoot_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongRootTupleToAmbient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootTupleToAmbient_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootTuple_boring_of_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongAmbientRootTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootTuple_ambient_boring_of_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongRootTuple_boring_iff_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongBoundary_boring_successors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongRootProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootProduct_toRoot_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongAmbientRootTuple_boring_iff_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongAmbientRootTuple_boring_iff_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.BoringStrongProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.BoringStrongProduct.ambient_root_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongBoringRootTupleToAmbient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongSelectedRootColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_transfer_homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_transfer_product_homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_transfer_of_boringProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

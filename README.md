@@ -65,7 +65,7 @@ See `docs/local-verification.md` for the precise boundary.
   an induced ordered level evolution, whose boring prescriptions agree with
   the actual selected successors. On default strong trees, its default steps
   are the original default paths; finite colorings stabilize along them.
-  The full arbitrary-product strong-subtree comparison remains open.
+  The full strong-subtree refinement interface remains open.
 * `StableColours`: for any finite coloring of a preorder, every point has
   an extension above which the set of reachable colors remains constant.
   `BoringNodeColours` instantiates this on actual boring nodes of a
@@ -93,8 +93,12 @@ See `docs/local-verification.md` for the precise boundary.
   map is homogeneous for an arbitrary finite colouring in one coordinate,
   and derives the universal one-dimensional somewhere-dense statement for
   actual products and full endpoint maps, as well as its dense corollary.
-  The corresponding transfer for arbitrary product strong subtrees remains
-  open, as do the manuscript-fidelity review and a complete standard build.
+  `StrongTupleComparison` identifies induced and ambient boring tuples for
+  arbitrary synchronized boring strong products. `StrongHomogeneousTransfer`
+  transfers a homogeneous witness to a full ambient endpoint map in this
+  generality, using the original product colouring. Its assumptions are
+  packaged as boringness of the root map and all boundary maps. The
+  manuscript-fidelity review and a complete standard build remain open.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.

@@ -391,9 +391,10 @@ level-indexed product colorings and arbitrary one-coordinate forests.
 
 `productSomewhereDense_one` is the unconditional SD statement in the
 ordered-forest product interface, with source level one above its base;
-`productDense_one` applies the existing SD-to-DS implication. The general
-homogeneity transfer for arbitrary product strong subtrees and the concrete
-boring-scheme Ellentuck instance remain open. Correspondence with the exact
+`productDense_one` applies the existing SD-to-DS implication. At that
+checkpoint, the general homogeneity transfer had not yet been proved; the
+next section records it. The concrete boring-scheme Ellentuck instance
+remains open. Correspondence with the exact
 manuscript assumptions and a complete standard Lake build also remain to be
 reviewed.
 
@@ -408,3 +409,33 @@ Both generic full-lift declarations were separately kernel checked and
 passed the transitive whitelist in `docs/local-generic-full-lift-axioms.txt`.
 `scripts/CheckTransfer.lean` exercises the boundary composition in one and
 two coordinates at nonconsecutive levels.
+
+
+## Product-tuple comparison and homogeneous transfer
+
+`StrongRootCoordinate` matches selected roots with the original forest
+coordinates. `StrongReflectPaths` reflects a joint boring prescription
+from an ambient path family; `StrongPathGeometry` shows that matching
+endpoints force the relevant nodes and children of the two families to
+agree. Thus `StrongTupleComparison` proves selected and ambient boring
+tuples equivalent on every selected level, assuming a boring root tuple and
+boring boundary maps. The ambient-to-selected direction needs neither
+boring-root nor boring-boundary assumptions.
+
+`StrongRootProduct` identifies the root-tuple assumption with boringness of
+the actual map from ambient roots to the selected roots. `StrongBoundaryTuple`
+shows that the boundary image of a boring ambient successor tuple is jointly
+boring in the selected system. `StrongHomogeneousTransfer` packages the root
+and boundary assumptions as `BoringStrongProduct` and proves the homogeneous
+transfer for arbitrary finite products, original product colorings, and full
+ambient endpoint maps. It does not assume coordinate independence or a
+finite colour type. The separate manuscript-fidelity review, the full
+strong-subtree refinement interface, the remaining HL induction, and the
+concrete Ellentuck instance are still open.
+
+All 35 new exported declarations were locally kernel checked using the
+pinned-source reconstruction and separately passed the transitive whitelist
+in `docs/local-product-transfer-axioms.txt`. The two-coordinate integration
+example uses nonconsecutive selected levels and an arbitrary boring system.
+The combined manuscript crosswalk uses historical and new local reports;
+this is not a fresh whole-project audit or a complete standard Lake build.

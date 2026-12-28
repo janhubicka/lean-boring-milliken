@@ -2700,5 +2700,61 @@
     "blob": "ef562d80a93b5a7aebff41aff22fb9af50580e88",
     "status": "partial",
     "marker": "product-tree full ambient lift from boundary"
+  },
+  {
+    "path": "BoringMilliken/StrongRootCoordinate.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootCoord_bijective",
+    "blob": "8b27460a91f4c9abe6ef99f705476a01b400415f",
+    "status": "relative",
+    "marker": "strong-product root coordinate correspondence"
+  },
+  {
+    "path": "BoringMilliken/StrongPathGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_path_boring_of_endpoints",
+    "blob": "b7fea8c5c320fe94506dc55f9da8c09cc721be27",
+    "status": "relative",
+    "marker": "selected path boringness from ambient endpoint paths"
+  },
+  {
+    "path": "BoringMilliken/StrongTupleComparison.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootTuple_boring_of_ambient",
+    "blob": "8f411a5253db72993b22569e22ade3cc3b3adb9c",
+    "status": "relative",
+    "marker": "ambient to selected tuple boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongTupleComparison.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootTuple_boring_iff_ambient",
+    "blob": "8f411a5253db72993b22569e22ade3cc3b3adb9c",
+    "status": "relative",
+    "marker": "boring tuple comparison on selected strong products"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundaryTuple.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundary_boring_successors",
+    "blob": "e5335d0c189cd8d9d8ae6b1499616c579089c5b1",
+    "status": "relative",
+    "marker": "joint boringness of the boundary successor tuple"
+  },
+  {
+    "path": "BoringMilliken/StrongRootProduct.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongAmbientRootTuple_boring_iff_endpoint",
+    "blob": "dca10be59341ae5250508b364ccefae1316a48cd",
+    "status": "relative",
+    "marker": "root tuple versus actual root extension map"
+  },
+  {
+    "path": "BoringMilliken/StrongHomogeneousTransfer.lean",
+    "declaration": "BoringMilliken.OrderedForest.BoringStrongProduct",
+    "blob": "2439011feb706f12783ed45d9121ad1ed1600fe5",
+    "status": "relative",
+    "marker": "boring strong product root and boundary hypotheses"
+  },
+  {
+    "path": "BoringMilliken/StrongHomogeneousTransfer.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_transfer_of_boringProduct",
+    "blob": "2439011feb706f12783ed45d9121ad1ed1600fe5",
+    "status": "relative",
+    "marker": "product homogeneous witness transfer"
   }
 ]

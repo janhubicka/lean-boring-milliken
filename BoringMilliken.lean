@@ -83,6 +83,13 @@ import BoringMilliken.DefaultStrongAncestor
 import BoringMilliken.NodeBoringIndex
 import BoringMilliken.DefaultStrongFullLift
 import BoringMilliken.DefaultStrongTransfer
+import BoringMilliken.StrongRootCoordinate
+import BoringMilliken.StrongReflectPaths
+import BoringMilliken.StrongPathGeometry
+import BoringMilliken.StrongTupleComparison
+import BoringMilliken.StrongBoundaryTuple
+import BoringMilliken.StrongRootProduct
+import BoringMilliken.StrongHomogeneousTransfer
 import BoringMilliken.ForestTuples
 import BoringMilliken.ProductAssembly
 import BoringMilliken.ForestBoundaryGap

@@ -196,8 +196,13 @@ for dependencies that are currently supplied implicitly.
    coordinate and derives the unconditional somewhere-dense statement for
    arbitrary one-coordinate forests and actual product colourings. The
    previously established SD-to-DS reduction then yields DS in dimension
-   one. Review the manuscript correspondence and generalize the transfer
-   observation to arbitrary boring product strong subtrees.
+   one. `StrongTupleComparison` identifies selected and ambient boring
+   tuples in arbitrary finite dimension. `StrongBoundaryTuple` proves the
+   boundary successor tuple is jointly boring, and
+   `StrongHomogeneousTransfer` transfers the witness for a boring strong
+   product and original product colouring. The root condition is identified
+   with the actual root extension map. Review the manuscript correspondence,
+   then continue with the local refinement and dimension induction.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the
