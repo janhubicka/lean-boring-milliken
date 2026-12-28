@@ -63,9 +63,10 @@ See `docs/local-verification.md` for the precise boundary.
   claim for actual product tuples and full endpoint maps, assuming the
   lower-dimensional dense product theorem. `PrioritySlices` proves the final
   finite priority step from the branch claim and default stability, and
-  `DimensionInduction` transfers it to actual ambient endpoint maps. The
-  stabilizing strong product and the selected-evolution density bridge remain
-  open, so the complete dimension induction is not yet proved.
+  `DimensionInduction` transfers it to actual ambient endpoint maps.
+  `SelectedForestInduction` now applies lower-dimensional density to an actual
+  selected strong forest, leaving the stabilizing strong product as the
+  remaining unproved induction input.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child

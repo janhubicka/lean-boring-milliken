@@ -593,3 +593,37 @@ same 15 density/projection/generic fusion declarations omitted; the manuscript
 crosswalk uses historical reports for those 15. The reduced-import local
 kernel replay does not replace a complete standard Lake build or a fresh
 whole-project axiom audit.
+
+## Selected strong forest and the remaining induction premise
+
+`SelectedForestLevels` reuses Milliken's compressed source construction
+with the identity selection to represent each selected strong subtree as a
+new ambient tree. Its levels are exactly the actual selected nodes and its
+ancestor order is the original one. `SelectedForestOrder` preserves the
+lexicographic level ordering. `SelectedForestSafety` identifies each actual
+child with the corresponding selected-evolution edge and transports the
+ordered boring system, obtaining equality of the two evolutions up to child
+relabelling. `RelabelDefaultStability` shows that this relabelling preserves
+default paths and the default-colour stability predicate.
+
+`SelectedForestInduction` applies the lower-dimensional dense product theorem
+to the actual selected forest, transports the homogeneous witness back to the
+selected evolution, and transfers it to the original ambient forest. Thus
+`productSomewhereDense_succ_of_dense_and_stabilization` proves the complete
+conditional induction step with a single outstanding premise:
+`ProductDefaultStabilizationStatement`. That premise asserts existence of
+the stabilizing boring strong product; it has not yet been proved from the
+lower-dimensional strong theorem. The concrete boring-scheme Ramsey-space
+instance also remains open.
+
+The local integration check instantiates the result with three colours on an
+arbitrary two-tree ordered forest and arbitrary boring system, using the
+established one-dimensional dense theorem. A genuinely branching coupled
+safety example flips the Boolean edge labels, checks that the default becomes
+`true` while the default path stays the same, and verifies that two coupled
+choices remain forbidden. All 34 new exported declarations passed direct
+transitive axiom checks in `docs/local-selected-forest-axioms.txt`. The fresh
+partial non-density core audit now checks 892 declarations; 15 density,
+projection and generic fusion declarations still use historical reports in
+the manuscript crosswalk. The standard full Lake build and a fresh complete
+project-wide axiom audit remain pending.

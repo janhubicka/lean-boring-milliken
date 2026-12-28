@@ -3029,5 +3029,82 @@
     "blob": "1654a43473a80fa17ca869a4e4978e9b8821bc88",
     "status": "relative",
     "marker": "selected conditioned density and stability transfer to an ambient witness"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestLevels.lean",
+    "declaration": "BoringMilliken.Forest.selectedStrongLevelEquiv",
+    "blob": "a03891ba95f9175984def6ac07d53c35e1e9014d",
+    "status": "relative",
+    "marker": "selected forest levels are exactly the actual selected nodes"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestLevels.lean",
+    "declaration": "BoringMilliken.Forest.selectedStrongLevelEquiv_ancestor_iff",
+    "blob": "a03891ba95f9175984def6ac07d53c35e1e9014d",
+    "status": "relative",
+    "marker": "selected forest ancestry agrees with ambient ancestry"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestOrder.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedStrongOrdered",
+    "blob": "4618838971780b879e1d13044c1471a3e98acfd9",
+    "status": "relative",
+    "marker": "actual selected strong forest has the inherited lexicographic order"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestSafety.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedForestChildEquiv",
+    "blob": "4f5682bf1841d397036e4cccd080ad04b7a2d264",
+    "status": "relative",
+    "marker": "actual selected children correspond to induced selected-evolution edges"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestSafety.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedStrongEvolution_eq_relabel",
+    "blob": "4f5682bf1841d397036e4cccd080ad04b7a2d264",
+    "status": "relative",
+    "marker": "actual selected forest carries the transported induced boring system"
+  },
+  {
+    "path": "BoringMilliken/RelabelDefaultStability.lean",
+    "declaration": "BoringMilliken.LevelEvolution.relabel_defaultPath",
+    "blob": "5fa4fc06296d99200b96c0277c9bd5aa5130a2e8",
+    "status": "relative",
+    "marker": "dependent child relabelling preserves default paths"
+  },
+  {
+    "path": "BoringMilliken/RelabelDefaultStability.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultStableColour_relabel_iff",
+    "blob": "5fa4fc06296d99200b96c0277c9bd5aa5130a2e8",
+    "status": "relative",
+    "marker": "default colour stability is preserved under child relabelling"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestInduction.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongProduct_oneLevel_of_dense_and_defaultStable",
+    "blob": "5ee01716615603b44dcdaecdb5752a7d30143845",
+    "status": "relative",
+    "marker": "lower-dimensional density applies to selected strong product and transfers to ambient forest"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestInduction.lean",
+    "declaration": "BoringMilliken.ProductDefaultStabilizationStatement",
+    "blob": "5ee01716615603b44dcdaecdb5752a7d30143845",
+    "status": "relative",
+    "marker": "explicit still-unproved stabilization assertion"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestInduction.lean",
+    "declaration": "BoringMilliken.productSomewhereDense_succ_of_dense_and_stabilization",
+    "blob": "5ee01716615603b44dcdaecdb5752a7d30143845",
+    "status": "relative",
+    "marker": "dimension induction assuming lower-dimensional density and stabilization"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestInduction.lean",
+    "declaration": "BoringMilliken.productStrong_positive_of_all_stabilizations",
+    "blob": "5ee01716615603b44dcdaecdb5752a7d30143845",
+    "status": "relative",
+    "marker": "positive-dimensional strong products assuming stabilization in all dimensions"
   }
 ]

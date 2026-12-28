@@ -1,3 +1,4 @@
+import BoringMilliken.SelectedForestInduction
 import BoringMilliken.DimensionInduction
 import BoringMilliken.DenseImpliesStrong
 import BoringMilliken.RootBranchConditioning
@@ -977,3 +978,37 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.product_oneLevel_of_dense_and_defaultStable
 #print axioms BoringMilliken.OrderedForest.strongProduct_oneLevel_of_branch_and_defaultStable
 #print axioms BoringMilliken.OrderedForest.strongProduct_oneLevel_of_conditionedDense_and_defaultStable
+#print axioms BoringMilliken.sourceIdentity
+#print axioms BoringMilliken.Forest.selectedStrongForest
+#print axioms BoringMilliken.Forest.SelectedLevel
+#print axioms BoringMilliken.Forest.selectedNodeEquiv
+#print axioms BoringMilliken.Forest.selectedStrongLevelEquiv
+#print axioms BoringMilliken.Forest.selectedStrongLevelEquiv_component
+#print axioms BoringMilliken.Forest.selectedStrongLevelEquiv_ancestor_iff
+#print axioms BoringMilliken.OrderedForest.selectedIndexEquiv
+#print axioms BoringMilliken.OrderedForest.selectedIndexEquiv_ambient
+#print axioms BoringMilliken.OrderedForest.selectedStrongEnum
+#print axioms BoringMilliken.OrderedForest.selectedStrongEnum_ambient
+#print axioms BoringMilliken.OrderedForest.selectedStrongEnum_ancestor_iff
+#print axioms BoringMilliken.OrderedForest.selectedStrongEnum_parent_iff
+#print axioms BoringMilliken.OrderedForest.selectedStrongOrdered
+#print axioms BoringMilliken.OrderedForest.selectedChildEndpoints
+#print axioms BoringMilliken.OrderedForest.evolutionChildEndpoint
+#print axioms BoringMilliken.OrderedForest.selectedForestChildEndpoint
+#print axioms BoringMilliken.OrderedForest.evolutionChildEndpointEquiv
+#print axioms BoringMilliken.OrderedForest.selectedForestChildEndpointEquiv
+#print axioms BoringMilliken.OrderedForest.selectedForestChildEquiv
+#print axioms BoringMilliken.OrderedForest.selectedStrongBoringSystem
+#print axioms BoringMilliken.OrderedForest.selectedStrongOrdered_target
+#print axioms BoringMilliken.OrderedForest.selectedStrongEvolution_eq_relabel
+#print axioms BoringMilliken.LevelEvolution.relabel_defaultPath
+#print axioms BoringMilliken.LevelEvolution.defaultStableColour_relabel_iff
+#print axioms BoringMilliken.LevelEvolution.defaultStableColour_transport_back
+#print axioms BoringMilliken.LevelEvolution.exists_oneLevelHomogeneous_transport
+#print axioms BoringMilliken.OrderedForest.root_oneLevel_of_dense_and_defaultStable
+#print axioms BoringMilliken.OrderedForest.strongProduct_oneLevel_of_dense_and_defaultStable
+#print axioms BoringMilliken.ProductDefaultStabilizationStatement
+#print axioms BoringMilliken.productSomewhereDense_succ_of_dense_and_stabilization
+#print axioms BoringMilliken.productStrong_succ_of_dense_and_stabilization
+#print axioms BoringMilliken.productSomewhereDense_succ_of_somewhereDense_and_stabilization
+#print axioms BoringMilliken.productStrong_positive_of_all_stabilizations

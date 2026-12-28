@@ -228,10 +228,13 @@ for dependencies that are currently supplied implicitly.
    statements on fixed-branch conditioned evolutions. `PrioritySlices` proves
    the finite step from the branch claim and default colour stability, and
    `DimensionInduction` transfers it from a selected boring strong product to
-   the original forest. Still needed are the construction of the stabilizing
-   strong product and the derivation of the selected conditioned dense
-   statements from lower-dimensional product density. Review manuscript
-   correspondence and complete these steps.
+   the original forest. `SelectedForestLevels`, `SelectedForestSafety`, and
+   `SelectedForestInduction` represent selected strong subtrees as an actual
+   ordered forest, preserve their ordered safety and default paths under child
+   relabelling, and apply lower-dimensional density there. Thus the remaining
+   induction input is the construction of the stabilizing strong product from
+   the lower-dimensional strong theorem. Review manuscript correspondence and
+   complete that refinement and fusion.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

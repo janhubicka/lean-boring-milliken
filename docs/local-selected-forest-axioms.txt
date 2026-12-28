@@ -1,0 +1,56 @@
+'BoringMilliken.sourceIdentity' does not depend on any axioms
+'BoringMilliken.Forest.selectedStrongForest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.SelectedLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.selectedNodeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.selectedStrongLevelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.selectedStrongLevelEquiv_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.selectedStrongLevelEquiv_ancestor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedIndexEquiv_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongEnum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongEnum_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongEnum_ancestor_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongEnum_parent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedChildEndpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.evolutionChildEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestChildEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.evolutionChildEndpointEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestChildEndpointEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestChildEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongBoringSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongOrdered_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongEvolution_eq_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.relabel_defaultPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.defaultStableColour_relabel_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.defaultStableColour_transport_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.exists_oneLevelHomogeneous_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.root_oneLevel_of_dense_and_defaultStable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongProduct_oneLevel_of_dense_and_defaultStable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.ProductDefaultStabilizationStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productSomewhereDense_succ_of_dense_and_stabilization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.productStrong_succ_of_dense_and_stabilization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.productSomewhereDense_succ_of_somewhereDense_and_stabilization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.productStrong_positive_of_all_stabilizations' depends on axioms: [propext, Classical.choice, Quot.sound]
