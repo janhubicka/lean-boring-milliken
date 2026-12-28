@@ -60,6 +60,11 @@ import BoringMilliken.FinitePriority
 import BoringMilliken.OneDimensionalBase
 import BoringMilliken.ForestBase
 import BoringMilliken.NestedLevelFusion
+import BoringMilliken.SelectedStrongTree
+import BoringMilliken.DefaultStrongTree
+import BoringMilliken.DefaultStrongBoring
+import BoringMilliken.DefaultNodeBoring
+import BoringMilliken.DefaultStrongColours
 import BoringMilliken.ForestTuples
 import BoringMilliken.ProductAssembly
 import BoringMilliken.ForestBoundaryGap

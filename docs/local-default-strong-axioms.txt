@@ -1,0 +1,50 @@
+'BoringMilliken.SelectedStrongTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.frontierData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.frontier_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.frontier_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.frontier_succ_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.root_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.frontier_root_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.carrier_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.frontier_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.frontier_successor_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.toStrongSubtree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.SelectedStrongTree.toStrongSubtree_sourceLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultNode_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultNode_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.singletonEnum_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultNode_enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultNode_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultNode_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongTree_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongTree_root_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongTree_next_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongVector_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongTree_boundary_default_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongTree_boundary_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultNode_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultNode_boring_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongTree_root_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultNode_color_of_vector_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.exists_color_stable_defaultStrongTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.exists_boringColor_stable_defaultStrongTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongTree_default_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.exists_boringColor_defaultStrongTree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

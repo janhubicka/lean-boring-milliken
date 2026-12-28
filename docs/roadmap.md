@@ -169,8 +169,16 @@ for dependencies that are currently supplied implicitly.
    endpoint maps. `NestedLevelFusion` constructs an increasing level sequence
    and nested infinite reservoirs stabilizing the required default-path
    colour vectors, including the roots and all immediate successors at each
-   stage. Package these levels and default paths into a boring strong subtree
-   and transfer its homogeneous map back to the original forest.
+   stage. `SelectedStrongTree` packages chosen continuations into a genuine
+   strong subtree. `DefaultStrongTree` and `DefaultStrongBoring` construct
+   the one-coordinate default strong subtree and prove its root-path and
+   boundary maps boring. `DefaultNodeBoring` shows default paths preserve
+   ambient boring nodes. `DefaultStrongColours` proves the selected root is
+   boring, the default continuation stays in the subtree, and finite
+   colorings of ambient boring nodes stabilize along these continuations.
+   Package the subtree's induced boring system and identify its default maps
+   with these paths; then transfer a homogeneous map back to the original
+   forest.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

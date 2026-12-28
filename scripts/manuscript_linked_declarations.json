@@ -2406,5 +2406,68 @@
     "blob": "0f1b663128a34b5ae2dba737b782070292f15489",
     "status": "partial",
     "marker": "base case increasing levels stabilize all default vectors"
+  },
+  {
+    "path": "BoringMilliken/SelectedStrongTree.lean",
+    "declaration": "BoringMilliken.SelectedStrongTree.toStrongSubtree",
+    "blob": "9a5c681eb211203df6852c983483c9f8d33c0ef1",
+    "status": "partial",
+    "marker": "default strong subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongTree.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongTree",
+    "blob": "e8f397cd691afabb7e943d71cb7bc5b8e258bb16",
+    "status": "partial",
+    "marker": "default strong subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongTree.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongTree_root_path",
+    "blob": "e8f397cd691afabb7e943d71cb7bc5b8e258bb16",
+    "status": "partial",
+    "marker": "default strong subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongTree_boundary_boring",
+    "blob": "d806349cc3fac531832c78ee831df1ad68001f9d",
+    "status": "partial",
+    "marker": "default strong subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultNodeBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultNode_boring",
+    "blob": "f3896a31d0cc2939465e3669dee89dda0fbb8840",
+    "status": "partial",
+    "marker": "default strong subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongTree_root_boring",
+    "blob": "ca5d700d533e6d146b4aa47dc4be0fd438ea3640",
+    "status": "partial",
+    "marker": "default strong subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongTree_default_mem",
+    "blob": "ca5d700d533e6d146b4aa47dc4be0fd438ea3640",
+    "status": "partial",
+    "marker": "base-case default subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.exists_color_stable_defaultStrongTree",
+    "blob": "ca5d700d533e6d146b4aa47dc4be0fd438ea3640",
+    "status": "partial",
+    "marker": "base-case default subtree"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongColours.lean",
+    "declaration": "BoringMilliken.OrderedForest.exists_boringColor_defaultStrongTree",
+    "blob": "ca5d700d533e6d146b4aa47dc4be0fd438ea3640",
+    "status": "partial",
+    "marker": "base-case default subtree"
   }
 ]

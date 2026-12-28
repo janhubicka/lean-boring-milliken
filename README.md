@@ -55,20 +55,24 @@ See `docs/local-verification.md` for the precise boundary.
 * `LeftStabilization` and `NestedLevelFusion`: finite-vector pigeonhole on
   any infinite set, nested infinite reservoirs and increasing levels. The
   chosen levels stabilize the default-path colour vectors for the roots and
-  for every node immediately above each retained level. Packaging these
-  levels into the manuscript's boring strong subtree remains work.
+  for every node immediately above each retained level.
+* `SelectedStrongTree`, `DefaultStrongTree`, `DefaultStrongBoring`,
+  `DefaultNodeBoring`, and `DefaultStrongColours`: chosen continuations form
+  an actual strong subtree. In one coordinate, suitable default paths have
+  a boring root and boring boundary maps, and preserve the color of ambient
+  boring nodes while staying in the selected tree. Identification of the
+  subtree's induced system and witness transfer remain open.
 * `StableColours`: for any finite coloring of a preorder, every point has
   an extension above which the set of reachable colors remains constant.
   `BoringNodeColours` instantiates this on actual boring nodes of a
-  one-coordinate ambient forest and shows that its root is boring. The
-  tree-specific default-path fusion remains to be constructed.
+  one-coordinate ambient forest and shows that its root is boring.
 * `FinitePriority`, `OneDimensionalBase`, and `ForestBase`: a single boring
   path can be completed while nodes to its left follow defaults; processing
   finitely many nodes in order preserves earlier good images. For a
   one-coordinate actual forest, the somewhere-dense conclusion follows if
   the colouring is stable under every boring node's default successor.
-  The construction of such a stable strong subtree and transfer back to the
-  original forest remain open.
+  Applying this inside the selected stable subtree requires the induced
+  system and transfer back to the original forest.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.

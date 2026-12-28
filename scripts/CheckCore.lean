@@ -15,6 +15,11 @@ import BoringMilliken.ProductHomogeneousRestriction
 import BoringMilliken.ProductFailureSchedule
 import BoringMilliken.ForestBase
 import BoringMilliken.NestedLevelFusion
+import BoringMilliken.SelectedStrongTree
+import BoringMilliken.DefaultStrongTree
+import BoringMilliken.DefaultStrongBoring
+import BoringMilliken.DefaultNodeBoring
+import BoringMilliken.DefaultStrongColours
 import BoringMilliken.SafeInduced
 import BoringMilliken.ProductAssembly
 import BoringMilliken.MonotoneSafety
@@ -552,3 +557,42 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.LevelEvolution.defaultLevelVector
 #print axioms BoringMilliken.LevelEvolution.defaultVector_preserves_color
 #print axioms BoringMilliken.LevelEvolution.exists_default_vector_levels
+
+#print axioms BoringMilliken.SelectedStrongTree
+#print axioms BoringMilliken.SelectedStrongTree.frontierData
+#print axioms BoringMilliken.SelectedStrongTree.frontier
+#print axioms BoringMilliken.SelectedStrongTree.frontier_level
+#print axioms BoringMilliken.SelectedStrongTree.frontier_zero
+#print axioms BoringMilliken.SelectedStrongTree.frontier_succ_iff
+#print axioms BoringMilliken.SelectedStrongTree.carrier
+#print axioms BoringMilliken.SelectedStrongTree.root_mem
+#print axioms BoringMilliken.SelectedStrongTree.frontier_root_below
+#print axioms BoringMilliken.SelectedStrongTree.carrier_at_level
+#print axioms BoringMilliken.SelectedStrongTree.frontier_predecessor
+#print axioms BoringMilliken.SelectedStrongTree.frontier_successor_unique
+#print axioms BoringMilliken.SelectedStrongTree.toStrongSubtree
+#print axioms BoringMilliken.SelectedStrongTree.toStrongSubtree_sourceLevel
+#print axioms BoringMilliken.OrderedForest.defaultNode
+#print axioms BoringMilliken.OrderedForest.defaultNode_zero
+#print axioms BoringMilliken.OrderedForest.defaultNode_level
+#print axioms BoringMilliken.OrderedForest.singletonEnum_inverse
+#print axioms BoringMilliken.OrderedForest.defaultNode_enum
+#print axioms BoringMilliken.OrderedForest.defaultNode_add
+#print axioms BoringMilliken.OrderedForest.defaultNode_above
+#print axioms BoringMilliken.OrderedForest.defaultSelection
+#print axioms BoringMilliken.OrderedForest.defaultStrongTree
+#print axioms BoringMilliken.OrderedForest.defaultStrongTree_root
+#print axioms BoringMilliken.OrderedForest.defaultStrongTree_root_path
+#print axioms BoringMilliken.OrderedForest.defaultStrongTree_next_mem
+#print axioms BoringMilliken.OrderedForest.defaultStrongVector
+#print axioms BoringMilliken.OrderedForest.defaultStrongVector_levels
+#print axioms BoringMilliken.OrderedForest.defaultStrongTree_boundary_default_mem
+#print axioms BoringMilliken.OrderedForest.defaultStrongTree_boundary_boring
+#print axioms BoringMilliken.OrderedForest.defaultNode_boring
+#print axioms BoringMilliken.OrderedForest.defaultNode_boring_at
+#print axioms BoringMilliken.OrderedForest.defaultStrongTree_root_boring
+#print axioms BoringMilliken.OrderedForest.defaultNode_color_of_vector_eq
+#print axioms BoringMilliken.OrderedForest.exists_color_stable_defaultStrongTree
+#print axioms BoringMilliken.OrderedForest.exists_boringColor_stable_defaultStrongTree
+#print axioms BoringMilliken.OrderedForest.defaultStrongTree_default_mem
+#print axioms BoringMilliken.OrderedForest.exists_boringColor_defaultStrongTree

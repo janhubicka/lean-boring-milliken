@@ -223,11 +223,36 @@ vectors from all nodes immediately above each selected level. The module
 also proves that default paths compose and that equality of two such vectors
 preserves each endpoint's colour along the intervening default path.
 
-This selects the levels; it does not yet package the selected default paths
-as a boring strong subtree or prove witness transfer from that subtree.
+At this checkpoint the level selection had not yet been packaged into a
+strong subtree. The next section records the subsequent construction.
 All 12 new declarations were replayed with the same reduced-import
 pinned-source reconstruction and checked for transitive axioms in
 `docs/local-nested-level-axioms.txt`. The 344-entry manuscript crosswalk
 combines these new reports with prior checkpoint reports; this is not a
 fresh whole-project audit. The standard complete Lake build of the current
 snapshot remains pending.
+
+
+## A color-stable default strong tree
+
+`SelectedStrongTree` constructs an actual ambient strong subtree from a
+chosen root and continuations in each immediate-child cone. For one
+coordinate, `DefaultStrongTree` chooses the original default paths. Its
+selected root is reached by a full boring path family, and
+`DefaultStrongBoring` proves that every boundary extension map is boring.
+`DefaultNodeBoring` proves that original default paths preserve ambient
+boringness. `DefaultStrongColours` shows that, for any finite coloring of
+ambient boring nodes, suitable levels yield such a subtree with boring root
+whose default continuation remains in the next selected level, remains
+boring, and has the same color. The direct verification also checks an
+example with the initial level above the ambient root and nontrivial gaps.
+
+This does not yet construct the subtree's infinite induced boring system or
+identify its internal boring nodes and defaults with those of the original
+forest. Those interface results and homogeneous-witness transfer remain
+necessary to finish the one-dimensional manuscript lemma. All 38 new
+exported declarations were locally kernel checked using the pinned-source
+reconstruction and separately passed the transitive axiom whitelist in
+`docs/local-default-strong-axioms.txt`. The manuscript crosswalk combines
+these results with earlier checkpoint reports, rather than a new whole-project
+audit. The standard complete Lake build of this snapshot remains pending.
