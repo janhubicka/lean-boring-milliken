@@ -86,8 +86,10 @@ See `docs/local-verification.md` for the precise boundary.
   subtree: selected and ambient boringness agree. `StrongLiftPaths`
   lifts any finite boring path family from a strong subtree with boring
   boundary maps to ambient paths on its selected source domain.
-  `DefaultStrongFullLift` completes these paths after composing with the
-  preceding boundary map. `DefaultStrongTransfer` proves the resulting
+  `StrongFullLift` completes these paths after composing with the preceding
+  boundary map for any synchronized product with boring boundaries;
+  `DefaultStrongFullLift` specializes this to a default tree.
+  `DefaultStrongTransfer` proves the resulting
   map is homogeneous for an arbitrary finite colouring in one coordinate,
   and derives the universal one-dimensional somewhere-dense statement for
   actual products and full endpoint maps, as well as its dense corollary.

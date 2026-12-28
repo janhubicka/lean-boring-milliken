@@ -2655,7 +2655,7 @@
   {
     "path": "BoringMilliken/DefaultStrongFullLift.lean",
     "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_fullLift_from_boundary",
-    "blob": "8f3ff0d26ef3878bdb62d396719db164362d7b1f",
+    "blob": "3e264cb765b424835a284344e6ae2ca75ef48284",
     "status": "partial",
     "marker": "one-tree full ambient lift from boundary"
   },
@@ -2693,5 +2693,12 @@
     "blob": "41ad2c5e21e45e653bb1b240e7fb67de22de6d95",
     "status": "partial",
     "marker": "universal one-dimensional dense statement"
+  },
+  {
+    "path": "BoringMilliken/StrongFullLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_fullLift_from_boundary",
+    "blob": "ef562d80a93b5a7aebff41aff22fb9af50580e88",
+    "status": "partial",
+    "marker": "product-tree full ambient lift from boundary"
   }
 ]

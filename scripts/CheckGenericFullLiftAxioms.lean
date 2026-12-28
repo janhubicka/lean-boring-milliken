@@ -1,0 +1,4 @@
+import BoringMilliken.StrongFullLift
+
+#print axioms BoringMilliken.OrderedForest.strongEvolution_fullLift
+#print axioms BoringMilliken.OrderedForest.strongEvolution_fullLift_from_boundary

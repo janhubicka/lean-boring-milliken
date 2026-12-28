@@ -377,9 +377,11 @@ audit. The standard complete Lake build of this snapshot remains pending.
 
 ## The one-dimensional witness transfer
 
-`DefaultStrongFullLift` safely completes a lifted selected path family and,
+`StrongFullLift` safely completes a lifted selected path family and,
 after composing with the previous strong-subtree boundary, gives a full
-boring ambient map with exactly the selected endpoints. In one coordinate,
+boring ambient map with exactly the selected endpoints for synchronized
+strong products with boring boundary maps. `DefaultStrongFullLift` applies
+it to the one-coordinate default subtree. In one coordinate,
 `DefaultStrongTransfer` shows that every boring immediate successor of the
 base enters the boundary, corresponds to a boring selected successor, and
 has the same final color under the completed ambient map. It transfers a
@@ -401,3 +403,8 @@ whitelist in `docs/local-transfer-axioms.txt`. The manuscript crosswalk
 combines these results with previous checkpoint reports. The local rebuild
 uses reduced-import Mathlib facades; it is not a full Lake build or a fresh
 whole-project axiom audit.
+
+Both generic full-lift declarations were separately kernel checked and
+passed the transitive whitelist in `docs/local-generic-full-lift-axioms.txt`.
+`scripts/CheckTransfer.lean` exercises the boundary composition in one and
+two coordinates at nonconsecutive levels.

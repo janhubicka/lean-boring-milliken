@@ -189,9 +189,10 @@ for dependencies that are currently supplied implicitly.
    one-coordinate default-tree boring root tuples are exactly the ambient
    boring nodes. `StrongLiftPaths` lifts any finite boring selected path
    family to the ambient forest on the selected source domain, preserving
-   every active endpoint. `DefaultStrongFullLift` composes with the
-   preceding boundary map and completes the result on the ambient source
-   level. `DefaultStrongTransfer` proves ambient homogeneity in one
+   every active endpoint. `StrongFullLift` composes with the preceding
+   boundary map and completes the result on the ambient source level for
+   arbitrary synchronized products with boring boundaries.
+   `DefaultStrongTransfer` proves ambient homogeneity in one
    coordinate and derives the unconditional somewhere-dense statement for
    arbitrary one-coordinate forests and actual product colourings. The
    previously established SD-to-DS reduction then yields DS in dimension

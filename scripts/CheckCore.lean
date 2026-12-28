@@ -672,6 +672,8 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.strongOffset_succ
 #print axioms BoringMilliken.OrderedForest.strongEvolution_lift_paths
 #print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_lift_paths
+#print axioms BoringMilliken.OrderedForest.strongEvolution_fullLift
+#print axioms BoringMilliken.OrderedForest.strongEvolution_fullLift_from_boundary
 
 #print axioms BoringMilliken.OrderedForest.defaultStrongEvolutionNode_injective
 #print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_decoded_ancestor

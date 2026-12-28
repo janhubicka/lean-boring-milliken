@@ -78,6 +78,7 @@ import BoringMilliken.StrongLiftOne
 import BoringMilliken.DefaultStrongLiftOne
 import BoringMilliken.StrongLiftPaths
 import BoringMilliken.DefaultStrongLiftPaths
+import BoringMilliken.StrongFullLift
 import BoringMilliken.DefaultStrongAncestor
 import BoringMilliken.NodeBoringIndex
 import BoringMilliken.DefaultStrongFullLift
