@@ -3204,5 +3204,47 @@
     "blob": "2451a1cddf47f68b922651f633fcdc71e259a047",
     "status": "relative",
     "marker": "lower-dimensional strong theorem homogenizes the common-cone vector after tuple identification"
+  },
+  {
+    "path": "BoringMilliken/PartialConeGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeNodes_iff",
+    "blob": "0d4ed6c8777344acf223605a18a39a990effc33b",
+    "status": "relative",
+    "marker": "roots outside one tree select exactly their actual ambient cone nodes"
+  },
+  {
+    "path": "BoringMilliken/FreeConeForest.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.evolution_eq_relabel",
+    "blob": "5993c886ae7681c8c7bb9f98459fbde9217efc24",
+    "status": "relative",
+    "marker": "actual cone forest and shared free evolution have the same edges and safety"
+  },
+  {
+    "path": "BoringMilliken/FreeConeForest.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringRootTupleEquiv_val",
+    "blob": "5993c886ae7681c8c7bb9f98459fbde9217efc24",
+    "status": "relative",
+    "marker": "boring tuple equivalence preserves every endpoint index"
+  },
+  {
+    "path": "BoringMilliken/PartialConeVector.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeModel",
+    "blob": "1d28e372379040f2f11e5ea68f80a8e56a3a25d8",
+    "status": "relative",
+    "marker": "actual d-dimensional cone forest realizes the common free evolution"
+  },
+  {
+    "path": "BoringMilliken/PartialConeVector.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeModel_product_endpoint",
+    "blob": "1d28e372379040f2f11e5ea68f80a8e56a3a25d8",
+    "status": "relative",
+    "marker": "free tuple equivalence preserves the actual ambient product endpoint"
+  },
+  {
+    "path": "BoringMilliken/PartialConeVector.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialCone_vector_homogeneous",
+    "blob": "1d28e372379040f2f11e5ea68f80a8e56a3a25d8",
+    "status": "partial",
+    "marker": "lower-dimensional strong theorem homogenizes the vector on actual free cones; stabilization fusion is pending"
   }
 ]

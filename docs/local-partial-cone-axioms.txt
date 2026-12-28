@@ -1,0 +1,69 @@
+'BoringMilliken.LevelEvolution.FreeConeSelection.target_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.parentEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.parent_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.ChildEndpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeChildEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.actualChildEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeChildEndpointEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.actualChildEndpointEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.childEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringSystem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.ordered_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.evolution_eq_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringRootTupleEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringRootTupleEquiv_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringProductEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringProductEquiv_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Forest.withoutEmbed_ancestor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRootIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRootIndices_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeNodes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeNode_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeLevelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeLevelEquiv_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeEnum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeEnum_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeEnum_ancestor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeEnum_target_ancestor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeModel_product_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialCone_vector_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]

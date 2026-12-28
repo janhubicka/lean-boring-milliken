@@ -647,8 +647,15 @@ root-set nodes are exactly the corresponding actual ambient cones.
 `DefaultBranchVector` and `RootSetDefaultVector` package the finite colour
 vector and apply the lower-dimensional strong theorem, assuming the relevant
 free boring tuples have been identified with the actual cone-forest tuples.
-They do not yet establish that identification, the protected local refinement,
-or the fusion that produces a stable strong product.
+That identification is now established for cones in the components other
+than a distinguished tree by `FreeConeForest`, `PartialConeGeometry`, and
+`PartialConeVector`: ancestry, ordered safety, boring tuples, and actual
+ambient product endpoints agree. The resulting vector theorem applies the
+`d`-dimensional strong theorem on the actual `d`-forest without an extra tuple
+equivalence. Its input is a coloring of full root tuples of the shifted
+ambient evolution; compatibility with the manuscript's original product
+coloring and its common boring prefix remains to be proved. The protected
+local refinement and fusion producing a stable strong product also remain.
 
 Local checks include a coupled at-most-one-right system, where a free right
 move is compatible with an earlier default but not with an earlier right
@@ -656,8 +663,12 @@ move; a genuinely branching three-root coupled system with two default
 branches sharing a cone; and finite-vector applications of the established
 one-dimensional strong theorem. All 55 new exported declarations passed
 transitive axiom checks in `docs/local-stabilization-components-axioms.txt`.
-The fresh partial non-density core audit checks 947 declarations; the same 15
-density, projection and generic fusion declarations use historical reports
-in the manuscript crosswalk. A standard complete Lake build, a fresh complete
-project-wide axiom audit, the remaining stabilization construction, and the
-concrete Ellentuck-space instance remain pending.
+The new two-tree integration check applies the proved one-dimensional strong
+theorem to two colours and two default branches without a tuple-equivalence
+premise. All 33 new declarations passed the direct checks recorded in
+`docs/local-partial-cone-axioms.txt`, and the fresh partial non-density audit
+covers 980 declarations. The same 15 density, projection, and generic fusion
+declarations use historical reports in the manuscript crosswalk. A standard
+complete Lake build, a fresh complete project-wide axiom audit, the remaining
+stabilization construction, and the concrete Ellentuck-space instance remain
+pending.

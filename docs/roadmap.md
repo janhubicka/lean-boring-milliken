@@ -240,10 +240,14 @@ for dependencies that are currently supplied implicitly.
    the same compatibility for finite path families. `FreeConeSelection`
    constructs one shared ordered cone evolution for any finite root set;
    `ConeForestGeometry` supplies actual product cones, and
-   `RootSetDefaultVector` applies the lower-dimensional strong theorem to the
-   finite vector after a boring-tuple identification. Prove that identification
-   for the manuscript's selected cone family, then build and fuse the
-   protected refinements.
+   `FreeConeForest` and `PartialConeGeometry` identify the common free
+   evolution with the actual cone forest outside one component, including
+   boring tuples and their original ambient endpoints. `PartialConeVector`
+   applies the lower-dimensional strong theorem to the finite default-branch
+   vector there. Its coloring is on full root tuples in the shifted ambient
+   forest. Connect the manuscript's original product coloring and common
+   boring prefix to this vector, then build and fuse the protected
+   refinements into a stabilizing strong product.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

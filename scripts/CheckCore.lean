@@ -1,4 +1,8 @@
 import BoringMilliken.DefaultBeforeFree
+import BoringMilliken.FreeConeParents
+import BoringMilliken.FreeConeForest
+import BoringMilliken.PartialConeGeometry
+import BoringMilliken.PartialConeVector
 import BoringMilliken.ForestConeSelection
 import BoringMilliken.RootSetDefaultVector
 import BoringMilliken.DefaultBranchVector
@@ -1071,3 +1075,36 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.LevelEvolution.RootTuple.default_branch_compatible_image
 #print axioms BoringMilliken.LevelEvolution.RootTuple.default_branch_compatible_family
 #print axioms BoringMilliken.LevelEvolution.RootTuple.exists_default_branch_colour_vector
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.target_surjective
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.parentEdges
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.parent_iff
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.ordered
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.ChildEndpoints
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeChildEndpoint
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.actualChildEndpoint
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeChildEndpointEquiv
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.actualChildEndpointEquiv
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.childEquiv
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringSystem
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.ordered_target
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.evolution_eq_relabel
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringRootTupleEquiv
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringRootTupleEquiv_val
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringProductEquiv
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.boringProductEquiv_component
+#print axioms BoringMilliken.Forest.withoutEmbed_ancestor_iff
+#print axioms BoringMilliken.OrderedForest.partialConeRootIndices
+#print axioms BoringMilliken.OrderedForest.partialConeRootIndices_mem
+#print axioms BoringMilliken.OrderedForest.partialConeNodes_iff
+#print axioms BoringMilliken.OrderedForest.partialConeNode
+#print axioms BoringMilliken.OrderedForest.partialConeNode_ambient
+#print axioms BoringMilliken.OrderedForest.partialConeLevelEquiv
+#print axioms BoringMilliken.OrderedForest.partialConeLevelEquiv_ambient
+#print axioms BoringMilliken.OrderedForest.partialConeEnum
+#print axioms BoringMilliken.OrderedForest.partialConeEnum_ambient
+#print axioms BoringMilliken.OrderedForest.partialConeEnum_ancestor_iff
+#print axioms BoringMilliken.OrderedForest.partialConeEnum_target_ancestor
+#print axioms BoringMilliken.OrderedForest.partialConeModel
+#print axioms BoringMilliken.OrderedForest.partialConeModel_product_endpoint
+#print axioms BoringMilliken.OrderedForest.partialCone_vector_homogeneous

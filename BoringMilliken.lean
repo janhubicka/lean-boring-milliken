@@ -139,3 +139,7 @@ import BoringMilliken.RootSetDefaultVector
 import BoringMilliken.ConeForestGeometry
 import BoringMilliken.ForestConeSelection
 import BoringMilliken.DefaultBeforeFree
+import BoringMilliken.FreeConeParents
+import BoringMilliken.FreeConeForest
+import BoringMilliken.PartialConeGeometry
+import BoringMilliken.PartialConeVector
