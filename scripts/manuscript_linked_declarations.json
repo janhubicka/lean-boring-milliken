@@ -3246,5 +3246,12 @@
     "blob": "1d28e372379040f2f11e5ea68f80a8e56a3a25d8",
     "status": "partial",
     "marker": "lower-dimensional strong theorem homogenizes the vector on actual free cones; stabilization fusion is pending"
+  },
+  {
+    "path": "BoringMilliken/OrderedSafety.lean",
+    "declaration": "BoringMilliken.OrderedSafety.boring_empty",
+    "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
+    "status": "relative",
+    "marker": "the empty prescription is boring by nonemptiness and heredity"
   }
 ]
