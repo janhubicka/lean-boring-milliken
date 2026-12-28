@@ -262,11 +262,13 @@ for dependencies that are currently supplied implicitly.
    proves exact agreement with the originally chosen cones and constructs
    the boring bijective root extension. `BoringConeRefinementTuples` proves
    tuple boringness agrees in the refined product; `PartialConeVectorRefinement`
-   combines the homogeneous vector and the graft, retaining earlier ambient
-   stability at the root image. `PartialConeBoundary` proves that later
-   boundaries in the first component follow ambient defaults. Connect those
-   boundaries to all induced default paths, transfer stability into the
-   refined product and fuse the refinements.
+   combines the homogeneous vector and the graft. `PartialConeFullDefaults`
+   identifies all first-component default paths in the refinement, including
+   the protected prefix and crossing. `PartialConeStableVector` transfers
+   prior stability into the refined product at and below the protected level,
+   while retaining the homogeneous vector in the same graft. Prove that the
+   newly processed tuples become stable, then run the finite stages and fuse
+   the refinements.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

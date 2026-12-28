@@ -1,0 +1,50 @@
+'BoringMilliken.OrderedForest.StrongBoundaryDefaultAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_default_target_of_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_default_path_of_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongSelected_defaultStableAt_of_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_boundary_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_boundaryDefaultsAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_all_default_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinementBoringTuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_stable_in_refinement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_selected_stable_of_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_prefix_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_prefix_path_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinementPrefixTuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinementPrefixTuple_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_protects_earlier_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.PartialConePriorStability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_preserves_prior_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialCone_aligned_vector_preserving_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

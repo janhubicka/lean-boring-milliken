@@ -3988,5 +3988,124 @@
     "blob": "8ce9e267cbcab27695398224735922701c5c59c2",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/StrongDefaultPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.StrongBoundaryDefaultAt",
+    "blob": "09d922b9a48133373537c46607f35c8fa692dabe",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/StrongDefaultPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_default_target_of_boundary",
+    "blob": "09d922b9a48133373537c46607f35c8fa692dabe",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/StrongDefaultPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_default_path_of_boundary",
+    "blob": "09d922b9a48133373537c46607f35c8fa692dabe",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/StrongStabilityTransfer.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongSelected_defaultStableAt_of_ambient",
+    "blob": "3adb19a1fca36c02182ab8abf3cd671482c319c0",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConeFullDefaults.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_boundary_default",
+    "blob": "62260d2335b4ff753f3640d5e8873f9952901c10",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConeFullDefaults.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_boundaryDefaultsAt",
+    "blob": "62260d2335b4ff753f3640d5e8873f9952901c10",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConeFullDefaults.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_all_default_paths",
+    "blob": "62260d2335b4ff753f3640d5e8873f9952901c10",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConeStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinementBoringTuple",
+    "blob": "c4d853bb458f2a4cfafff71c0b51c1f66dd50ea4",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConeStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_stable_in_refinement",
+    "blob": "c4d853bb458f2a4cfafff71c0b51c1f66dd50ea4",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConeStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_selected_stable_of_ambient",
+    "blob": "c4d853bb458f2a4cfafff71c0b51c1f66dd50ea4",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConePrefixStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_prefix_selected",
+    "blob": "74fd69eae7d6dd1bcd1b154c0afba359b1d23684",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConePrefixStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinementPrefixTuple",
+    "blob": "74fd69eae7d6dd1bcd1b154c0afba359b1d23684",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConePrefixStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinementPrefixTuple_ambient",
+    "blob": "74fd69eae7d6dd1bcd1b154c0afba359b1d23684",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConePrefixStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_protects_earlier_stability",
+    "blob": "74fd69eae7d6dd1bcd1b154c0afba359b1d23684",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConeStableVector.lean",
+    "declaration": "BoringMilliken.OrderedForest.PartialConePriorStability",
+    "blob": "edbcaed04a5229e07fffb840d3c367716cc2c5f6",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConeStableVector.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_preserves_prior_stability",
+    "blob": "edbcaed04a5229e07fffb840d3c367716cc2c5f6",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/PartialConeStableVector.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialCone_aligned_vector_preserving_stability",
+    "blob": "edbcaed04a5229e07fffb840d3c367716cc2c5f6",
+    "status": "partial",
+    "marker": "claim:stabilize, protected prior-stability preservation"
   }
 ]

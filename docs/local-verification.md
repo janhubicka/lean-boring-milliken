@@ -818,9 +818,10 @@ and preservation of any earlier ambient stability at its root image.
 in the distinguished first component follows the original default path.
 The integration test instantiates the construction using the proved
 one-dimensional theorem and two aligned product prefixes, and checks the
-later default boundaries too. Linking those boundaries to all induced default
-paths and stability inside the refined product, general arbitrary-root-set
-realization, fusion, and the concrete Ellentuck instance remain open.
+later default boundaries too. At that checkpoint, linking those boundaries
+to all induced default paths and stability inside the refined product, general
+arbitrary-root-set realization, fusion, and the concrete Ellentuck instance
+remained open.
 
 All 25 new exported declarations passed their direct axiom audit; the fresh
 partial non-density audit covers 1227 declarations. The crosswalk checks 570
@@ -829,3 +830,31 @@ reports carried over from earlier checks. The module graph, root-only source
 hygiene, 13 checker tests, and order-sensitivity regression pass. As in the
 preceding checkpoint, this is a reduced-import local reconstruction: a full
 standard Lake build and dependency-pin verification remain pending.
+
+## Earlier stability inside the protected refinement
+
+`StrongDefaultPaths` gives a reusable interface proving that selected default
+paths agree with ambient defaults when the selected boundary maps follow
+defaults. `PartialConeFullDefaults` establishes that interface for the
+distinguished first component before, across, and after the protected level.
+`StrongStabilityTransfer` transfers an ambient stable tuple into a selected
+strong product when its distinguished default paths agree.
+
+`PartialConeStability` applies this at the protected level to the root image
+of an earlier stable tuple. `PartialConePrefixStability` identifies every
+earlier tuple with the corresponding protected tuple and transfers stability
+there. `PartialConeStableVector` combines both conclusions with the previously
+proved homogeneous vector in one actual boring strong-product refinement,
+conditional on the lower-dimensional strong theorem. An integration check
+instantiates this with two aligned prefixes and the proved one-dimensional
+theorem. The next steps are showing that the newly processed tuples become
+stable, iterating the finite stage, and proving the relevant fusion and concrete
+Ellentuck instance; arbitrary root-set realization is still separate.
+
+All 18 new exported declarations passed their direct axiom audit; the fresh
+partial non-density audit covers 1245 declarations. The crosswalk checks 587
+exact source declarations, with 15 density, projection and generic fusion
+reports carried over from earlier checks. The module graph, root-only source
+hygiene, 13 checker tests, and order-sensitivity regression pass. The local
+checks use reduced imports; a full standard Lake build and dependency-pin
+verification remain pending.

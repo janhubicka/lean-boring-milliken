@@ -89,11 +89,12 @@ See `docs/local-verification.md` for the precise boundary.
   reflects ambient tuple boringness. `BoringConeRefinementTuples` also
   identifies boring tuples in the refined product itself. For the actual
   non-omitted cones, `PartialConeVectorRefinement` combines the homogeneous
-  vector with the protected graft and preserves earlier ambient stability at
-  the root image. `PartialConeBoundary` shows that later boundaries in the
-  first component follow ambient defaults. The induced default paths,
-  persistence inside the refined product, and fusion remain to be connected
-  to the manuscript induction.
+  vector with the protected graft. `PartialConeFullDefaults` proves that
+  default paths in the distinguished component agree with ambient defaults
+  throughout the graft. `PartialConeStableVector` shows that earlier stable
+  tuples at and below the protected level remain stable in the refined
+  product. Showing that the newly processed tuples become stable and fusing
+  the refinements remain to be connected to the manuscript induction.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child
