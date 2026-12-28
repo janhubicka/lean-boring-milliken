@@ -80,8 +80,10 @@ See `docs/local-verification.md` for the precise boundary.
   actual boring cone product to a boring ambient strong product, keeps fixed
   initial levels, and follows defaults to the left of active selected paths.
   `FreeConeInclusion` proves that its restriction to the free cones is exactly
-  the chosen product, including all boundary endpoint maps. Grafting this
-  construction above an arbitrary ambient level, preserving earlier
+  the chosen product, including all boundary endpoint maps. `AllLevelCompletion`
+  now makes the same construction in the actual forest of all cones above
+  any ambient level, with the original selected product and default paths.
+  Grafting this cone forest onto the finite prefix, preserving earlier
   requirements, and fusion remain open.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given

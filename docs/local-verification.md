@@ -747,3 +747,29 @@ fusion declarations in the crosswalk retain historical reports. These checks
 again use the reduced-import local reconstruction, not a complete Lake build.
 The arbitrary-level protected graft, preservation of earlier stability
 requirements, fusion, and the concrete Ellentuck instance remain open.
+
+## Completion above an arbitrary ambient level
+
+`AllLevelCones` constructs the actual forest with one full cone for each node
+at an arbitrary ambient level. Its later levels are in bijection with the
+corresponding original levels, and the bijection preserves and reflects
+ancestry. `AllLevelConeModel` realizes the original tail on that forest: it
+preserves the full ordered-safety structure, including the safe-choice
+operation and all default paths. `RelabelFreeCones` gives reusable transport
+of free selections and their actual forest models under dependent child
+equivalences. `AllLevelFreeCone` uses this to move the chosen free forest to
+the all-cone forest with its original nodes, order and safety system.
+
+`AllLevelCompletion` constructs a boring strong product on all these cones,
+proves that it agrees exactly with the original selected product, and proves
+the root and boundary default-path properties to the left. An integration
+check uses the actual non-omitted cones and the established one-dimensional
+strong theorem at an arbitrary ambient level. This does not yet graft the
+result onto the original finite prefix or prove persistence of stability and
+fusion.
+
+The 60 new declarations passed direct axiom checks. The fresh partial
+non-density audit covers 1135 declarations; the 15 density, projection and
+generic fusion declarations in the manuscript crosswalk retain historical
+reports. The local reconstruction still uses reduced Mathlib imports; a
+complete standard Lake build and complete fresh audit remain pending.

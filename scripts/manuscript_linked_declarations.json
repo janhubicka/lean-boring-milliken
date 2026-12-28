@@ -3554,5 +3554,194 @@
     "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCones.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelConeEquiv",
+    "blob": "45675d7e0b6540c9f3e5d6285f6bcacd7ad897df",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCones.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelConeValue_ancestor_iff",
+    "blob": "45675d7e0b6540c9f3e5d6285f6bcacd7ad897df",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelConeModel.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelConeEnum_value",
+    "blob": "8b63c7a8f51020840d1aebcc5dc3b7c8eeaf5fc8",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelConeModel.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelConeModel",
+    "blob": "8b63c7a8f51020840d1aebcc5dc3b7c8eeaf5fc8",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelConeModel.lean",
+    "declaration": "BoringMilliken.OrderedForest.fullTailSelection_safety",
+    "blob": "8b63c7a8f51020840d1aebcc5dc3b7c8eeaf5fc8",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelConeModel.lean",
+    "declaration": "BoringMilliken.OrderedForest.fullTailSelection_evolution",
+    "blob": "8b63c7a8f51020840d1aebcc5dc3b7c8eeaf5fc8",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelConeModel.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelConeModel_boring_iff",
+    "blob": "8b63c7a8f51020840d1aebcc5dc3b7c8eeaf5fc8",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelConeModel.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelConeModel_defaultPath",
+    "blob": "8b63c7a8f51020840d1aebcc5dc3b7c8eeaf5fc8",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/RelabelFreeCones.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.relabelSelection_evolution",
+    "blob": "dbd2f6242efe2465d56e641714cdd05eb97c2309",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/RelabelFreeCones.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.relabel",
+    "blob": "dbd2f6242efe2465d56e641714cdd05eb97c2309",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/RelabelFreeCones.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.relabel_boringSystem",
+    "blob": "dbd2f6242efe2465d56e641714cdd05eb97c2309",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelFreeCone.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelFreeSelection",
+    "blob": "c3218ae714a01020cb23c29c185b38d7fa414f33",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelFreeCone.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelFreeSelection_index",
+    "blob": "c3218ae714a01020cb23c29c185b38d7fa414f33",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelFreeCone.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelFreeModel",
+    "blob": "c3218ae714a01020cb23c29c185b38d7fa414f33",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelFreeCone.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelFreeModel_forest",
+    "blob": "c3218ae714a01020cb23c29c185b38d7fa414f33",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelFreeCone.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelFreeModel_enum_apply_heq",
+    "blob": "c3218ae714a01020cb23c29c185b38d7fa414f33",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelFreeCone.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelFreeSelection_value",
+    "blob": "c3218ae714a01020cb23c29c185b38d7fa414f33",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelFreeCone.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelFreeModel_ordered_heq",
+    "blob": "c3218ae714a01020cb23c29c185b38d7fa414f33",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelFreeCone.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelFreeModel_boringSystem_heq",
+    "blob": "c3218ae714a01020cb23c29c185b38d7fa414f33",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelFreeStrong_boring",
+    "blob": "dd778753a26dcffc385c213245996b30a0619e65",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelCompletedProduct",
+    "blob": "dd778753a26dcffc385c213245996b30a0619e65",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelCompletedProduct_levels",
+    "blob": "dd778753a26dcffc385c213245996b30a0619e65",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelCompletedProduct_boring",
+    "blob": "dd778753a26dcffc385c213245996b30a0619e65",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelCompletedProduct_original_carrier_iff",
+    "blob": "dd778753a26dcffc385c213245996b30a0619e65",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelCompletedProduct_protects_initial",
+    "blob": "dd778753a26dcffc385c213245996b30a0619e65",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelCompletedProduct_root_default",
+    "blob": "dd778753a26dcffc385c213245996b30a0619e65",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
+  },
+  {
+    "path": "BoringMilliken/AllLevelCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelCompletedProduct_boundary_default",
+    "blob": "dd778753a26dcffc385c213245996b30a0619e65",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, completion above arbitrary ambient level"
   }
 ]

@@ -253,8 +253,11 @@ for dependencies that are currently supplied implicitly.
    the level sequence fixes them. Sources to the left follow the original
    defaults. `FreeConeInclusion` proves the boundary condition inductively,
    then proves the converse: on the free cones the completed product is
-   exactly the chosen product, and the boundary endpoint maps agree. Connect
-   the construction to an arbitrary-level protected graft. Then prove
+   exactly the chosen product, and the boundary endpoint maps agree.
+   `AllLevelCompletion` constructs that exact completion on the actual
+   forest of all cones above any ambient level. It retains the original
+   ordered-safety system, the chosen product and defaults to the left. Graft
+   this completed cone forest onto the protected finite prefix. Then prove
    preservation of earlier stability requirements and fuse the refinements.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the

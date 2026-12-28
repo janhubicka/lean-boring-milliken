@@ -1,0 +1,66 @@
+import BoringMilliken.AllLevelCones
+import BoringMilliken.AllLevelConeModel
+import BoringMilliken.RelabelFreeCones
+import BoringMilliken.AllLevelFreeCone
+import BoringMilliken.AllLevelCompletion
+
+#print axioms BoringMilliken.Forest.ancestorFiber
+#print axioms BoringMilliken.Forest.ancestorFiber_value
+#print axioms BoringMilliken.OrderedForest.levelIndexedForest
+#print axioms BoringMilliken.OrderedForest.levelIndexedBase
+#print axioms BoringMilliken.OrderedForest.levelIndexedEmbed
+#print axioms BoringMilliken.OrderedForest.levelIndexedEmbed_ancestor_iff
+#print axioms BoringMilliken.OrderedForest.allLevelCones
+#print axioms BoringMilliken.OrderedForest.allLevelConeValue
+#print axioms BoringMilliken.OrderedForest.allLevelConeValue_ancestor
+#print axioms BoringMilliken.OrderedForest.allLevelConeValue_component_injective
+#print axioms BoringMilliken.OrderedForest.allLevelConeValue_injective
+#print axioms BoringMilliken.OrderedForest.allLevelConePreimage
+#print axioms BoringMilliken.OrderedForest.allLevelConePreimage_value
+#print axioms BoringMilliken.OrderedForest.allLevelConeEquiv
+#print axioms BoringMilliken.OrderedForest.allLevelConeValue_ancestor_iff
+#print axioms BoringMilliken.OrderedForest.fullTailSelection
+#print axioms BoringMilliken.OrderedForest.allLevelConeEnum
+#print axioms BoringMilliken.OrderedForest.allLevelConeEnum_value
+#print axioms BoringMilliken.OrderedForest.allLevelConeEnum_target_ancestor
+#print axioms BoringMilliken.OrderedForest.allLevelConeModel
+#print axioms BoringMilliken.OrderedForest.fullTailSelection_boring_iff
+#print axioms BoringMilliken.OrderedForest.fullTailSelection_safety
+#print axioms BoringMilliken.OrderedForest.fullTailSelection_evolution
+#print axioms BoringMilliken.OrderedForest.allLevelConeModel_boring_iff
+#print axioms BoringMilliken.OrderedForest.allLevelConeModel_defaultPath
+#print axioms BoringMilliken.Prescription.mapChildren_liftSublevel
+#print axioms BoringMilliken.Prescription.mapChildren_comp
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.relabelSelection
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.relabelSelection_target
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.relabelSelection_boring_iff
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.relabelSelection_safety
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.relabelSelection_evolution
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.relabel
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.relabel_ordered
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.relabel_child_unlabel
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.relabel_child_equiv
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.safety_transport_trans
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.relabel_boringSystem
+#print axioms BoringMilliken.OrderedForest.allLevelFreeSelection
+#print axioms BoringMilliken.OrderedForest.allLevelFreeSelection_width
+#print axioms BoringMilliken.OrderedForest.allLevelFreeSelection_index_heq
+#print axioms BoringMilliken.OrderedForest.allLevelFreeSelection_index
+#print axioms BoringMilliken.OrderedForest.allLevelFreeModel
+#print axioms BoringMilliken.OrderedForest.allLevelFreeModel_forest
+#print axioms BoringMilliken.OrderedForest.allLevelFreeModel_enum_heq
+#print axioms BoringMilliken.OrderedForest.allLevelFreeModel_enum_apply_heq
+#print axioms BoringMilliken.OrderedForest.allLevelFreeSelection_value
+#print axioms BoringMilliken.OrderedForest.allLevelFreeModel_ordered_heq
+#print axioms BoringMilliken.OrderedForest.allLevelFreeModel_boringSystem_heq
+#print axioms BoringMilliken.OrderedForest.allLevelFreeStrong
+#print axioms BoringMilliken.OrderedForest.allLevelFreeStrong_levels
+#print axioms BoringMilliken.OrderedForest.allLevelFreeStrong_boring
+#print axioms BoringMilliken.OrderedForest.allLevelCompletedProduct
+#print axioms BoringMilliken.OrderedForest.allLevelCompletedProduct_levels
+#print axioms BoringMilliken.OrderedForest.allLevelCompletedProduct_boring
+#print axioms BoringMilliken.OrderedForest.allLevelCompletedProduct_carrier_iff
+#print axioms BoringMilliken.OrderedForest.allLevelCompletedProduct_original_carrier_iff
+#print axioms BoringMilliken.OrderedForest.allLevelCompletedProduct_protects_initial
+#print axioms BoringMilliken.OrderedForest.allLevelCompletedProduct_root_default
+#print axioms BoringMilliken.OrderedForest.allLevelCompletedProduct_boundary_default
