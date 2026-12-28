@@ -224,10 +224,14 @@ for dependencies that are currently supplied implicitly.
    `BranchTaskDiagonal`, `BranchSliceClaim`, and `BranchSliceForest` construct
    the avoiding branch and derive the manuscript's branch claim in the
    actual ordered-forest product interface, conditional on DS in the lower
-   dimension. Review manuscript fidelity and continue with stabilization and
-   the final dimension step.
-   Review the manuscript correspondence, then continue with the local
-   refinement and dimension induction.
+   dimension. `BranchSliceAbstract` factors the diagonalization through dense
+   statements on fixed-branch conditioned evolutions. `PrioritySlices` proves
+   the finite step from the branch claim and default colour stability, and
+   `DimensionInduction` transfers it from a selected boring strong product to
+   the original forest. Still needed are the construction of the stabilizing
+   strong product and the derivation of the selected conditioned dense
+   statements from lower-dimensional product density. Review manuscript
+   correspondence and complete these steps.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

@@ -1,3 +1,4 @@
+import BoringMilliken.DimensionInduction
 import BoringMilliken.DenseImpliesStrong
 import BoringMilliken.RootBranchConditioning
 import BoringMilliken.BranchConditionedDense
@@ -953,3 +954,26 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.gradedProduct_precedes_iff_le
 #print axioms BoringMilliken.OrderedForest.branchSliceClaim_endpoint_of_productDense
 #print axioms BoringMilliken.OrderedForest.branchProductClaim_of_productDense
+#print axioms BoringMilliken.LevelEvolution.PriorityState
+#print axioms BoringMilliken.LevelEvolution.PriorityState.initial
+#print axioms BoringMilliken.LevelEvolution.PriorityState.extend
+#print axioms BoringMilliken.LevelEvolution.PriorityState.extend_height
+#print axioms BoringMilliken.LevelEvolution.PriorityState.extend_endpoint
+#print axioms BoringMilliken.LevelEvolution.PriorityState.extend_prefix
+#print axioms BoringMilliken.LevelEvolution.finite_priority_on_states
+#print axioms BoringMilliken.LevelEvolution.DefaultStableColour
+#print axioms BoringMilliken.LevelEvolution.DefaultTupleStableColour
+#print axioms BoringMilliken.LevelEvolution.defaultStableColour_iff_tuples
+#print axioms BoringMilliken.LevelEvolution.PrioritySliceGood
+#print axioms BoringMilliken.LevelEvolution.PriorityState.postPaths
+#print axioms BoringMilliken.LevelEvolution.PriorityState.postPaths_boring
+#print axioms BoringMilliken.LevelEvolution.PriorityState.postPaths_node
+#print axioms BoringMilliken.LevelEvolution.PriorityState.image_extend
+#print axioms BoringMilliken.LevelEvolution.prioritySliceGood_extend
+#print axioms BoringMilliken.LevelEvolution.prioritySlice_choose
+#print axioms BoringMilliken.LevelEvolution.branchSlice_hasHomogeneous_one
+#print axioms BoringMilliken.LevelEvolution.branchConditioning_root_cover_first
+#print axioms BoringMilliken.LevelEvolution.branchSliceClaim_of_conditionedDense
+#print axioms BoringMilliken.OrderedForest.product_oneLevel_of_dense_and_defaultStable
+#print axioms BoringMilliken.OrderedForest.strongProduct_oneLevel_of_branch_and_defaultStable
+#print axioms BoringMilliken.OrderedForest.strongProduct_oneLevel_of_conditionedDense_and_defaultStable

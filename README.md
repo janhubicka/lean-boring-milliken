@@ -61,8 +61,11 @@ See `docs/local-verification.md` for the precise boundary.
   slices. `BranchTaskDiagonal` schedules the finite-level requirements and
   fuses the resulting boring paths. `BranchSliceForest` proves the branch
   claim for actual product tuples and full endpoint maps, assuming the
-  lower-dimensional dense product theorem. Stabilization and the final
-  dimension induction remain open.
+  lower-dimensional dense product theorem. `PrioritySlices` proves the final
+  finite priority step from the branch claim and default stability, and
+  `DimensionInduction` transfers it to actual ambient endpoint maps. The
+  stabilizing strong product and the selected-evolution density bridge remain
+  open, so the complete dimension induction is not yet proved.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child

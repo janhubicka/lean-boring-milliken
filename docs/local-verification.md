@@ -558,3 +558,38 @@ the latter includes 15 historical reports as described above. A full
 standard Lake build, manuscript-fidelity review, the stabilization claim,
 the finishing dimension induction and the concrete Ellentuck instance remain
 open.
+
+## Finite conclusion of the dimension induction
+
+`PriorityStates` extends the previous priority lemma to requirements about
+the entire accumulated map, not just individual endpoint nodes.
+`PrioritySlices` specializes it to all boring tuples in a branch slice. It
+proves that the manuscript's stability condition for arbitrary boring
+extensions is equivalent to stability for images under full boring maps,
+that the branch claim supplies each subsequent slice, and that default
+extensions preserve every earlier good slice. Consequently the branch claim
+and default stability yield a homogeneous full map one level above the base.
+
+`BranchSliceAbstract` factors the branch diagonalization through dense
+statements on fixed-branch conditioned evolutions. The original forest
+branch theorem now uses this shared result. `DimensionInduction` applies it
+to actual forest products and combines the conditional selected-evolution
+argument with the existing transfer to an ambient endpoint map. On a selected
+strong product, default stability and dense statements for every conditioned
+free evolution remain explicit assumptions: obtaining the stabilizing strong
+product and deriving those conditioned statements from lower-dimensional
+product density are not yet formalized.
+
+The local integration check uses an arbitrary two-tree ordered forest and
+boring system with the colour recording whether the first coordinate has
+always followed its default path. It proves this colour stable, including in
+branching settings, and applies the unconditional one-dimensional dense
+theorem to get the corresponding two-tree homogeneous endpoint witness. The
+existing coupled-safety branch example and branch-claim integration check
+were also replayed. All 23 new exported declarations were locally checked
+against the transitive whitelist in `docs/local-dimension-induction-axioms.txt`.
+The fresh partial non-density core audit contains 858 declarations, with the
+same 15 density/projection/generic fusion declarations omitted; the manuscript
+crosswalk uses historical reports for those 15. The reduced-import local
+kernel replay does not replace a complete standard Lake build or a fresh
+whole-project axiom audit.

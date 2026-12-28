@@ -2921,9 +2921,9 @@
   {
     "path": "BoringMilliken/BranchSliceClaim.lean",
     "declaration": "BoringMilliken.OrderedForest.branchSliceClaim_of_productDense",
-    "blob": "13d9968f2a883bea573f878b4e7a65d4a989c47e",
+    "blob": "0e164ce2a3b9eed3e208c51f05626d27f94fe1e5",
     "status": "relative",
-    "marker": "branch diagonalization from lower-dimensional DS"
+    "marker": "actual forest branch claim from the reusable diagonalization and lower-dimensional DS"
   },
   {
     "path": "BoringMilliken/BranchTaskDiagonal.lean",
@@ -2966,5 +2966,68 @@
     "blob": "27870b5dfdd8b9e08abdbd40b33fcdf84c17a22a",
     "status": "relative",
     "marker": "failed branch claim provides diagonal witnesses"
+  },
+  {
+    "path": "BoringMilliken/PriorityStates.lean",
+    "declaration": "BoringMilliken.LevelEvolution.finite_priority_on_states",
+    "blob": "0c0c9e427e87022706534db0b06e158df5b039d3",
+    "status": "relative",
+    "marker": "ordered finite processing for properties of entire boring maps"
+  },
+  {
+    "path": "BoringMilliken/PrioritySlices.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultStableColour_iff_tuples",
+    "blob": "1375bc7532cd5c7421fb7317a977a0e671ec7566",
+    "status": "relative",
+    "marker": "default stability agrees with arbitrary boring tuple extensions"
+  },
+  {
+    "path": "BoringMilliken/PrioritySlices.lean",
+    "declaration": "BoringMilliken.LevelEvolution.prioritySliceGood_extend",
+    "blob": "1375bc7532cd5c7421fb7317a977a0e671ec7566",
+    "status": "relative",
+    "marker": "default continuation preserves a whole good tuple slice"
+  },
+  {
+    "path": "BoringMilliken/PrioritySlices.lean",
+    "declaration": "BoringMilliken.LevelEvolution.prioritySlice_choose",
+    "blob": "1375bc7532cd5c7421fb7317a977a0e671ec7566",
+    "status": "relative",
+    "marker": "branch claim supplies the next good slice with defaults to the left"
+  },
+  {
+    "path": "BoringMilliken/PrioritySlices.lean",
+    "declaration": "BoringMilliken.LevelEvolution.branchSlice_hasHomogeneous_one",
+    "blob": "1375bc7532cd5c7421fb7317a977a0e671ec7566",
+    "status": "relative",
+    "marker": "branch claim and stability imply a one-level homogeneous map"
+  },
+  {
+    "path": "BoringMilliken/BranchSliceAbstract.lean",
+    "declaration": "BoringMilliken.LevelEvolution.branchSliceClaim_of_conditionedDense",
+    "blob": "00baf8a552ddf8b3ca85a0143194280569b5d0a0",
+    "status": "relative",
+    "marker": "abstract branch diagonalization assuming conditioned density"
+  },
+  {
+    "path": "BoringMilliken/DimensionInduction.lean",
+    "declaration": "BoringMilliken.OrderedForest.product_oneLevel_of_dense_and_defaultStable",
+    "blob": "1654a43473a80fa17ca869a4e4978e9b8821bc88",
+    "status": "relative",
+    "marker": "lower-dimensional density and stability give an actual forest endpoint witness"
+  },
+  {
+    "path": "BoringMilliken/DimensionInduction.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongProduct_oneLevel_of_branch_and_defaultStable",
+    "blob": "1654a43473a80fa17ca869a4e4978e9b8821bc88",
+    "status": "relative",
+    "marker": "stable selected strong product and branch claim transfer to an ambient witness"
+  },
+  {
+    "path": "BoringMilliken/DimensionInduction.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongProduct_oneLevel_of_conditionedDense_and_defaultStable",
+    "blob": "1654a43473a80fa17ca869a4e4978e9b8821bc88",
+    "status": "relative",
+    "marker": "selected conditioned density and stability transfer to an ambient witness"
   }
 ]

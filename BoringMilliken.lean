@@ -123,3 +123,7 @@ import BoringMilliken.StrongBoundary
 import BoringMilliken.StrongSuccessors
 import BoringMilliken.PathComposition
 import BoringMilliken.ForestComposition
+import BoringMilliken.PriorityStates
+import BoringMilliken.PrioritySlices
+import BoringMilliken.BranchSliceAbstract
+import BoringMilliken.DimensionInduction
