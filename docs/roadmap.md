@@ -208,6 +208,15 @@ for dependencies that are currently supplied implicitly.
    the default construction is boring in any finite dimension.
    `DenseImpliesStrong` constructs a monochromatic boring strong product from
    dense homogeneous witnesses, including the actual product colouring.
+   `BranchConditionedEvolution` and `BranchConditionedPaths` give the
+   induced evolution and preserve a boring branch, selected free paths, and
+   left defaults through ambient completion. `RootBranchConditioning`
+   constructs it from a parent decoder; for an actual ordered forest and a
+   branch at the first root, the free nodes are exactly the other components.
+   A default boring branch exists, while the induction may need a different
+   branch chosen by the coloring argument. Relating this evolution to the
+   lower-dimensional forest theorem and proving the branch diagonalization
+   and coloring step remain open.
    Review the manuscript correspondence, then continue with the local
    refinement and dimension induction.
 4. Define full schemes and subscheme composition, check the projection

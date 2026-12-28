@@ -2826,5 +2826,33 @@
     "blob": "07667bd7aba2cc533848959ff84d10a30bc81e7a",
     "status": "relative",
     "marker": "one-dimensional strong-product conclusion"
+  },
+  {
+    "path": "BoringMilliken/BranchConditionedEvolution.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchConditioning.freeEvolution",
+    "blob": "f84119f0a907b4821f69bc920f43dd807a3971b1",
+    "status": "relative",
+    "marker": "conditioned evolution along a branch"
+  },
+  {
+    "path": "BoringMilliken/BranchConditionedPaths.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchConditioning.exists_full_ambient_with_branch_and_defaults",
+    "blob": "83a49a91c851b28dbd9b29359d81ce6ccad6c907",
+    "status": "relative",
+    "marker": "ambient completion of conditioned paths and fixed branch"
+  },
+  {
+    "path": "BoringMilliken/RootBranchConditioning.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.branchConditioning",
+    "blob": "c3cc1f24a0a682a00e15e8eca9fd26403325f348",
+    "status": "relative",
+    "marker": "root-decoded conditioned evolution"
+  },
+  {
+    "path": "BoringMilliken/RootBranchConditioning.lean",
+    "declaration": "BoringMilliken.OrderedForest.rightRootNodes_iff_other_component",
+    "blob": "c3cc1f24a0a682a00e15e8eca9fd26403325f348",
+    "status": "relative",
+    "marker": "free nodes are other forest components"
   }
 ]

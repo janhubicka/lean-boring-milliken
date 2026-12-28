@@ -1,0 +1,34 @@
+import BoringMilliken.RootBranchConditioning
+
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.branchMap
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.branchMap_boring
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.branchMap_node
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.branchMap_free
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.branchMap_before
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.freeTarget
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.freeTarget_index
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.freeEvolution
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.freeEvolution_boring_iff
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.freeTarget_surjective
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.freeParentEdges
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.jointMaps
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.jointMaps_branch
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.jointMaps_free
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.pathBoring_iff_joint
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.jointMaps_completion_boring
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.jointMaps_completion_branch
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.jointMaps_completion_free
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.jointMaps_completion_left
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.exists_full_ambient_with_branch_and_defaults
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.parent_mono
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.root_mono
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rightRootNodes
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.mem_rightRootNodes
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rightRootSublevel
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rightRootSublevel_root
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.root_target
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.branchConditioning
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.path_edge_boring
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.defaultBranchConditioning
+#print axioms BoringMilliken.OrderedForest.rightRootNodes_iff_other_component

@@ -469,3 +469,27 @@ one-coordinate strong-product corollary. A fresh complete root build and
 whole-project axiom audit were attempted but the local reduced dependency
 closure lacks project modules including `Density` and `SafeForest`. A full
 standard Lake build and manuscript-fidelity review remain outstanding.
+
+
+## Branch-conditioned evolutions
+
+`BranchConditionedEvolution` constructs an ordered-safe free evolution with
+a parent decoder from a boring branch and child-closed free sublevels.
+`BranchConditionedPaths` proves that any boring free path family gives a full
+ambient boring completion preserving the branch, all selected free paths,
+and defaults to the branch's left. `RootBranchConditioning` constructs the
+required sublevels from all roots to the right of a fixed root. For an
+actual ordered forest, when the chosen root is first, these are exactly the
+other components even under a permutation of the root order. It also supplies
+a default boring branch. The coupled integration example fixes a right-going
+branch edge and checks that a second right choice is forbidden; it exercises
+a shifted three-level completion. The example is an abstract level system,
+not an example of a genuine branching forest.
+
+The declarations were locally kernel checked using the pinned-source
+reconstruction and checked against the transitive axiom whitelist in
+`docs/local-branch-conditioning-axioms.txt`. The manuscript crosswalk uses
+historical plus new local reports. The full standard Lake build, a fresh
+whole-project axiom audit, the precise identification needed to invoke the
+lower-dimensional forest theorem, and the coloring and diagonalization
+steps remain open.

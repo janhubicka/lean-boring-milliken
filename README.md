@@ -45,6 +45,16 @@ See `docs/local-verification.md` for the precise boundary.
   on free coordinates, and induced ordered-safety systems on arbitrary
   order-preserving selections. The local gate checks a coupled example with
   free nodes on both sides of a fixed node.
+* `BranchConditionedEvolution`, `BranchConditionedPaths`, and
+  `RootBranchConditioning`: a fixed boring branch induces an ordered-safe
+  evolution on the roots to its right. On an ordered forest with the branch
+  in the first root, these are exactly the other trees, independently of
+  coordinate order. A conditioned boring path family can be completed in
+  the ambient system while retaining the fixed branch, all chosen free
+  paths, and default paths to its left. A coupled example tests this without
+  independence. Applying the lower-dimensional product theorem to the
+  conditioned system, branch diagonalization, and the coloring induction
+  remain open.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child
