@@ -187,7 +187,10 @@ for dependencies that are currently supplied implicitly.
    tuples are ambient boring nodes, so this witness uses the original
    coloring. `DefaultStrongReflect` proves the converse: on selected levels,
    one-coordinate default-tree boring root tuples are exactly the ambient
-   boring nodes. Transfer the homogeneous witness to the original forest.
+   boring nodes. `StrongLiftPaths` lifts any finite boring selected path
+   family to the ambient forest on the selected source domain, preserving
+   every active endpoint. Extend and compose with the preceding boundary map
+   and verify ambient homogeneity to finish the witness transfer.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

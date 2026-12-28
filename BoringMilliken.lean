@@ -74,6 +74,10 @@ import BoringMilliken.NodeBoringPaths
 import BoringMilliken.DefaultStrongChild
 import BoringMilliken.NodeBoringReflect
 import BoringMilliken.DefaultStrongReflect
+import BoringMilliken.StrongLiftOne
+import BoringMilliken.DefaultStrongLiftOne
+import BoringMilliken.StrongLiftPaths
+import BoringMilliken.DefaultStrongLiftPaths
 import BoringMilliken.ForestTuples
 import BoringMilliken.ProductAssembly
 import BoringMilliken.ForestBoundaryGap

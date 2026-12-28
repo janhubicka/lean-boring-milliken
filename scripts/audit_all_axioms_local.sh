@@ -24,6 +24,7 @@ lake env lean scripts/CheckStrongEvolution.lean
 lake env lean scripts/CheckStrongBase.lean
 lake env lean scripts/CheckStrongBoring.lean
 lake env lean scripts/CheckStrongReflect.lean
+lake env lean scripts/CheckStrongLift.lean
 lake env lean scripts/CheckRequirementFusion.lean
 lake env lean scripts/CheckBinaryEndpoint.lean
 lake env lean scripts/CheckAbstractEllentuck.lean > proof-audit/abstract-ellentuck.log 2>&1

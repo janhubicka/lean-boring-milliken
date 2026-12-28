@@ -2609,5 +2609,33 @@
     "blob": "43554a87503d7d3ecfc4c7b4c2cdcc80ad48b277",
     "status": "partial",
     "marker": "default strong tree root-tuple boringness correspondence"
+  },
+  {
+    "path": "BoringMilliken/StrongLiftOne.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_lift_one",
+    "blob": "7ebe64b77d1d8a719ae2f23f7255b32f587f0b89",
+    "status": "partial",
+    "marker": "one selected gap lifts to ambient paths"
+  },
+  {
+    "path": "BoringMilliken/StrongLiftPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_lift_paths",
+    "blob": "593689b4ac1b0a4bd12f867a63375b1e3243a74a",
+    "status": "partial",
+    "marker": "finite selected paths lift to ambient paths"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongLiftOne.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_lift_one",
+    "blob": "6305a1fa2a29775542bbf906ca7129a071db4682",
+    "status": "partial",
+    "marker": "one default-tree gap lifts to ambient paths"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongLiftPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_lift_paths",
+    "blob": "5e99fd0fbd51d912fbb86dad22bf4983e73c0871",
+    "status": "partial",
+    "marker": "finite default-tree paths lift to ambient paths"
   }
 ]

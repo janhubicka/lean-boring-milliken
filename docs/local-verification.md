@@ -350,3 +350,26 @@ whitelist in `docs/local-strong-reflect-axioms.txt`. The manuscript crosswalk
 combines these results with earlier checkpoint reports, rather than a new
 whole-project audit. The standard complete Lake build of this snapshot
 remains pending.
+
+
+## Finite path-family lift from a strong subtree
+
+`StrongLiftOne` lifts a boring basic prescription on a selected level to a
+boring ambient path family on exactly its selected domain, preserving all
+prescribed endpoints, assuming that level's strong-subtree boundary map is
+boring. `StrongLiftPaths` composes those one-gap lifts over any finite number
+of selected levels, for arbitrary synchronized forest strong subtrees whose
+boundary maps are boring. The active source domain is exactly the image of
+the selected active domain; all active endpoints are preserved. The
+`DefaultStrongLiftOne` and `DefaultStrongLiftPaths` specializations discharge
+the boundary hypothesis for a one-coordinate default strong tree. A local
+example checks two nontrivial gaps starting above the ambient root.
+
+This does not yet extend the lifted map to the entire ambient source level
+or prove preservation of the homogeneous-witness statement. Those steps and
+the preceding boundary-map composition remain open. All seven new exported
+declarations were locally kernel checked using the pinned-source
+reconstruction and separately passed the transitive axiom whitelist in
+`docs/local-strong-lift-axioms.txt`. The manuscript crosswalk combines these
+results with earlier checkpoint reports, rather than a new whole-project
+audit. The standard complete Lake build of this snapshot remains pending.

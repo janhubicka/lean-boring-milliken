@@ -83,8 +83,10 @@ See `docs/local-verification.md` for the precise boundary.
   root tuple represents an ambient boring node, so the witness uses the
   original coloring directly. `NodeBoringReflect` and
   `DefaultStrongReflect` prove the converse in this one-coordinate default
-  subtree: selected and ambient boringness agree. Transfer of the witness
-  to the original forest remains open.
+  subtree: selected and ambient boringness agree. `StrongLiftPaths`
+  lifts any finite boring path family from a strong subtree with boring
+  boundary maps to ambient paths on its selected source domain. Extending
+  these paths to a full ambient homogeneous witness remains open.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.

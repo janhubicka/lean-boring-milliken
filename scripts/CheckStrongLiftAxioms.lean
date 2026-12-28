@@ -1,0 +1,10 @@
+import BoringMilliken.DefaultStrongLiftOne
+import BoringMilliken.DefaultStrongLiftPaths
+
+#print axioms BoringMilliken.OrderedForest.strongEvolution_lift_one
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_lift_one
+#print axioms BoringMilliken.OrderedForest.strongOffset
+#print axioms BoringMilliken.OrderedForest.strongOffset_level
+#print axioms BoringMilliken.OrderedForest.strongOffset_succ
+#print axioms BoringMilliken.OrderedForest.strongEvolution_lift_paths
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_lift_paths
