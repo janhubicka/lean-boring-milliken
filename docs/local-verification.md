@@ -517,12 +517,44 @@ and another right choice is rejected. All new exported declarations were
 locally kernel checked using the pinned-source reconstruction and directly
 checked against the transitive whitelist in
 `docs/local-conditioned-forest-axioms.txt`. In addition, a fresh partial
-audit of 766 `CheckCore` declarations passed the same whitelist; its report
+audit of 835 `CheckCore` declarations passed the same whitelist; its report
 is `docs/local-core-nondensity-axioms.txt`, and its exact query source is
 generated from `CheckCore.lean` by `scripts/make_nondensity_axiom_audit.py`.
 That partial audit omits the density, abstract projection and generic fusion
-declarations. The complete manuscript crosswalk combines these 766 fresh
+declarations. The complete manuscript crosswalk combines these 835 fresh
 reports with 15 historical reports for those omitted declarations. This is
-not a fresh whole-project audit or a full standard Lake build. The branch
-diagonalization, stabilization and remaining dimension induction, as well as
-the concrete Ellentuck instance, are open.
+not a fresh whole-project audit or a full standard Lake build. Stabilization
+and the remaining dimension induction, as well as the concrete Ellentuck
+instance, are open.
+
+## The branch-slice claim
+
+`BranchTupleMaps` proves that adjoining the branch preserves and reflects
+tuple extension, that every ambient boring tuple on the branch slice has a
+conditioned preimage, and that conditioned homogeneous witnesses lift to
+full ambient boring maps which use defaults to the branch's left.
+`BranchPointFusion` proves that a strictly increasing sequence of boring
+points has an infinite boring limit branch; `GradedTaskQueue` and
+`BranchTaskDiagonal` fairly process finite-level tasks and take a default
+step when no task is ready. `BranchSliceGame` extracts the task witnesses
+from failure of the branch claim, and `BranchSliceClaim` carries out the
+contradiction using the lower-dimensional dense product hypothesis.
+`BranchSliceForest` identifies path extension with actual forest ancestry
+and root-tuple extension with coordinatewise product extension, and obtains
+`branchProductClaim_of_productDense` for actual boring products and full
+boring endpoint maps. The formal diagonalization enumerates boring full
+tuples and colours, rather than only tuples in the free components; this is
+enough because the base obtained from the limiting branch is itself such a
+tuple. The endpoint map retains defaults to the left of the chosen point.
+
+All 69 new exported declarations were locally kernel checked using the
+pinned-source reconstruction and directly checked against the transitive
+axiom whitelist in `docs/local-branch-slice-axioms.txt`. A two-coordinate
+integration example applies the earlier one-dimensional dense theorem to
+the branch claim with an arbitrary boring system and three colours; a
+separate fusion example uses nonconsecutive levels. The 835-declaration
+partial core audit and the 424-entry manuscript crosswalk passed locally;
+the latter includes 15 historical reports as described above. A full
+standard Lake build, manuscript-fidelity review, the stabilization claim,
+the finishing dimension induction and the concrete Ellentuck instance remain
+open.

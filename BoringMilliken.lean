@@ -26,6 +26,15 @@ import BoringMilliken.BranchReflect
 import BoringMilliken.ForestWithout
 import BoringMilliken.RootDenseTransport
 import BoringMilliken.BranchConditionedDense
+import BoringMilliken.BranchTupleMaps
+import BoringMilliken.BranchPathFusion
+import BoringMilliken.BranchPointFusion
+import BoringMilliken.GradedTaskQueue
+import BoringMilliken.BranchTaskDiagonal
+import BoringMilliken.GradedTuples
+import BoringMilliken.BranchSliceGame
+import BoringMilliken.BranchSliceClaim
+import BoringMilliken.BranchSliceForest
 import BoringMilliken.LevelEnumeration
 import BoringMilliken.ForestEnumeration
 import BoringMilliken.ForestRootOrder

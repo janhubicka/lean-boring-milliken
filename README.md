@@ -56,9 +56,13 @@ See `docs/local-verification.md` for the precise boundary.
   an actual forest of the remaining components, and `BranchReflect` proves
   that conditioned and ambient joint boringness agree after adjoining the
   branch. `BranchConditionedDense` applies the lower-dimensional dense
-  product theorem to the induced coloring of actual boring tuples. The
-  coloring-dependent branch diagonalization and the rest of the dimension
-  induction remain open.
+  product theorem to the induced coloring of actual boring tuples.
+  `BranchTupleMaps` transfers conditioned homogeneous maps to ambient branch
+  slices. `BranchTaskDiagonal` schedules the finite-level requirements and
+  fuses the resulting boring paths. `BranchSliceForest` proves the branch
+  claim for actual product tuples and full endpoint maps, assuming the
+  lower-dimensional dense product theorem. Stabilization and the final
+  dimension induction remain open.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child

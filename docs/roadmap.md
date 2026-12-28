@@ -219,9 +219,13 @@ for dependencies that are currently supplied implicitly.
    branch-conditioned system. `BranchRootTuple` and `BranchReflect` adjoin
    and reflect the branch, proving equivalence of joint boringness.
    `BranchConditionedDense` applies the lower-dimensional dense theorem to
-   the original coloring pulled back along that branch. The coloring-selected
-   branch, its diagonalization, and the rest of the dimension step remain
-   open.
+   the original coloring pulled back along that branch. `BranchTupleMaps`
+   transfers its homogeneous witnesses to actual ambient branch slices.
+   `BranchTaskDiagonal`, `BranchSliceClaim`, and `BranchSliceForest` construct
+   the avoiding branch and derive the manuscript's branch claim in the
+   actual ordered-forest product interface, conditional on DS in the lower
+   dimension. Review manuscript fidelity and continue with stabilization and
+   the final dimension step.
    Review the manuscript correspondence, then continue with the local
    refinement and dimension induction.
 4. Define full schemes and subscheme composition, check the projection

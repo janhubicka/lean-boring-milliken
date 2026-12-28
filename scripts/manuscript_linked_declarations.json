@@ -2889,5 +2889,82 @@
     "blob": "9d686d65f624e88d6faa4993a1aa99aef5fddff0",
     "status": "relative",
     "marker": "lower-dimensional density for the branch coloring"
+  },
+  {
+    "path": "BoringMilliken/BranchSliceForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.branchProductClaim_of_productDense",
+    "blob": "4eb968a8447f6642175ef1e5769740d87a7e107b",
+    "status": "relative",
+    "marker": "branch claim for actual products and endpoint maps"
+  },
+  {
+    "path": "BoringMilliken/BranchSliceForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.branchSliceClaim_endpoint_of_productDense",
+    "blob": "4eb968a8447f6642175ef1e5769740d87a7e107b",
+    "status": "relative",
+    "marker": "branch claim for ambient endpoint maps"
+  },
+  {
+    "path": "BoringMilliken/BranchSliceForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.branchPoint_strict_iff_ancestor",
+    "blob": "4eb968a8447f6642175ef1e5769740d87a7e107b",
+    "status": "relative",
+    "marker": "branch-point extension and forest ancestry"
+  },
+  {
+    "path": "BoringMilliken/BranchSliceForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.gradedProduct_precedes_iff_le",
+    "blob": "4eb968a8447f6642175ef1e5769740d87a7e107b",
+    "status": "relative",
+    "marker": "root extension and coordinatewise product extension"
+  },
+  {
+    "path": "BoringMilliken/BranchSliceClaim.lean",
+    "declaration": "BoringMilliken.OrderedForest.branchSliceClaim_of_productDense",
+    "blob": "13d9968f2a883bea573f878b4e7a65d4a989c47e",
+    "status": "relative",
+    "marker": "branch diagonalization from lower-dimensional DS"
+  },
+  {
+    "path": "BoringMilliken/BranchTaskDiagonal.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchPoint.exists_fair_limit",
+    "blob": "6c3ccd3a305bca1e5a2a57d942bc907384d805b1",
+    "status": "relative",
+    "marker": "fair branch construction and limit"
+  },
+  {
+    "path": "BoringMilliken/BranchPointFusion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchPoint.exists_limit",
+    "blob": "95a19dd96eeded241fd48ca64deb2b50793d8c72",
+    "status": "relative",
+    "marker": "fusion of increasing boring branch points"
+  },
+  {
+    "path": "BoringMilliken/BranchTupleMaps.lean",
+    "declaration": "BoringMilliken.OrderedForest.branchProduct_dense_ambient_slices",
+    "blob": "8c68e783e4d7820e6e71666a864fb78dc48373c4",
+    "status": "relative",
+    "marker": "conditioned DS gives ambient homogeneous slices"
+  },
+  {
+    "path": "BoringMilliken/BranchTupleMaps.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchConditioning.adjoinBranch_extends_iff",
+    "blob": "8c68e783e4d7820e6e71666a864fb78dc48373c4",
+    "status": "relative",
+    "marker": "adjoined branch preserves tuple extension"
+  },
+  {
+    "path": "BoringMilliken/GradedTaskQueue.lean",
+    "declaration": "BoringMilliken.GradedTaskQueue.every_task",
+    "blob": "9d34f6e0ea3469aca9023a800a943614f76d3285",
+    "status": "relative",
+    "marker": "fair enumeration of finite-level tasks"
+  },
+  {
+    "path": "BoringMilliken/BranchSliceGame.lean",
+    "declaration": "BoringMilliken.LevelEvolution.branchTask_choose_of_notClaim",
+    "blob": "27870b5dfdd8b9e08abdbd40b33fcdf84c17a22a",
+    "status": "relative",
+    "marker": "failed branch claim provides diagonal witnesses"
   }
 ]

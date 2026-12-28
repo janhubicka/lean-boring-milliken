@@ -1154,3 +1154,140 @@
 'BoringMilliken.OrderedForest.branchProductColour_dense_of_productDense' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.adjoinBranch_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.branchColour_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.adjoinBranch_extends_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.exists_free_of_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.branchSliceEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.branchSlice_homogeneous_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.branchProduct_homogeneous_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.branchProduct_dense_ambient_slices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation.height_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation.index_le_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation.path_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation.limitMaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation.limitMaps_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation.limitPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation.limitPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation.limitPaths_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchApproximation.limitPaths_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.StrictExtends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.ofPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.witness_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.witness_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.defaultGluedPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.defaultGluedPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.defaultGluedPaths_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.defaultExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.defaultExtension_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.defaultExtension_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.exists_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.GradedTaskQueue.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.GradedTaskQueue.code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.GradedTaskQueue.slot_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.GradedTaskQueue.level_le_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.GradedTaskQueue.every_task' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskStep_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskStep_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskStep_default_of_unready' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskSequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskSequence_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskSequence_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskSequence_task_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskSequence_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.taskSequence_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchPoint.exists_fair_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.GradedBoringTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.GradedBoringTuple.Precedes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.GradedBoringTuple.precedes_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.GradedBoringTuple.precedes_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.GradedBoringTuple.precedes_iff_extends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.GradedBoringTuple.branchPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.GradedBoringTuple.branchPoint_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.GradedBoringTuple.branchPoint_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchSliceGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchSliceClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.BranchSliceTask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.branchTaskReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.branchTaskHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.branchTask_choose_of_notClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.branchSliceClaim_of_productDense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.branchPoint_strict_iff_ancestor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.gradedProduct_precedes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.gradedProduct_precedes_iff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.branchSliceClaim_endpoint_of_productDense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.branchProductClaim_of_productDense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
