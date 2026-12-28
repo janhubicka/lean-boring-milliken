@@ -247,9 +247,15 @@ for dependencies that are currently supplied implicitly.
    coloring using a separate boring prefix per default branch. For prefixes
    sharing the free base nodes, it proves that the free endpoints are the
    actual selected cone nodes and that a lexicographically first component
-   supplies the required left order. Build and fuse the protected refinements
-   into a stabilizing strong product; the one-step vector theorem alone does
-   not produce that refinement or stability.
+   supplies the required left order. `FreeConeProductCompletion` now extracts
+   the actual chosen product's root and boundary paths, completes them to a
+   boring ambient strong product, and preserves initial approximations when
+   the level sequence fixes them. Sources to the left follow the original
+   defaults. A selected boundary endpoint is present provided its source lies
+   on the completed boundary. Prove this boundary condition inductively,
+   identify the whole chosen product in the completed one, and connect the
+   construction to arbitrary-level cone refinements. Then prove preservation
+   of earlier stability requirements and fuse the refinements.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

@@ -19,6 +19,8 @@ lake env lean scripts/CheckSublevelExample.lean
 lake env lean scripts/CheckPartialConeVector.lean
 lake env lean scripts/CheckPrefixConeVector.lean
 lake env lean scripts/CheckPrefixVectorCoupled.lean
+lake env lean scripts/CheckFreeConeCompletion.lean
+lake env lean scripts/CheckFreeConeProductCompletion.lean
 lake env lean scripts/CheckLongMapExample.lean
 lake env lean scripts/CheckLongGapSafety.lean
 lake env lean scripts/CheckMonotoneSafety.lean

@@ -700,3 +700,31 @@ The current fresh partial non-density audit covers 1003 declarations; 15
 density, projection and generic fusion declarations use historical reports
 in the manuscript crosswalk. A standard complete Lake build and a fresh
 complete project-wide audit remain pending.
+
+## Free-cone completion and protected initial levels
+
+`FreeConeCompletion` safely completes every active path in a free-cone
+selection to a jointly boring ambient path family, retaining each selected
+path at every intermediate level and following defaults at all sources to
+its left. `FreeConeBoundary` extracts the paths from the actual chosen strong
+product, and `FreeConeProductCompletion` assembles their completions and the
+completed root tuple into a boring ambient strong product. If its increasing
+level sequence fixes the first `N` levels, `ProtectedInitialLevels` proves
+that the whole `N`th finite approximation is fixed. It also provides an
+increasing sequence with an arbitrary protected prefix and later gaps.
+
+The selected boundary endpoint is proved to belong to the completed product
+only when its source is on the corresponding completed boundary. Establishing
+that hypothesis inductively, the full inclusion of the chosen product, the
+arbitrary-level protected refinement, the preservation of prior stability
+requirements and the fusion are still open.
+
+Local kernel checks include a genuinely branching at-most-one-right example:
+the free right choice survives the completion while two earlier roots follow
+their default paths. An integration check combines an actual cone product,
+boringness and prefix protection. All 50 new declarations passed the direct
+axiom report in `docs/local-free-cone-completion-axioms.txt`; the fresh partial
+non-density audit covers 1053 declarations. Fifteen density, projection and
+generic fusion declarations in the manuscript crosswalk retain historical
+reports. As above, these checks used the reduced-import local reconstruction;
+the full standard Lake build and complete fresh audit remain pending.

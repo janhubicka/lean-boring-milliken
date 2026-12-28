@@ -146,3 +146,9 @@ import BoringMilliken.PartialConeVector
 import BoringMilliken.TailPrefix
 import BoringMilliken.PrefixConeVector
 import BoringMilliken.PartialConePrefix
+import BoringMilliken.FreeConeCompletion
+import BoringMilliken.FreeConeStrongCompletion
+import BoringMilliken.ProtectedInitialLevels
+import BoringMilliken.FreeConeBoundary
+import BoringMilliken.FreeConeRootCompletion
+import BoringMilliken.FreeConeProductCompletion

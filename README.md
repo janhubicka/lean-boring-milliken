@@ -76,8 +76,13 @@ See `docs/local-verification.md` for the precise boundary.
   to the original product coloring with a separate boring prefix for each
   default branch. For prefixes sharing the free base nodes, it identifies
   the resulting ambient free endpoints and derives the required left order
-  from the first-component order. Protected refinement and fusion remain
-  open.
+  from the first-component order. `FreeConeProductCompletion` completes an
+  actual boring cone product to a boring ambient strong product, keeps fixed
+  initial levels, and follows defaults to the left of active selected paths.
+  Identifying the whole selected product inside the completed product at an
+  arbitrary ambient level, preserving earlier requirements, and fusion remain
+  open; selected boundary endpoints are known to be present when their
+  sources are on the corresponding completed-product boundary.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child

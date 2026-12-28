@@ -3323,5 +3323,138 @@
     "blob": "f12c603f37dd9276f9fcbd59115c55cc339daebf",
     "status": "partial",
     "marker": "lower-dimensional strong theorem homogenizes the original color vector on actual free cones; refinement and fusion remain"
+  },
+  {
+    "path": "BoringMilliken/FreeConeCompletion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.exists_completedFreePaths",
+    "blob": "f650923dfb9ff1beaa72183e61450719e3b1f437",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeCompletion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.exists_completedFreePaths_infinite",
+    "blob": "f650923dfb9ff1beaa72183e61450719e3b1f437",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeCompletion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.completedFreePaths_selected",
+    "blob": "f650923dfb9ff1beaa72183e61450719e3b1f437",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeCompletion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.completedFreePaths_left",
+    "blob": "f650923dfb9ff1beaa72183e61450719e3b1f437",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeStrongCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeCompletedStrongProduct_boring",
+    "blob": "af7bcf85321cc24a11667de79d430b6a633b9f43",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeStrongCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeCompletedStrongProduct_boundary_default",
+    "blob": "af7bcf85321cc24a11667de79d430b6a633b9f43",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeStrongCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeCompletedStrongProduct_selected_mem",
+    "blob": "af7bcf85321cc24a11667de79d430b6a633b9f43",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/ProtectedInitialLevels.lean",
+    "declaration": "BoringMilliken.ProtectedInitialLevels.levels_strictMono",
+    "blob": "c8bf11ddc0a0f352ef56acdec3c0bdb6e92fc287",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/ProtectedInitialLevels.lean",
+    "declaration": "BoringMilliken.ProtectedInitialLevels.approximation_eq_identity",
+    "blob": "c8bf11ddc0a0f352ef56acdec3c0bdb6e92fc287",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/ProtectedInitialLevels.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeCompletedStrongProduct_protects_initial",
+    "blob": "c8bf11ddc0a0f352ef56acdec3c0bdb6e92fc287",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeBoundary.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeBoundaryPaths_boring",
+    "blob": "a4b7c8b6e4ce398cb822c0612308f6f412cb11a7",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeBoundary.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeBoundaryPaths_endpoint",
+    "blob": "a4b7c8b6e4ce398cb822c0612308f6f412cb11a7",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeRootCompletion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.completedStrongRootTuple_selected",
+    "blob": "c0faf03d3ee1e61ab4f664dbf1ea8a35a65dda52",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeRootCompletion.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.completedStrongRootTuple_left",
+    "blob": "c0faf03d3ee1e61ab4f664dbf1ea8a35a65dda52",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeProductCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedRoot_selected",
+    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeProductCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_boring",
+    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeProductCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_protects_initial",
+    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeProductCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_contains",
+    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeProductCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_default",
+    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, free cone completion"
   }
 ]

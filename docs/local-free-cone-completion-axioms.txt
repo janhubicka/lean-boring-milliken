@@ -1,0 +1,122 @@
+'BoringMilliken.LevelEvolution.FreeConeSelection.liftedMaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.liftedMaps_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.liftedMaps_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.completedFreePaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.completedFreePaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.completedFreePaths_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.completedFreePaths_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.exists_completedFreePaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.exists_completedFreePaths_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeCompletedStrongPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeCompletedStrongProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeCompletedStrongProduct_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeCompletedStrongProduct_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeCompletedStrongPaths_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeCompletedStrongPaths_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeCompletedStrongProduct_boundary_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeCompletedStrongProduct_selected_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.levels' does not depend on any axioms
+'BoringMilliken.ProtectedInitialLevels.levels_before' depends on axioms: [propext]
+'BoringMilliken.ProtectedInitialLevels.levels_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.levels_strictMono' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.sourceLevel_eq_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.initialPart_eq_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.ProtectedInitialLevels.approximation_eq_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeCompletedStrongProduct_protects_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.unlabelActualPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.unlabelActualPaths_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.unlabelActualPaths_induced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.unlabelActualPaths_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeBoundaryActive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeBoundaryPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeBoundaryPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeBoundaryPaths_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeStrongRootProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeStrongRootTuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.freeStrongRootPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.completedStrongRootPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.completedStrongRootTuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.completedStrongRootTuple_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.ForestModel.completedStrongRootTuple_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedRoot_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedRoot_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedRoot_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_protects_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_contains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
