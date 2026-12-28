@@ -1,0 +1,16 @@
+import BoringMilliken.DefaultStrongBase
+
+#print axioms BoringMilliken.OrderedForest.strongEvolution_target_surjective
+#print axioms BoringMilliken.OrderedForest.strongEvolution_target_child_injective
+#print axioms BoringMilliken.OrderedForest.strongEvolutionParentEdges
+#print axioms BoringMilliken.OrderedForest.strongEvolutionParentEdges_unique
+#print axioms BoringMilliken.OrderedForest.strongRootIndex
+#print axioms BoringMilliken.OrderedForest.strongRootIndex_injective
+#print axioms BoringMilliken.OrderedForest.selectedNodes_zero_eq_roots
+#print axioms BoringMilliken.OrderedForest.strongEvolution_width_zero
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolutionRoot
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolutionColour
+#print axioms BoringMilliken.OrderedForest.exists_defaultStrongEvolution_homogeneous
+#print axioms BoringMilliken.OrderedForest.extendBoringNodeColour
+#print axioms BoringMilliken.OrderedForest.extendBoringNodeColour_boring
+#print axioms BoringMilliken.OrderedForest.exists_defaultStrongEvolution_homogeneous_boringColour

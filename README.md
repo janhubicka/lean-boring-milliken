@@ -75,8 +75,12 @@ See `docs/local-verification.md` for the precise boundary.
   finitely many nodes in order preserves earlier good images. For a
   one-coordinate actual forest, the somewhere-dense conclusion follows if
   the colouring is stable under every boring node's default successor.
-  Applying this inside the selected stable subtree requires the decoder,
-  comparison of boring root tuples and transfer to the original forest.
+  `StrongEvolutionParents` and `StrongEvolutionRoots` construct the unique
+  parent decoder and identify the roots of the selected evolution.
+  `DefaultStrongBase` combines these results with the stabilized default
+  paths and obtains a homogeneous witness in the selected evolution. Its
+  colouring extends the original colouring of ambient boring nodes; proving
+  boring-root-tuple correspondence and transferring the witness remain open.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.

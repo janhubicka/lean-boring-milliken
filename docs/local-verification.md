@@ -249,8 +249,8 @@ example with the initial level above the ambient root and nontrivial gaps.
 
 At this checkpoint the subtree's infinite induced evolution and its relation
 to the original forest had not yet been constructed. The next section gives
-an induced level evolution and identifies its default steps; the parent
-and boring-root-tuple comparisons and homogeneous-witness transfer remain. All 38 new
+an induced level evolution and identifies its default steps; later sections
+record subsequent decoder progress. All 38 new
 exported declarations were locally kernel checked using the pinned-source
 reconstruction and separately passed the transitive axiom whitelist in
 `docs/local-default-strong-axioms.txt`. The manuscript crosswalk combines
@@ -271,11 +271,36 @@ original default path and the induced default target is the corresponding
 actual ambient endpoint. It constructs selected levels for which every
 finite coloring of ambient nodes is preserved by these induced default steps.
 
-This is an abstract ordered level evolution; constructing its parent decoder,
-comparing its boring root tuples with the original forest, and transferring
-a homogeneous witness are still needed to complete the base case. All 16
+At this checkpoint the parent decoder had not yet been constructed. The
+following section records that subsequent construction. All 16
 new exported declarations were locally kernel checked using the pinned-source
 reconstruction and separately passed the transitive axiom whitelist in
 `docs/local-strong-evolution-axioms.txt`. The manuscript crosswalk combines
 these results with earlier checkpoint reports, rather than a new whole-project
 audit. The standard complete Lake build of this snapshot remains pending.
+
+
+## Selected-level decoder and homogeneous witness
+
+`StrongEvolutionParents` proves that every selected node after the first
+level is reached from a selected predecessor, constructs a parent-and-child
+decoder, and proves it is unique. `StrongEvolutionRoots` identifies the
+first selected level as exactly one root per coordinate. These constructions
+work for arbitrary synchronized strong subtrees, including first levels above
+the ambient roots and gaps of arbitrary finite length.
+
+For one coordinate, `DefaultStrongBase` combines the decoder and root count
+with the previously checked default-path stabilization and finite-priority
+construction. For any finite coloring originally defined on ambient boring
+nodes, it extends the coloring to all ambient nodes and obtains a homogeneous
+witness in the selected evolution. The extension provably agrees on boring
+nodes. This result is not yet a witness in the original forest: the selected
+evolution's boring root tuples have not yet been compared with ambient boring
+nodes, and the witness has not been transferred.
+
+All 14 new exported declarations were locally kernel checked using the
+pinned-source reconstruction and separately passed the transitive axiom
+whitelist in `docs/local-strong-base-axioms.txt`. The manuscript crosswalk
+combines these results with earlier checkpoint reports, rather than a new
+whole-project audit. The standard complete Lake build of this snapshot
+remains pending.

@@ -67,6 +67,9 @@ import BoringMilliken.DefaultNodeBoring
 import BoringMilliken.DefaultStrongColours
 import BoringMilliken.StrongEvolution
 import BoringMilliken.DefaultStrongEvolution
+import BoringMilliken.StrongEvolutionParents
+import BoringMilliken.StrongEvolutionRoots
+import BoringMilliken.DefaultStrongBase
 import BoringMilliken.ForestTuples
 import BoringMilliken.ProductAssembly
 import BoringMilliken.ForestBoundaryGap

@@ -179,8 +179,12 @@ for dependencies that are currently supplied implicitly.
    `StrongEvolution` packages all selected levels into an induced ordered
    evolution, and `DefaultStrongEvolution` identifies its default steps
    with original default paths and proves they can be made color-stable.
-   Construct its parent decoder, compare its boring root tuples with the
-   ambient ones, and transfer homogeneous witnesses to the original forest.
+   `StrongEvolutionParents` constructs its unique parent decoder and
+   `StrongEvolutionRoots` proves it has one root per coordinate.
+   `DefaultStrongBase` applies the finite construction to obtain a
+   homogeneous witness inside a selected default evolution, for the extension
+   of any colouring of ambient boring nodes. Compare its boring root tuples
+   with the ambient ones and transfer that witness to the original forest.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

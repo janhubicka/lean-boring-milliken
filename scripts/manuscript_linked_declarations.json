@@ -2504,5 +2504,47 @@
     "blob": "ba805c57c5a7709508fd3a926a491c833fccc570",
     "status": "partial",
     "marker": "base-case default subtree"
+  },
+  {
+    "path": "BoringMilliken/StrongEvolutionParents.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_target_surjective",
+    "blob": "5ea15edebbc30d54754849189056face8eb2e48b",
+    "status": "partial",
+    "marker": "induced selected successors"
+  },
+  {
+    "path": "BoringMilliken/StrongEvolutionParents.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolutionParentEdges",
+    "blob": "5ea15edebbc30d54754849189056face8eb2e48b",
+    "status": "partial",
+    "marker": "induced parent decoder"
+  },
+  {
+    "path": "BoringMilliken/StrongEvolutionParents.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolutionParentEdges_unique",
+    "blob": "5ea15edebbc30d54754849189056face8eb2e48b",
+    "status": "partial",
+    "marker": "induced parent decoder"
+  },
+  {
+    "path": "BoringMilliken/StrongEvolutionRoots.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_width_zero",
+    "blob": "c5aef9d9430c36ba8c72f98d0233cd7b29614184",
+    "status": "partial",
+    "marker": "selected strong-tree roots"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongBase.lean",
+    "declaration": "BoringMilliken.OrderedForest.extendBoringNodeColour_boring",
+    "blob": "8a64b3b6b3f6ca0c81cbd250dbccf99ad621bb3f",
+    "status": "partial",
+    "marker": "base case ambient coloring"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongBase.lean",
+    "declaration": "BoringMilliken.OrderedForest.exists_defaultStrongEvolution_homogeneous_boringColour",
+    "blob": "8a64b3b6b3f6ca0c81cbd250dbccf99ad621bb3f",
+    "status": "partial",
+    "marker": "base case selected-evolution homogeneous witness"
   }
 ]
