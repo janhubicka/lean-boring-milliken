@@ -52,9 +52,13 @@ See `docs/local-verification.md` for the precise boundary.
   coordinate order. A conditioned boring path family can be completed in
   the ambient system while retaining the fixed branch, all chosen free
   paths, and default paths to its left. A coupled example tests this without
-  independence. Applying the lower-dimensional product theorem to the
-  conditioned system, branch diagonalization, and the coloring induction
-  remain open.
+  independence. `ForestWithout` identifies the conditioned evolution with
+  an actual forest of the remaining components, and `BranchReflect` proves
+  that conditioned and ambient joint boringness agree after adjoining the
+  branch. `BranchConditionedDense` applies the lower-dimensional dense
+  product theorem to the induced coloring of actual boring tuples. The
+  coloring-dependent branch diagonalization and the rest of the dimension
+  induction remain open.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child

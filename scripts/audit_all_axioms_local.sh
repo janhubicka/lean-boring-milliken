@@ -11,6 +11,8 @@ lake build BoringMilliken RamseySpace.AbstractEllentuck
 mkdir -p proof-audit
 lake env lean scripts/CheckConditionedExample.lean
 lake env lean scripts/CheckBranchConditionedExample.lean
+lake env lean scripts/CheckBranchCoupledReflection.lean
+lake env lean scripts/CheckConditionedForestDense.lean
 lake env lean scripts/CheckSafetyTransport.lean
 lake env lean scripts/CheckSublevelExample.lean
 lake env lean scripts/CheckLongMapExample.lean

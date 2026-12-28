@@ -1,0 +1,116 @@
+'BoringMilliken.Forest.without' does not depend on any axioms
+'BoringMilliken.Forest.omitCoordEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.omitLevelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.omitLevelEquiv_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.firstRootIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.firstRootIndex_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForestLevelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForestLevelEquiv_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.withoutEmbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.withoutEmbed_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.withoutEmbed_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.nextNode_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForest_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForestChildEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForestChildEquiv_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForest_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForestOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForestBoringSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForestOrdered_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForest_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rightForestEvolution_eq_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.rootJointMaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.rootJointMaps_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.rootJointMaps_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.rootJointPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.rootJointPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.rootJointPaths_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.rootJointPaths_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.adjoinBranch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.adjoinBranch_branch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.adjoinBranch_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.adjoinBranch_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.adjoinBranch_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.branchColour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.ambient_path_in_free' does not depend on any axioms
+'BoringMilliken.LevelEvolution.BranchConditioning.reflectedNode' depends on axioms: [Classical.choice]
+'BoringMilliken.LevelEvolution.BranchConditioning.reflectedNode_index' depends on axioms: [Classical.choice]
+'BoringMilliken.LevelEvolution.BranchConditioning.reflectedChild' depends on axioms: [Classical.choice]
+'BoringMilliken.LevelEvolution.BranchConditioning.reflectedPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.reflectedPaths_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.reflectedPaths_induced_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.rootJointMaps_reflected_extends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.reflectedPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.completedBranch_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.branch_edges_of_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.free_boring_of_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.BranchConditioning.free_boring_iff_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.RootDenseStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.rootDenseStatement_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.rootDenseStatement_of_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootDenseStatement_of_productDense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.branchConditioned_dense_of_productDense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.branchConditioned_root_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.branchConditioned_adjoin_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.branchConditioned_boring_iff_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.branchColour_dense_of_productDense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.branchProductColour_dense_of_productDense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

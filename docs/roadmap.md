@@ -214,9 +214,14 @@ for dependencies that are currently supplied implicitly.
    constructs it from a parent decoder; for an actual ordered forest and a
    branch at the first root, the free nodes are exactly the other components.
    A default boring branch exists, while the induction may need a different
-   branch chosen by the coloring argument. Relating this evolution to the
-   lower-dimensional forest theorem and proving the branch diagonalization
-   and coloring step remain open.
+   branch chosen by the coloring argument. `ForestWithout` constructs the
+   actual reduced forest and identifies its ordered evolution with the
+   branch-conditioned system. `BranchRootTuple` and `BranchReflect` adjoin
+   and reflect the branch, proving equivalence of joint boringness.
+   `BranchConditionedDense` applies the lower-dimensional dense theorem to
+   the original coloring pulled back along that branch. The coloring-selected
+   branch, its diagonalization, and the rest of the dimension step remain
+   open.
    Review the manuscript correspondence, then continue with the local
    refinement and dimension induction.
 4. Define full schemes and subscheme composition, check the projection

@@ -2854,5 +2854,40 @@
     "blob": "c3cc1f24a0a682a00e15e8eca9fd26403325f348",
     "status": "relative",
     "marker": "free nodes are other forest components"
+  },
+  {
+    "path": "BoringMilliken/ForestWithout.lean",
+    "declaration": "BoringMilliken.OrderedForest.rightForestEvolution_eq_relabel",
+    "blob": "c6553d56d2525c2ccdef48e123f5fa6180a7c3ad",
+    "status": "relative",
+    "marker": "conditioned evolution realized by the remaining forest"
+  },
+  {
+    "path": "BoringMilliken/BranchRootTuple.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchConditioning.adjoinBranch",
+    "blob": "d82cb394424a1edf5b21509b74ebc9b6a4ae8662",
+    "status": "relative",
+    "marker": "adjoin branch to conditioned boring root tuple"
+  },
+  {
+    "path": "BoringMilliken/BranchReflect.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchConditioning.free_boring_iff_ambient",
+    "blob": "854babd34160ce154fbb9c673b334df089d91d57",
+    "status": "relative",
+    "marker": "conditioned boringness iff ambient boringness"
+  },
+  {
+    "path": "BoringMilliken/BranchConditionedDense.lean",
+    "declaration": "BoringMilliken.OrderedForest.branchConditioned_boring_iff_ambient",
+    "blob": "9d686d65f624e88d6faa4993a1aa99aef5fddff0",
+    "status": "relative",
+    "marker": "actual forest conditioned tuple equivalence"
+  },
+  {
+    "path": "BoringMilliken/BranchConditionedDense.lean",
+    "declaration": "BoringMilliken.OrderedForest.branchProductColour_dense_of_productDense",
+    "blob": "9d686d65f624e88d6faa4993a1aa99aef5fddff0",
+    "status": "relative",
+    "marker": "lower-dimensional density for the branch coloring"
   }
 ]

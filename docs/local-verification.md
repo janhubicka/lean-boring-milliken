@@ -493,3 +493,36 @@ historical plus new local reports. The full standard Lake build, a fresh
 whole-project axiom audit, the precise identification needed to invoke the
 lower-dimensional forest theorem, and the coloring and diagonalization
 steps remain open.
+
+
+## The conditioned forest and the induced coloring
+
+`ForestWithout` removes the branch's coordinate, constructs the induced
+ordered forest on the remaining original trees, transports the ordered
+safety predicate, and identifies its entire level evolution with the
+conditioned evolution after dependent child relabelling. `BranchRootTuple`
+adjoins the branch to a boring free root tuple. `BranchReflect` constructs
+free paths from ambient paths and proves that, when the branch and free
+roots cover the initial level and children have distinct targets, the
+free tuple is boring if and only if the corresponding ambient tuple with
+the branch is boring. `BranchConditionedDense` discharges those geometric
+conditions in an actual forest and applies the lower-dimensional product
+dense theorem to the original coloring pulled back along the branch.
+
+The local integration checks include an arbitrary two-tree ordered forest
+with an arbitrary boring system, using the established one-dimensional
+dense theorem, and a genuinely branching abstract two-root example with a
+coupled at-most-one-right safety rule. In the latter the branch goes right
+and another right choice is rejected. All new exported declarations were
+locally kernel checked using the pinned-source reconstruction and directly
+checked against the transitive whitelist in
+`docs/local-conditioned-forest-axioms.txt`. In addition, a fresh partial
+audit of 766 `CheckCore` declarations passed the same whitelist; its report
+is `docs/local-core-nondensity-axioms.txt`, and its exact query source is
+generated from `CheckCore.lean` by `scripts/make_nondensity_axiom_audit.py`.
+That partial audit omits the density, abstract projection and generic fusion
+declarations. The complete manuscript crosswalk combines these 766 fresh
+reports with 15 historical reports for those omitted declarations. This is
+not a fresh whole-project audit or a full standard Lake build. The branch
+diagonalization, stabilization and remaining dimension induction, as well as
+the concrete Ellentuck instance, are open.
