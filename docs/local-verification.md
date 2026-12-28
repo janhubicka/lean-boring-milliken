@@ -627,3 +627,37 @@ partial non-density core audit now checks 892 declarations; 15 density,
 projection and generic fusion declarations still use historical reports in
 the manuscript crosswalk. The standard full Lake build and a fresh complete
 project-wide axiom audit remain pending.
+
+## Stabilization: default branches and common cones
+
+`DefaultBeforeFree` completes an arbitrary jointly boring free path family
+while preserving every selected path and every default path to its left. It
+applies this to a family of actual boring base tuples and defines their
+ambient colour vector after the common free extension. No independent-choice
+assumption is used. `DefaultBranchConditioning` proves the equivalent
+one-level and finite-path compatibility for a default conditioned branch,
+and constructs the corresponding actual ambient boring tuples.
+
+`FreeConeSelection` constructs a common ordered free evolution from an
+arbitrary finite set of roots: every default branch to the left conditions the
+same free system. `ConeForestGeometry` constructs actual ambient cone trees
+above a product and identifies their synchronized products with original
+coordinatewise descendants. `ForestConeSelection` proves that selected
+root-set nodes are exactly the corresponding actual ambient cones.
+`DefaultBranchVector` and `RootSetDefaultVector` package the finite colour
+vector and apply the lower-dimensional strong theorem, assuming the relevant
+free boring tuples have been identified with the actual cone-forest tuples.
+They do not yet establish that identification, the protected local refinement,
+or the fusion that produces a stable strong product.
+
+Local checks include a coupled at-most-one-right system, where a free right
+move is compatible with an earlier default but not with an earlier right
+move; a genuinely branching three-root coupled system with two default
+branches sharing a cone; and finite-vector applications of the established
+one-dimensional strong theorem. All 55 new exported declarations passed
+transitive axiom checks in `docs/local-stabilization-components-axioms.txt`.
+The fresh partial non-density core audit checks 947 declarations; the same 15
+density, projection and generic fusion declarations use historical reports
+in the manuscript crosswalk. A standard complete Lake build, a fresh complete
+project-wide axiom audit, the remaining stabilization construction, and the
+concrete Ellentuck-space instance remain pending.

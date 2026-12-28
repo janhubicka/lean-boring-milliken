@@ -1,3 +1,7 @@
+import BoringMilliken.DefaultBeforeFree
+import BoringMilliken.ForestConeSelection
+import BoringMilliken.RootSetDefaultVector
+import BoringMilliken.DefaultBranchVector
 import BoringMilliken.SelectedForestInduction
 import BoringMilliken.DimensionInduction
 import BoringMilliken.DenseImpliesStrong
@@ -1012,3 +1016,58 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.productStrong_succ_of_dense_and_stabilization
 #print axioms BoringMilliken.productSomewhereDense_succ_of_somewhereDense_and_stabilization
 #print axioms BoringMilliken.productStrong_positive_of_all_stabilizations
+#print axioms BoringMilliken.OrderedSafety.boring_insert_default_before
+#print axioms BoringMilliken.OrderedSafety.boring_of_insert
+#print axioms BoringMilliken.OrderedSafety.boring_insert_default_before_iff
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.unconditionedFreeEvolution
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.default_free_boring_iff
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.unconditionPaths
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.conditionPaths
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.unconditionPaths_induced
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.conditionPaths_induced
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.unconditionPaths_boring_iff
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.conditionPaths_boring_iff
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.default_free_rootTuple_boring_iff
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.defaultAdjoinBranch
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.defaultAdjoinBranch_branch
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.defaultAdjoinBranch_free
+#print axioms BoringMilliken.LevelEvolution.BranchConditioning.defaultBranchColour
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.defaultBranchConditioning_child
+#print axioms BoringMilliken.LevelEvolution.defaultBranchColourVector
+#print axioms BoringMilliken.OrderedForest.productStrong_defaultBranchColourVector
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.target
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.target_index
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.unconditionedEvolution
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.withDefaultBranch
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.withDefaultBranch_child
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.withDefaultBranch_unconditioned
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetNodes
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.mem_rootSetNodes
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetIndex
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetIndex_root
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetFreeCones
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.defaultPath_before_rootSet
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetDefaultBranch
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetDefaultBranch_child
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetDefaultBranch_unconditioned
+#print axioms BoringMilliken.LevelEvolution.ParentEdges.rootSetDefaultColourVector
+#print axioms BoringMilliken.OrderedForest.productStrong_rootSetDefaultVector
+#print axioms BoringMilliken.Forest.fullConeStrong
+#print axioms BoringMilliken.Forest.fullConeStrong_levels
+#print axioms BoringMilliken.Forest.fullConeStrong_root
+#print axioms BoringMilliken.Forest.coneForest
+#print axioms BoringMilliken.Forest.ConeLevel
+#print axioms BoringMilliken.Forest.coneLevelEquiv
+#print axioms BoringMilliken.Forest.coneLevelEquiv_ancestor_iff
+#print axioms BoringMilliken.Forest.coneForest_root_value
+#print axioms BoringMilliken.Forest.coneTreeLevelEquiv
+#print axioms BoringMilliken.Forest.coneProductLevelEquiv
+#print axioms BoringMilliken.OrderedForest.rootSetNodes_iff_ambient_cones
+#print axioms BoringMilliken.OrderedForest.productLevelRootIndices
+#print axioms BoringMilliken.OrderedForest.productLevelRootIndices_mem
+#print axioms BoringMilliken.OrderedForest.fullCone_selectedNodes_eq_rootSet
+#print axioms BoringMilliken.LevelEvolution.complete_paths_before_domain
+#print axioms BoringMilliken.LevelEvolution.RootTuple.default_branch_compatible_image
+#print axioms BoringMilliken.LevelEvolution.RootTuple.default_branch_compatible_family
+#print axioms BoringMilliken.LevelEvolution.RootTuple.exists_default_branch_colour_vector

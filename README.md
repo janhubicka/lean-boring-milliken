@@ -67,6 +67,11 @@ See `docs/local-verification.md` for the precise boundary.
   `SelectedForestInduction` now applies lower-dimensional density to an actual
   selected strong forest, leaving the stabilizing strong product as the
   remaining unproved induction input.
+  `DefaultBeforeFree` and `DefaultBranchConditioning` prove the ordered-safe
+  compatibility of free paths with all default branches to their left.
+  `FreeConeSelection`, `ConeForestGeometry`, and `RootSetDefaultVector` build
+  the common free-cone geometry and the finite colour vector; the actual
+  boring-tuple identification, local refinement, and fusion remain open.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child

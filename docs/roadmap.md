@@ -235,6 +235,15 @@ for dependencies that are currently supplied implicitly.
    induction input is the construction of the stabilizing strong product from
    the lower-dimensional strong theorem. Review manuscript correspondence and
    complete that refinement and fusion.
+   `DefaultBeforeFree` completes jointly boring free paths while preserving
+   defaults for every compatible base, and `DefaultBranchConditioning` proves
+   the same compatibility for finite path families. `FreeConeSelection`
+   constructs one shared ordered cone evolution for any finite root set;
+   `ConeForestGeometry` supplies actual product cones, and
+   `RootSetDefaultVector` applies the lower-dimensional strong theorem to the
+   finite vector after a boring-tuple identification. Prove that identification
+   for the manuscript's selected cone family, then build and fuse the
+   protected refinements.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

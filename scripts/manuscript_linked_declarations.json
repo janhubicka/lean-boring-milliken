@@ -3106,5 +3106,103 @@
     "blob": "5ee01716615603b44dcdaecdb5752a7d30143845",
     "status": "relative",
     "marker": "positive-dimensional strong products assuming stabilization in all dimensions"
+  },
+  {
+    "path": "BoringMilliken/DefaultBranchConditioning.lean",
+    "declaration": "BoringMilliken.OrderedSafety.boring_insert_default_before_iff",
+    "blob": "7ed411c88cc11c8c783aab92567423a155195135",
+    "status": "relative",
+    "marker": "default insertion before a boring free prescription preserves and reflects boringness"
+  },
+  {
+    "path": "BoringMilliken/DefaultBranchConditioning.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchConditioning.default_free_boring_iff",
+    "blob": "7ed411c88cc11c8c783aab92567423a155195135",
+    "status": "relative",
+    "marker": "default branch conditioning preserves the free boring predicate"
+  },
+  {
+    "path": "BoringMilliken/DefaultBranchConditioning.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchConditioning.default_free_rootTuple_boring_iff",
+    "blob": "7ed411c88cc11c8c783aab92567423a155195135",
+    "status": "relative",
+    "marker": "default branch conditioning preserves joint boringness of finite free paths"
+  },
+  {
+    "path": "BoringMilliken/DefaultBranchConditioning.lean",
+    "declaration": "BoringMilliken.LevelEvolution.BranchConditioning.defaultAdjoinBranch",
+    "blob": "7ed411c88cc11c8c783aab92567423a155195135",
+    "status": "relative",
+    "marker": "adjoin a default branch to an unconditioned boring free tuple"
+  },
+  {
+    "path": "BoringMilliken/DefaultBeforeFree.lean",
+    "declaration": "BoringMilliken.LevelEvolution.complete_paths_before_domain",
+    "blob": "247a15a1ae59289760ceac91157effafa79ed2db",
+    "status": "relative",
+    "marker": "complete a boring free family while all sources to its left follow defaults"
+  },
+  {
+    "path": "BoringMilliken/DefaultBeforeFree.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.default_branch_compatible_family",
+    "blob": "247a15a1ae59289760ceac91157effafa79ed2db",
+    "status": "relative",
+    "marker": "one completion gives boring default-branch extensions above a family of compatible bases"
+  },
+  {
+    "path": "BoringMilliken/DefaultBeforeFree.lean",
+    "declaration": "BoringMilliken.LevelEvolution.RootTuple.exists_default_branch_colour_vector",
+    "blob": "247a15a1ae59289760ceac91157effafa79ed2db",
+    "status": "relative",
+    "marker": "original ambient tuple colours form a vector after one jointly boring free extension"
+  },
+  {
+    "path": "BoringMilliken/FreeConeSelection.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.rootSetFreeCones",
+    "blob": "75f966ad4bae1718e6a60c0ce1194358323357d1",
+    "status": "relative",
+    "marker": "selected roots share an ordered free-cone evolution"
+  },
+  {
+    "path": "BoringMilliken/FreeConeSelection.lean",
+    "declaration": "BoringMilliken.LevelEvolution.ParentEdges.rootSetDefaultBranch_unconditioned",
+    "blob": "75f966ad4bae1718e6a60c0ce1194358323357d1",
+    "status": "relative",
+    "marker": "default branches to the left share exactly one free evolution"
+  },
+  {
+    "path": "BoringMilliken/ConeForestGeometry.lean",
+    "declaration": "BoringMilliken.Forest.coneForest",
+    "blob": "9bad6662477c42697ec156d1d869ff698c587ad7",
+    "status": "relative",
+    "marker": "actual full cones form a forest of pruned ambient trees"
+  },
+  {
+    "path": "BoringMilliken/ConeForestGeometry.lean",
+    "declaration": "BoringMilliken.Forest.coneProductLevelEquiv",
+    "blob": "9bad6662477c42697ec156d1d869ff698c587ad7",
+    "status": "relative",
+    "marker": "actual cone products correspond to ambient tuples extending the base"
+  },
+  {
+    "path": "BoringMilliken/ForestConeSelection.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetNodes_iff_ambient_cones",
+    "blob": "0d3dabb285abbf0bc714efd0c4ed01aa8028beb5",
+    "status": "relative",
+    "marker": "selected root-set levels are exactly the actual ambient cones"
+  },
+  {
+    "path": "BoringMilliken/ForestConeSelection.lean",
+    "declaration": "BoringMilliken.OrderedForest.fullCone_selectedNodes_eq_rootSet",
+    "blob": "0d3dabb285abbf0bc714efd0c4ed01aa8028beb5",
+    "status": "relative",
+    "marker": "the selected cone levels match the root-set sublevels"
+  },
+  {
+    "path": "BoringMilliken/RootSetDefaultVector.lean",
+    "declaration": "BoringMilliken.OrderedForest.productStrong_rootSetDefaultVector",
+    "blob": "2451a1cddf47f68b922651f633fcdc71e259a047",
+    "status": "relative",
+    "marker": "lower-dimensional strong theorem homogenizes the common-cone vector after tuple identification"
   }
 ]
