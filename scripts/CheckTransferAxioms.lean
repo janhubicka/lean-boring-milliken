@@ -1,0 +1,23 @@
+import BoringMilliken.DefaultStrongTransfer
+
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolutionNode_injective
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_decoded_ancestor
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_extends_iff_ancestor
+#print axioms BoringMilliken.OrderedForest.nodeBoring_enum_iff
+#print axioms BoringMilliken.OrderedForest.rootTuple_eq_const
+#print axioms BoringMilliken.OrderedForest.originalSingleRoot
+#print axioms BoringMilliken.OrderedForest.boringNodeRootTuple
+#print axioms BoringMilliken.OrderedForest.boringRootTuple_node
+#print axioms BoringMilliken.OrderedForest.originalBoringRootColour
+#print axioms BoringMilliken.OrderedForest.originalBoringRootColour_node
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_fullLift
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_fullLift_from_boundary
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_transfer_homogeneous
+#print axioms BoringMilliken.OrderedForest.oneTree_somewhereDense
+#print axioms BoringMilliken.OrderedForest.rootColourToNodeColour
+#print axioms BoringMilliken.OrderedForest.originalBoringRootColour_rootColourToNodeColour
+#print axioms BoringMilliken.OrderedForest.oneTree_somewhereDense_roots
+#print axioms BoringMilliken.OrderedForest.oneTree_product_somewhereDense
+#print axioms BoringMilliken.oneDimensional_product_somewhereDense
+#print axioms BoringMilliken.productSomewhereDense_one
+#print axioms BoringMilliken.productDense_one

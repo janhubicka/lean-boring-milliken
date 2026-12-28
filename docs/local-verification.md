@@ -365,11 +365,39 @@ the selected active domain; all active endpoints are preserved. The
 the boundary hypothesis for a one-coordinate default strong tree. A local
 example checks two nontrivial gaps starting above the ambient root.
 
-This does not yet extend the lifted map to the entire ambient source level
-or prove preservation of the homogeneous-witness statement. Those steps and
-the preceding boundary-map composition remain open. All seven new exported
-declarations were locally kernel checked using the pinned-source
+At this checkpoint the full ambient completion and homogeneous-witness
+transfer had not yet been proved; the next section records the
+one-coordinate construction. All seven new exported declarations were
+locally kernel checked using the pinned-source
 reconstruction and separately passed the transitive axiom whitelist in
 `docs/local-strong-lift-axioms.txt`. The manuscript crosswalk combines these
 results with earlier checkpoint reports, rather than a new whole-project
 audit. The standard complete Lake build of this snapshot remains pending.
+
+
+## The one-dimensional witness transfer
+
+`DefaultStrongFullLift` safely completes a lifted selected path family and,
+after composing with the previous strong-subtree boundary, gives a full
+boring ambient map with exactly the selected endpoints. In one coordinate,
+`DefaultStrongTransfer` shows that every boring immediate successor of the
+base enters the boundary, corresponds to a boring selected successor, and
+has the same final color under the completed ambient map. It transfers a
+selected homogeneous witness to the original forest without an additional
+default-stability assumption. The result is then expressed for arbitrary
+level-indexed product colorings and arbitrary one-coordinate forests.
+
+`productSomewhereDense_one` is the unconditional SD statement in the
+ordered-forest product interface, with source level one above its base;
+`productDense_one` applies the existing SD-to-DS implication. The general
+homogeneity transfer for arbitrary product strong subtrees and the concrete
+boring-scheme Ellentuck instance remain open. Correspondence with the exact
+manuscript assumptions and a complete standard Lake build also remain to be
+reviewed.
+
+All 21 new exported declarations were kernel checked locally using the
+pinned-source reconstruction and separately passed the transitive axiom
+whitelist in `docs/local-transfer-axioms.txt`. The manuscript crosswalk
+combines these results with previous checkpoint reports. The local rebuild
+uses reduced-import Mathlib facades; it is not a full Lake build or a fresh
+whole-project axiom audit.

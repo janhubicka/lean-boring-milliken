@@ -1,0 +1,35 @@
+'BoringMilliken.OrderedForest.defaultStrongEvolutionNode_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongEvolution_decoded_ancestor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongEvolution_extends_iff_ancestor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.nodeBoring_enum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootTuple_eq_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.originalSingleRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringNodeRootTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringRootTuple_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.originalBoringRootColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.originalBoringRootColour_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongEvolution_fullLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongEvolution_fullLift_from_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.defaultStrongEvolution_transfer_homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.oneTree_somewhereDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootColourToNodeColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.originalBoringRootColour_rootColourToNodeColour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.oneTree_somewhereDense_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.oneTree_product_somewhereDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.oneDimensional_product_somewhereDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productSomewhereDense_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productDense_one' depends on axioms: [propext, Classical.choice, Quot.sound]

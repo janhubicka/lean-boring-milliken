@@ -2637,5 +2637,61 @@
     "blob": "5e99fd0fbd51d912fbb86dad22bf4983e73c0871",
     "status": "partial",
     "marker": "finite default-tree paths lift to ambient paths"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongAncestor.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_extends_iff_ancestor",
+    "blob": "c443eadf1186d90ea2dc3cf2a10a20796ec3e96b",
+    "status": "partial",
+    "marker": "selected one-tree ancestor comparison"
+  },
+  {
+    "path": "BoringMilliken/NodeBoringIndex.lean",
+    "declaration": "BoringMilliken.OrderedForest.nodeBoring_enum_iff",
+    "blob": "a562d7f6ad972bba9faa6dfd30825b0892fd8fc0",
+    "status": "partial",
+    "marker": "one-tree ambient node and tuple boringness"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongFullLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_fullLift_from_boundary",
+    "blob": "8f3ff0d26ef3878bdb62d396719db164362d7b1f",
+    "status": "partial",
+    "marker": "one-tree full ambient lift from boundary"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongTransfer.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_transfer_homogeneous",
+    "blob": "41ad2c5e21e45e653bb1b240e7fb67de22de6d95",
+    "status": "partial",
+    "marker": "one-tree homogeneous witness transfer"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongTransfer.lean",
+    "declaration": "BoringMilliken.OrderedForest.oneTree_product_somewhereDense",
+    "blob": "41ad2c5e21e45e653bb1b240e7fb67de22de6d95",
+    "status": "partial",
+    "marker": "one-tree somewhere-dense endpoint map"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongTransfer.lean",
+    "declaration": "BoringMilliken.oneDimensional_product_somewhereDense",
+    "blob": "41ad2c5e21e45e653bb1b240e7fb67de22de6d95",
+    "status": "partial",
+    "marker": "one-dimensional somewhere-dense endpoint map"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongTransfer.lean",
+    "declaration": "BoringMilliken.productSomewhereDense_one",
+    "blob": "41ad2c5e21e45e653bb1b240e7fb67de22de6d95",
+    "status": "partial",
+    "marker": "universal one-dimensional somewhere-dense statement"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongTransfer.lean",
+    "declaration": "BoringMilliken.productDense_one",
+    "blob": "41ad2c5e21e45e653bb1b240e7fb67de22de6d95",
+    "status": "partial",
+    "marker": "universal one-dimensional dense statement"
   }
 ]
