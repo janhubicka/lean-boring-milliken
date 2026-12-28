@@ -251,11 +251,11 @@ for dependencies that are currently supplied implicitly.
    the actual chosen product's root and boundary paths, completes them to a
    boring ambient strong product, and preserves initial approximations when
    the level sequence fixes them. Sources to the left follow the original
-   defaults. A selected boundary endpoint is present provided its source lies
-   on the completed boundary. Prove this boundary condition inductively,
-   identify the whole chosen product in the completed one, and connect the
-   construction to arbitrary-level cone refinements. Then prove preservation
-   of earlier stability requirements and fuse the refinements.
+   defaults. `FreeConeInclusion` proves the boundary condition inductively,
+   then proves the converse: on the free cones the completed product is
+   exactly the chosen product, and the boundary endpoint maps agree. Connect
+   the construction to an arbitrary-level protected graft. Then prove
+   preservation of earlier stability requirements and fuse the refinements.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

@@ -1,3 +1,4 @@
+import BoringMilliken.FreeConeInclusion
 import BoringMilliken.FreeConeCompletion
 import BoringMilliken.FreeConeStrongCompletion
 import BoringMilliken.ProtectedInitialLevels
@@ -1191,3 +1192,26 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_protects_initial
 #print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_contains
 #print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_default
+
+#print axioms BoringMilliken.OrderedForest.FreeSelectedLevelIncluded
+#print axioms BoringMilliken.OrderedForest.freeParent_index
+#print axioms BoringMilliken.OrderedForest.freeIndex_root_component
+#print axioms BoringMilliken.OrderedForest.freeShiftedRoot_index
+#print axioms BoringMilliken.OrderedForest.freeAncestor_iff
+#print axioms BoringMilliken.OrderedForest.freeBoundary_image_of_selectedLevelIncluded
+#print axioms BoringMilliken.OrderedForest.freeBoundary_reflect_of_selectedLevel_reflect
+#print axioms BoringMilliken.OrderedForest.selectedLevel_succ_boundary_endpoint
+#print axioms BoringMilliken.OrderedForest.freeStrongRootTuple_component
+#print axioms BoringMilliken.OrderedForest.strongAmbientRootTuple_mem
+#print axioms BoringMilliken.OrderedForest.selectedRoot_unique_of_component
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_zero
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_zero_iff
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_succ
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_all
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_included
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_contains_selected
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_succ_iff
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_iff
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_carrier_iff
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_iff
+#print axioms BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_endpoint_exact

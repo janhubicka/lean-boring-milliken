@@ -713,11 +713,10 @@ level sequence fixes the first `N` levels, `ProtectedInitialLevels` proves
 that the whole `N`th finite approximation is fixed. It also provides an
 increasing sequence with an arbitrary protected prefix and later gaps.
 
-The selected boundary endpoint is proved to belong to the completed product
-only when its source is on the corresponding completed boundary. Establishing
-that hypothesis inductively, the full inclusion of the chosen product, the
-arbitrary-level protected refinement, the preservation of prior stability
-requirements and the fusion are still open.
+At this checkpoint, the selected boundary endpoint was known to belong to
+the completed product only when its source lay on the corresponding completed
+boundary. The next checkpoint below discharges that hypothesis and identifies
+the selected product exactly.
 
 Local kernel checks include a genuinely branching at-most-one-right example:
 the free right choice survives the completion while two earlier roots follow
@@ -728,3 +727,23 @@ non-density audit covers 1053 declarations. Fifteen density, projection and
 generic fusion declarations in the manuscript crosswalk retain historical
 reports. As above, these checks used the reduced-import local reconstruction;
 the full standard Lake build and complete fresh audit remain pending.
+
+## Exact restriction to the free cones
+
+`FreeConeInclusion` proves by induction that every selected free-product
+level occurs in the completed ambient product, discharging the former
+boundary-membership assumption. It also proves the converse: the completed
+product has no additional nodes in the selected free cones. The resulting
+`freeConeCompletedProduct_carrier_iff` holds at every ambient height, and
+`freeConeCompletedProduct_boundary_endpoint_exact` identifies the boundary
+maps on the entire free boundary. The argument uses actual forest ancestry
+and uniqueness of strong successors; it does not assume independent choices.
+
+An integration check invokes the proved one-dimensional strong theorem,
+completes its monochromatic cone product, and checks exact carrier agreement.
+All 22 new declarations passed their direct axiom report. The fresh partial
+non-density audit covers 1075 declarations; 15 density, projection and generic
+fusion declarations in the crosswalk retain historical reports. These checks
+again use the reduced-import local reconstruction, not a complete Lake build.
+The arbitrary-level protected graft, preservation of earlier stability
+requirements, fusion, and the concrete Ellentuck instance remain open.

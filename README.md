@@ -79,10 +79,10 @@ See `docs/local-verification.md` for the precise boundary.
   from the first-component order. `FreeConeProductCompletion` completes an
   actual boring cone product to a boring ambient strong product, keeps fixed
   initial levels, and follows defaults to the left of active selected paths.
-  Identifying the whole selected product inside the completed product at an
-  arbitrary ambient level, preserving earlier requirements, and fusion remain
-  open; selected boundary endpoints are known to be present when their
-  sources are on the corresponding completed-product boundary.
+  `FreeConeInclusion` proves that its restriction to the free cones is exactly
+  the chosen product, including all boundary endpoint maps. Grafting this
+  construction above an arbitrary ambient level, preserving earlier
+  requirements, and fusion remain open.
 * `Forest` and `ForestEnumeration`: a bridge to actual `Milliken.AmbientTree`
   nodes and edges. Coherent level enumerations are derived from the given
   coordinate and local child orders; both the parent-block order and the child

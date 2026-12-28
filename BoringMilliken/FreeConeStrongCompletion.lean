@@ -6,8 +6,9 @@ import BoringMilliken.SelectedForestPaths
 Complete every chosen free gap in the original forest, and use the existing
 strong-tree path construction to obtain an actual boring strong product.
 The selected free paths and all default paths to their left are retained.
-Showing that these data are supplied by a particular strong cone product,
-and protecting the original finite prefix, remain separate obligations.
+`FreeConeProductCompletion` supplies these data for an actual strong cone
+product and protects a fixed initial prefix. Grafting at an arbitrary ambient
+level and fusion remain separate obligations.
 -/
 namespace BoringMilliken
 namespace OrderedForest

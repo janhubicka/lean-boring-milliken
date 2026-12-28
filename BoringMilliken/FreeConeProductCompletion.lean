@@ -7,9 +7,9 @@ Complete the actual selected root tuple and every selected boundary gap,
 then build an ambient boring strong product. Selected boundary endpoints
 are retained whenever their sources are on the ambient product boundary;
 earlier left-hand boundaries use the original default paths. The general
-identification of the resulting product with a prescribed cone product,
-and the local refinement and fusion at an arbitrary ambient level, remain
-separate obligations.
+identification of the resulting product with a prescribed cone product is
+proved separately in `FreeConeInclusion`. The local refinement and fusion at
+an arbitrary ambient level remain separate obligations.
 -/
 namespace BoringMilliken
 namespace OrderedForest

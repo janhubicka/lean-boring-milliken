@@ -1,0 +1,52 @@
+'BoringMilliken.OrderedForest.FreeSelectedLevelIncluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeParent_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeIndex_root_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeShiftedRoot_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeAncestor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.freeBoundary_image_of_selectedLevelIncluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeBoundary_reflect_of_selectedLevel_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedLevel_succ_boundary_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeStrongRootTuple_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongAmbientRootTuple_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedRoot_unique_of_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_included' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_contains_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_succ_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_carrier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_endpoint_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

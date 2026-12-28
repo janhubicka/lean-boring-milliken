@@ -3355,21 +3355,21 @@
   {
     "path": "BoringMilliken/FreeConeStrongCompletion.lean",
     "declaration": "BoringMilliken.OrderedForest.freeCompletedStrongProduct_boring",
-    "blob": "af7bcf85321cc24a11667de79d430b6a633b9f43",
+    "blob": "02427926e490242ee1c10e26bb8840e7b6c2fce8",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, free cone completion"
   },
   {
     "path": "BoringMilliken/FreeConeStrongCompletion.lean",
     "declaration": "BoringMilliken.OrderedForest.freeCompletedStrongProduct_boundary_default",
-    "blob": "af7bcf85321cc24a11667de79d430b6a633b9f43",
+    "blob": "02427926e490242ee1c10e26bb8840e7b6c2fce8",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, free cone completion"
   },
   {
     "path": "BoringMilliken/FreeConeStrongCompletion.lean",
     "declaration": "BoringMilliken.OrderedForest.freeCompletedStrongProduct_selected_mem",
-    "blob": "af7bcf85321cc24a11667de79d430b6a633b9f43",
+    "blob": "02427926e490242ee1c10e26bb8840e7b6c2fce8",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, free cone completion"
   },
@@ -3425,36 +3425,134 @@
   {
     "path": "BoringMilliken/FreeConeProductCompletion.lean",
     "declaration": "BoringMilliken.OrderedForest.freeConeCompletedRoot_selected",
-    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "blob": "2490677deda23096960cec0f926bbb64b6c9661a",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, free cone completion"
   },
   {
     "path": "BoringMilliken/FreeConeProductCompletion.lean",
     "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_boring",
-    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "blob": "2490677deda23096960cec0f926bbb64b6c9661a",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, free cone completion"
   },
   {
     "path": "BoringMilliken/FreeConeProductCompletion.lean",
     "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_protects_initial",
-    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "blob": "2490677deda23096960cec0f926bbb64b6c9661a",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, free cone completion"
   },
   {
     "path": "BoringMilliken/FreeConeProductCompletion.lean",
     "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_contains",
-    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "blob": "2490677deda23096960cec0f926bbb64b6c9661a",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, free cone completion"
   },
   {
     "path": "BoringMilliken/FreeConeProductCompletion.lean",
     "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_default",
-    "blob": "6ab5b9150456d9d1640a3b509db46e86ba6bc280",
+    "blob": "2490677deda23096960cec0f926bbb64b6c9661a",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, free cone completion"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeParent_index",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeShiftedRoot_index",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeAncestor_iff",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeBoundary_image_of_selectedLevelIncluded",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeBoundary_reflect_of_selectedLevel_reflect",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedLevel_succ_boundary_endpoint",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeStrongRootTuple_component",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_zero_iff",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_all",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_included",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_selectedLevel_iff",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_carrier_iff",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_iff",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
+  },
+  {
+    "path": "BoringMilliken/FreeConeInclusion.lean",
+    "declaration": "BoringMilliken.OrderedForest.freeConeCompletedProduct_boundary_endpoint_exact",
+    "blob": "14a28ff031184d871cd12e8dc6d21748a8effd4f",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, exact restriction to selected free cones"
   }
 ]
