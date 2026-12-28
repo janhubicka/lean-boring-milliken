@@ -1,3 +1,11 @@
+import BoringMilliken.SelectedPathTuples
+import BoringMilliken.BoringConeRefinementTuples
+import BoringMilliken.StableTupleExtension
+import BoringMilliken.BoringConeRefinementDefault
+import BoringMilliken.PartialConeRefinement
+import BoringMilliken.PartialConeVectorRefinement
+import BoringMilliken.BoringConeRefinementBoundary
+import BoringMilliken.PartialConeBoundary
 import BoringMilliken.ActivePathCompletion
 import BoringMilliken.AllLevelPaths
 import BoringMilliken.ProtectedGapGeometry
@@ -1358,3 +1366,29 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.boringConeRefinementRootMap_injective
 #print axioms BoringMilliken.OrderedForest.boringConeRefinementRootMap_image_iff
 #print axioms BoringMilliken.OrderedForest.boringConeRefinementRootMap_tuple_ambient_iff
+
+#print axioms BoringMilliken.OrderedForest.selectedPathIndex
+#print axioms BoringMilliken.OrderedForest.selectedPathIndex_ambient
+#print axioms BoringMilliken.OrderedForest.selectedPathTuple
+#print axioms BoringMilliken.OrderedForest.selectedPathTuple_ambient
+#print axioms BoringMilliken.OrderedForest.selectedPathTuple_boring_iff
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementRootPaths
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementRootPaths_boring
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementRootPaths_selected
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementTuple
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementTuple_ambient
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementTuple_boring_iff
+#print axioms BoringMilliken.LevelEvolution.DefaultStableAt
+#print axioms BoringMilliken.LevelEvolution.DefaultStableAt.extend_default
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementRootPaths_left_default
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementRootPaths_left_default_original
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementRootMap_left_default
+#print axioms BoringMilliken.OrderedForest.boringConeRefinementRootMap_preserves_stableAt
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_left
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_root_default
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_preserves_stableAt
+#print axioms BoringMilliken.OrderedForest.partialCone_aligned_vector_protected_refinement
+#print axioms BoringMilliken.OrderedForest.boringConeRefinement_tail_boundary_default
+#print axioms BoringMilliken.OrderedForest.firstComponent_before_other
+#print axioms BoringMilliken.OrderedForest.partialCone_freeIndex_other_component
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_tail_boundary_default

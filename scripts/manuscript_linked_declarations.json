@@ -3855,5 +3855,138 @@
     "blob": "9a26d04a5bdd76b4756d174025c37356fde80b01",
     "status": "partial",
     "marker": "observation:refine and claim:stabilize, protected graft"
+  },
+  {
+    "path": "BoringMilliken/SelectedPathTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedPathTuple_ambient",
+    "blob": "6b5368f2f6c58f3d25aa491998aedca39596cbf1",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/SelectedPathTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedPathTuple_boring_iff",
+    "blob": "6b5368f2f6c58f3d25aa491998aedca39596cbf1",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinementTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootPaths_selected",
+    "blob": "4d4bbe3cbe07b61b6becd0c7af6488e5501c2d41",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinementTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementTuple",
+    "blob": "4d4bbe3cbe07b61b6becd0c7af6488e5501c2d41",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinementTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementTuple_ambient",
+    "blob": "4d4bbe3cbe07b61b6becd0c7af6488e5501c2d41",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinementTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementTuple_boring_iff",
+    "blob": "4d4bbe3cbe07b61b6becd0c7af6488e5501c2d41",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/StableTupleExtension.lean",
+    "declaration": "BoringMilliken.LevelEvolution.DefaultStableAt",
+    "blob": "dd5cf952f1132c295f8e4b80bc58fa40be35a236",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/StableTupleExtension.lean",
+    "declaration": "BoringMilliken.LevelEvolution.DefaultStableAt.extend_default",
+    "blob": "dd5cf952f1132c295f8e4b80bc58fa40be35a236",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinementDefault.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootPaths_left_default_original",
+    "blob": "f6141cd657549aecdcf3e2f5a95d9ade10e35c34",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinementDefault.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootMap_left_default",
+    "blob": "f6141cd657549aecdcf3e2f5a95d9ade10e35c34",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinementDefault.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinementRootMap_preserves_stableAt",
+    "blob": "f6141cd657549aecdcf3e2f5a95d9ade10e35c34",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/PartialConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_left",
+    "blob": "c6d9119b9f70b2bd9001c8c35ea84712b9783f91",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/PartialConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_root_default",
+    "blob": "c6d9119b9f70b2bd9001c8c35ea84712b9783f91",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/PartialConeRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_preserves_stableAt",
+    "blob": "c6d9119b9f70b2bd9001c8c35ea84712b9783f91",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/PartialConeVectorRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialCone_aligned_vector_protected_refinement",
+    "blob": "8bfc45289ad1037a31179da9b0ac0e968fbe9b97",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/BoringConeRefinementBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringConeRefinement_tail_boundary_default",
+    "blob": "db0df4bdbb84497eee5420ec994703f078057eed",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/PartialConeBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.firstComponent_before_other",
+    "blob": "8ce9e267cbcab27695398224735922701c5c59c2",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/PartialConeBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialCone_freeIndex_other_component",
+    "blob": "8ce9e267cbcab27695398224735922701c5c59c2",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
+  },
+  {
+    "path": "BoringMilliken/PartialConeBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_tail_boundary_default",
+    "blob": "8ce9e267cbcab27695398224735922701c5c59c2",
+    "status": "partial",
+    "marker": "observation:refine and claim:stabilize, tuple and default-path refinement"
   }
 ]

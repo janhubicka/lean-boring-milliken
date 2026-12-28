@@ -260,9 +260,13 @@ for dependencies that are currently supplied implicitly.
    `AllLevelGraftExact` grafts the completed product onto the protected
    finite prefix and identifies the entire tail; `BoringConeRefinement`
    proves exact agreement with the originally chosen cones and constructs
-   the boring bijective root extension. Connect ambient tuple reflection to
-   tuple boringness in the refined product, then prove preservation of
-   earlier stability requirements and fuse the refinements.
+   the boring bijective root extension. `BoringConeRefinementTuples` proves
+   tuple boringness agrees in the refined product; `PartialConeVectorRefinement`
+   combines the homogeneous vector and the graft, retaining earlier ambient
+   stability at the root image. `PartialConeBoundary` proves that later
+   boundaries in the first component follow ambient defaults. Connect those
+   boundaries to all induced default paths, transfer stability into the
+   refined product and fuse the refinements.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the

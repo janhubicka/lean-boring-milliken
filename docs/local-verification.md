@@ -797,6 +797,35 @@ the order-sensitivity regression pass. The dependency-integrity check cannot
 run on the reconstructed dependencies because their Git metadata is absent;
 the complete standard Lake build and a complete fresh audit remain pending.
 
-The manuscript comparison between ambient and refined-product tuple
+At that checkpoint, the comparison between ambient and refined-product tuple
 boringness, preservation of earlier stability requirements, fusion and the
-concrete Ellentuck instance still need to be connected.
+concrete Ellentuck instance had not yet been connected.
+
+## Refined tuples and stability at the root image
+
+`SelectedPathTuples` supplies a reusable comparison for a boring full path
+map into an arbitrary selected strong-product level. Instantiating it with
+the protected root map, `BoringConeRefinementTuples` proves that a tuple's
+image is boring in the refined strong product exactly when the original
+tuple is boring; the actual ambient endpoints agree as well.
+
+`StableTupleExtension` proves that stability of one ambient boring tuple
+survives a jointly boring extension along the distinguished default path.
+`PartialConeVectorRefinement` combines a lower-dimensional homogeneous vector,
+the actual protected graft, refined tuple comparison, the default root map,
+and preservation of any earlier ambient stability at its root image.
+`PartialConeBoundary` additionally proves that each later selected boundary
+in the distinguished first component follows the original default path.
+The integration test instantiates the construction using the proved
+one-dimensional theorem and two aligned product prefixes, and checks the
+later default boundaries too. Linking those boundaries to all induced default
+paths and stability inside the refined product, general arbitrary-root-set
+realization, fusion, and the concrete Ellentuck instance remain open.
+
+All 25 new exported declarations passed their direct axiom audit; the fresh
+partial non-density audit covers 1227 declarations. The crosswalk checks 570
+exact source declarations, with 15 density, projection and generic fusion
+reports carried over from earlier checks. The module graph, root-only source
+hygiene, 13 checker tests, and order-sensitivity regression pass. As in the
+preceding checkpoint, this is a reduced-import local reconstruction: a full
+standard Lake build and dependency-pin verification remain pending.
