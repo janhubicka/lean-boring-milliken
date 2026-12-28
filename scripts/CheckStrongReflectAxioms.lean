@@ -1,0 +1,12 @@
+import BoringMilliken.DefaultStrongReflect
+
+#print axioms BoringMilliken.OrderedSafety.boring_singleton_of_some
+#print axioms BoringMilliken.OrderedForest.indexed_child_boring_of_nodeBoring
+#print axioms BoringMilliken.OrderedForest.indexed_parent_boring_of_nodeBoring
+#print axioms BoringMilliken.OrderedForest.indexed_child_nodeBoring_iff
+#print axioms BoringMilliken.OrderedForest.nodeBoring_ancestor
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_target_above
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_path_ancestor
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_edge_boring_of_target
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_nodeBoring_iff
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_boring_iff_ambient

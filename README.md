@@ -81,8 +81,10 @@ See `docs/local-verification.md` for the precise boundary.
   paths and obtains a homogeneous witness in the selected evolution. Its
   `NodeBoringPaths` and `DefaultStrongChild` prove that a selected boring
   root tuple represents an ambient boring node, so the witness uses the
-  original coloring directly. The converse boringness comparison and transfer
-  of the witness to the original forest remain open.
+  original coloring directly. `NodeBoringReflect` and
+  `DefaultStrongReflect` prove the converse in this one-coordinate default
+  subtree: selected and ambient boringness agree. Transfer of the witness
+  to the original forest remains open.
 * `Paths`: finite sequences of ordered levels, completion of induced maps,
   preservation of prescribed paths, and the default-path property. The variables
   have different child types at each node, with no global branching bound.

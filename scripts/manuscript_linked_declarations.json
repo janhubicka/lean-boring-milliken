@@ -2581,5 +2581,33 @@
     "blob": "b6e4820bbc401b8c44c08050a2578cd2931c8006",
     "status": "partial",
     "marker": "base case selected witness with original coloring"
+  },
+  {
+    "path": "BoringMilliken/NodeBoringReflect.lean",
+    "declaration": "BoringMilliken.OrderedForest.nodeBoring_ancestor",
+    "blob": "221bbeb693ea2bea39cef6f32c974b103ddfb352",
+    "status": "partial",
+    "marker": "ambient boring nodes are prefix closed"
+  },
+  {
+    "path": "BoringMilliken/NodeBoringReflect.lean",
+    "declaration": "BoringMilliken.OrderedForest.indexed_child_nodeBoring_iff",
+    "blob": "221bbeb693ea2bea39cef6f32c974b103ddfb352",
+    "status": "partial",
+    "marker": "ambient boring edge characterization"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongReflect.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_nodeBoring_iff",
+    "blob": "43554a87503d7d3ecfc4c7b4c2cdcc80ad48b277",
+    "status": "partial",
+    "marker": "default strong tree node boringness correspondence"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongReflect.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongEvolution_boring_iff_ambient",
+    "blob": "43554a87503d7d3ecfc4c7b4c2cdcc80ad48b277",
+    "status": "partial",
+    "marker": "default strong tree root-tuple boringness correspondence"
   }
 ]

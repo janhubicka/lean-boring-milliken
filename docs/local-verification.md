@@ -318,11 +318,35 @@ selected evolution denotes an ambient boring node. Consequently its
 homogeneous-witness theorem applies the original coloring directly, without
 claiming the selected witness has already transferred to the original forest.
 
-The converse, that every ambient boring node on a selected level is boring
-in the selected evolution, and transfer of homogeneous witnesses remain
-open. All 11 new exported declarations were locally kernel checked using
+At this checkpoint the converse comparison had not yet been proved; the
+next section records it. Transfer of homogeneous witnesses remains open.
+All 11 new exported declarations were locally kernel checked using
 the pinned-source reconstruction and separately passed the transitive axiom
 whitelist in `docs/local-strong-boring-axioms.txt`. The manuscript crosswalk
+combines these results with earlier checkpoint reports, rather than a new
+whole-project audit. The standard complete Lake build of this snapshot
+remains pending.
+
+
+## Boringness in the selected default tree
+
+`NodeBoringReflect` proves that every ancestor of an ambient boring node is
+boring and characterizes a boring child by its parent and its singleton
+incoming edge. `DefaultStrongReflect` proves that if a selected child is
+ambient boring, its induced singleton edge is boring. A selected path to an
+ambient boring node therefore has boring edges throughout. Using the unique
+selected root and parent decoder, it follows that, on every selected level of
+a one-coordinate default strong tree, a root tuple is boring in the induced
+evolution if and only if its represented ambient node is boring.
+
+This completes the one-dimensional default-subtree boringness comparison,
+not the homogeneous-witness transfer. The latter remains necessary for the
+manuscript's base case. The result also does not yet establish the general
+product or arbitrary boring strong-subtree comparison.
+
+All 10 new exported declarations were locally kernel checked using the
+pinned-source reconstruction and separately passed the transitive axiom
+whitelist in `docs/local-strong-reflect-axioms.txt`. The manuscript crosswalk
 combines these results with earlier checkpoint reports, rather than a new
 whole-project audit. The standard complete Lake build of this snapshot
 remains pending.

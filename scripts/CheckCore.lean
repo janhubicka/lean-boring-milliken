@@ -27,6 +27,8 @@ import BoringMilliken.StrongEvolutionRoots
 import BoringMilliken.DefaultStrongBase
 import BoringMilliken.NodeBoringPaths
 import BoringMilliken.DefaultStrongChild
+import BoringMilliken.NodeBoringReflect
+import BoringMilliken.DefaultStrongReflect
 import BoringMilliken.SafeInduced
 import BoringMilliken.ProductAssembly
 import BoringMilliken.MonotoneSafety
@@ -647,3 +649,14 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.defaultStrongBoringColour
 #print axioms BoringMilliken.OrderedForest.defaultStrongEvolutionColour_extend
 #print axioms BoringMilliken.OrderedForest.exists_defaultStrongEvolution_boring_homogeneous
+
+#print axioms BoringMilliken.OrderedSafety.boring_singleton_of_some
+#print axioms BoringMilliken.OrderedForest.indexed_child_boring_of_nodeBoring
+#print axioms BoringMilliken.OrderedForest.indexed_parent_boring_of_nodeBoring
+#print axioms BoringMilliken.OrderedForest.indexed_child_nodeBoring_iff
+#print axioms BoringMilliken.OrderedForest.nodeBoring_ancestor
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_target_above
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_path_ancestor
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_edge_boring_of_target
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_nodeBoring_iff
+#print axioms BoringMilliken.OrderedForest.defaultStrongEvolution_boring_iff_ambient

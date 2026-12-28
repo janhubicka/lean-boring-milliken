@@ -185,8 +185,9 @@ for dependencies that are currently supplied implicitly.
    homogeneous witness inside a selected default evolution.
    `NodeBoringPaths` and `DefaultStrongChild` show that selected boring root
    tuples are ambient boring nodes, so this witness uses the original
-   coloring. Prove the converse comparison and transfer the witness to the
-   original forest.
+   coloring. `DefaultStrongReflect` proves the converse: on selected levels,
+   one-coordinate default-tree boring root tuples are exactly the ambient
+   boring nodes. Transfer the homogeneous witness to the original forest.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the
