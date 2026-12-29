@@ -294,3 +294,18 @@ for dependencies that are currently supplied implicitly.
 Treat every new marker as partial until theorem fidelity, actual kernel
 checking and the transitive axiom whitelist have been established. The
 first manuscript part must receive only author TODOs and validation marks.
+
+### Geometric composition checkpoint
+
+`StrongProductComposition` lifts a strong tree of the identity-compressed
+selected strong tree into the original ambient tree, with exact carrier,
+source levels and ancestry. It proves the original-cone/selected-child
+correspondence directly from strongness. `FiniteStabilizationGeometry`
+realizes an entire finite chain as synchronized actual strong trees and
+identifies the final-state nodes, rank, ancestry, and protected initial
+carrier. `RefinementTupleGeometry` checks the projected tuple nodes and
+boringness of the roots of a two-step composite. Next prove joint boringness
+of the composed boundary maps (using the full-lift theorem), compare their
+induced safety and default paths with iterative relabelling, and construct
+the actual nested fusion. None of these remaining claims follows from
+carrier inclusion alone.

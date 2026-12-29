@@ -4590,5 +4590,194 @@
     "blob": "4a62b95aa07f64ede5e54b893393dcf684b2dced",
     "status": "partial",
     "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.Compressed",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.value",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.value_injective",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.value_le_iff",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.value_mem",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.value_level",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.child_above_unique",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.child_above_le",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.compose",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.compose_subset",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/StrongProductComposition.lean",
+    "declaration": "BoringMilliken.StrongComposition.compose_sourceLevel",
+    "blob": "d391bd5580a82bf142ec1b53cd4ef3d19a214f49",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientTrees",
+    "blob": "d31a15b0fa89cf9cdb20ec1ce5b9590e6d293a8e",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientTrees_levels",
+    "blob": "d31a15b0fa89cf9cdb20ec1ce5b9590e6d293a8e",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientNode",
+    "blob": "d31a15b0fa89cf9cdb20ec1ce5b9590e6d293a8e",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientNode_le_iff",
+    "blob": "d31a15b0fa89cf9cdb20ec1ce5b9590e6d293a8e",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientNode_injective",
+    "blob": "d31a15b0fa89cf9cdb20ec1ce5b9590e6d293a8e",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientNode_level",
+    "blob": "d31a15b0fa89cf9cdb20ec1ce5b9590e6d293a8e",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientNode_range",
+    "blob": "d31a15b0fa89cf9cdb20ec1ce5b9590e6d293a8e",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientNode_sourceLevel",
+    "blob": "d31a15b0fa89cf9cdb20ec1ce5b9590e6d293a8e",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientTrees_protected",
+    "blob": "d31a15b0fa89cf9cdb20ec1ce5b9590e6d293a8e",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedForestBoringTupleEquiv_val",
+    "blob": "87a86a1d2f4358cfcdfbefbff6f0d7947125c199",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.selected_rootIndex_coord",
+    "blob": "87a86a1d2f4358cfcdfbefbff6f0d7947125c199",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.ambientTuple_node",
+    "blob": "87a86a1d2f4358cfcdfbefbff6f0d7947125c199",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongAmbientRootTuple_node",
+    "blob": "87a86a1d2f4358cfcdfbefbff6f0d7947125c199",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.composeTrees",
+    "blob": "87a86a1d2f4358cfcdfbefbff6f0d7947125c199",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.composeTrees_levels",
+    "blob": "87a86a1d2f4358cfcdfbefbff6f0d7947125c199",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.composeTrees_root_boring",
+    "blob": "87a86a1d2f4358cfcdfbefbff6f0d7947125c199",
+    "status": "partial",
+    "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
   }
 ]

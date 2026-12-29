@@ -191,3 +191,6 @@ import BoringMilliken.FiniteStabilizationState
 import BoringMilliken.FiniteStabilizationStep
 import BoringMilliken.FiniteStabilization
 import BoringMilliken.StabilizationSchedule
+import BoringMilliken.StrongProductComposition
+import BoringMilliken.FiniteStabilizationGeometry
+import BoringMilliken.RefinementTupleGeometry

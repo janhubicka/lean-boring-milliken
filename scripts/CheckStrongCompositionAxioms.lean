@@ -1,0 +1,31 @@
+import BoringMilliken.StrongProductComposition
+import BoringMilliken.FiniteStabilizationGeometry
+import BoringMilliken.RefinementTupleGeometry
+
+#print axioms BoringMilliken.StrongComposition.Compressed
+#print axioms BoringMilliken.StrongComposition.value
+#print axioms BoringMilliken.StrongComposition.value_injective
+#print axioms BoringMilliken.StrongComposition.value_le_iff
+#print axioms BoringMilliken.StrongComposition.value_mem
+#print axioms BoringMilliken.StrongComposition.value_level
+#print axioms BoringMilliken.StrongComposition.child_above_unique
+#print axioms BoringMilliken.StrongComposition.child_above_le
+#print axioms BoringMilliken.StrongComposition.compose
+#print axioms BoringMilliken.StrongComposition.compose_subset
+#print axioms BoringMilliken.StrongComposition.compose_sourceLevel
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientTrees
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientTrees_levels
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientNode
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientNode_le_iff
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientNode_injective
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientNode_level
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientNode_range
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientNode_sourceLevel
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientTrees_protected
+#print axioms BoringMilliken.OrderedForest.selectedForestBoringTupleEquiv_val
+#print axioms BoringMilliken.OrderedForest.selected_rootIndex_coord
+#print axioms BoringMilliken.StabilizationState.Refinement.ambientTuple_node
+#print axioms BoringMilliken.OrderedForest.strongAmbientRootTuple_node
+#print axioms BoringMilliken.StabilizationState.Refinement.composeTrees
+#print axioms BoringMilliken.StabilizationState.Refinement.composeTrees_levels
+#print axioms BoringMilliken.StabilizationState.Refinement.composeTrees_root_boring

@@ -1,0 +1,53 @@
+'BoringMilliken.StrongComposition.Compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.value_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.value_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.value_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.value_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.child_above_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.child_above_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.compose_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.compose_sourceLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.ambientTrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.ambientTrees_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.ambientNode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.ambientNode_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.ambientNode_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.ambientNode_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.ambientNode_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.ambientNode_sourceLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.ambientTrees_protected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestBoringTupleEquiv_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selected_rootIndex_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.ambientTuple_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongAmbientRootTuple_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.composeTrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.composeTrees_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.composeTrees_root_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

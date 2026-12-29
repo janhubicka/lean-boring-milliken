@@ -928,3 +928,20 @@ every finite vector colour type. The module graph (193 production
 modules), root-only source hygiene, 13 checker tests, and order-sensitivity
 regression pass. The local checks use reduced imports; a full standard
 Lake build and dependency-pin verification remain pending.
+
+## Geometric strong-product composition
+
+The three new modules above are checked locally against the reduced-import
+reconstruction. The finite chain now yields actual ambient strong trees,
+with exact source-level images, inherited ancestry, injective projections,
+and full protection of the earlier initial carriers. Relabelling preserves
+the tuple indices exactly; the tuple pullback is geometric and the root
+of a two-step composite is boring. Joint boundary boringness and induced
+safety/default-path agreement are still open, as is the fusion limit.
+
+All 27 new named declarations passed a direct axiom audit. The fresh
+non-density audit covers 1341 declarations; the crosswalk checks 683
+exact source declarations, with 15 historical density/projection/generic
+fusion reports reused. Module graph (196 production modules), root-only
+source hygiene, 13 checker tests and order-sensitivity regression pass.
+Full standard Lake build and dependency-pin verification remain pending.
