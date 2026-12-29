@@ -1,3 +1,6 @@
+import BoringMilliken.FreeConeRestriction
+import BoringMilliken.PartialConeCoverage
+import BoringMilliken.PartialConeNewStability
 import BoringMilliken.StrongDefaultPaths
 import BoringMilliken.StrongStabilityTransfer
 import BoringMilliken.PartialConeFullDefaults
@@ -1417,3 +1420,16 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.PartialConePriorStability
 #print axioms BoringMilliken.OrderedForest.partialConeRefinement_preserves_prior_stability
 #print axioms BoringMilliken.OrderedForest.partialCone_aligned_vector_preserving_stability
+
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.path_mem
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictNode
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictNode_index
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths_induced
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths_boring
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrict_boring_extension
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_ambient_vector_coverage
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_selected_vector_coverage
+#print axioms BoringMilliken.OrderedForest.PartialConeNewStability
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_stable_of_vector
+#print axioms BoringMilliken.OrderedForest.partialCone_aligned_vector_stabilizes

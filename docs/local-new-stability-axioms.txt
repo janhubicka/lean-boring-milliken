@@ -1,0 +1,28 @@
+'BoringMilliken.LevelEvolution.FreeConeSelection.path_mem' does not depend on any axioms
+'BoringMilliken.LevelEvolution.FreeConeSelection.restrictNode' depends on axioms: [Classical.choice]
+'BoringMilliken.LevelEvolution.FreeConeSelection.restrictNode_index' depends on axioms: [Classical.choice]
+'BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths_induced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.LevelEvolution.FreeConeSelection.restrict_boring_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_ambient_vector_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_selected_vector_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.PartialConeNewStability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.partialConeRefinement_stable_of_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.partialCone_aligned_vector_stabilizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

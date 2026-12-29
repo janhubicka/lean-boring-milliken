@@ -181,3 +181,6 @@ import BoringMilliken.PartialConeFullDefaults
 import BoringMilliken.PartialConeStability
 import BoringMilliken.PartialConePrefixStability
 import BoringMilliken.PartialConeStableVector
+import BoringMilliken.FreeConeRestriction
+import BoringMilliken.PartialConeCoverage
+import BoringMilliken.PartialConeNewStability

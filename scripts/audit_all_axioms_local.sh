@@ -26,6 +26,7 @@ lake env lean scripts/CheckAllLevelCompletion.lean
 lake env lean scripts/CheckBoringConeRefinement.lean
 lake env lean scripts/CheckPartialConeVectorRefinement.lean
 lake env lean scripts/CheckStableVectorRefinement.lean
+lake env lean scripts/CheckNewStableVectorRefinement.lean
 lake env lean scripts/CheckLongMapExample.lean
 lake env lean scripts/CheckLongGapSafety.lean
 lake env lean scripts/CheckMonotoneSafety.lean

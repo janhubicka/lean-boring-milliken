@@ -1,0 +1,16 @@
+import BoringMilliken.FreeConeRestriction
+import BoringMilliken.PartialConeCoverage
+import BoringMilliken.PartialConeNewStability
+
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.path_mem
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictNode
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictNode_index
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths_induced
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths_boring
+#print axioms BoringMilliken.LevelEvolution.FreeConeSelection.restrict_boring_extension
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_ambient_vector_coverage
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_selected_vector_coverage
+#print axioms BoringMilliken.OrderedForest.PartialConeNewStability
+#print axioms BoringMilliken.OrderedForest.partialConeRefinement_stable_of_vector
+#print axioms BoringMilliken.OrderedForest.partialCone_aligned_vector_stabilizes

@@ -4107,5 +4107,89 @@
     "blob": "edbcaed04a5229e07fffb840d3c367716cc2c5f6",
     "status": "partial",
     "marker": "claim:stabilize, protected prior-stability preservation"
+  },
+  {
+    "path": "BoringMilliken/FreeConeRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.path_mem",
+    "blob": "f21c876d20ff519213d001a5e83e4fef72e92850",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/FreeConeRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.restrictNode",
+    "blob": "f21c876d20ff519213d001a5e83e4fef72e92850",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/FreeConeRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.restrictNode_index",
+    "blob": "f21c876d20ff519213d001a5e83e4fef72e92850",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/FreeConeRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths",
+    "blob": "f21c876d20ff519213d001a5e83e4fef72e92850",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/FreeConeRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths_induced",
+    "blob": "f21c876d20ff519213d001a5e83e4fef72e92850",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/FreeConeRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.restrictPaths_boring",
+    "blob": "f21c876d20ff519213d001a5e83e4fef72e92850",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/FreeConeRestriction.lean",
+    "declaration": "BoringMilliken.LevelEvolution.FreeConeSelection.restrict_boring_extension",
+    "blob": "f21c876d20ff519213d001a5e83e4fef72e92850",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/PartialConeCoverage.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_ambient_vector_coverage",
+    "blob": "ca08200e861409f4d74f2880640318b3ea1b2093",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/PartialConeNewStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_selected_vector_coverage",
+    "blob": "67289a954c620da22165b9a9588031048d8e0b25",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/PartialConeNewStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.PartialConeNewStability",
+    "blob": "67289a954c620da22165b9a9588031048d8e0b25",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/PartialConeNewStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_stable_of_vector",
+    "blob": "67289a954c620da22165b9a9588031048d8e0b25",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/PartialConeNewStability.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialCone_aligned_vector_stabilizes",
+    "blob": "67289a954c620da22165b9a9588031048d8e0b25",
+    "status": "partial",
+    "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
   }
 ]

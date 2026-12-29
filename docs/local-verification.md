@@ -858,3 +858,34 @@ reports carried over from earlier checks. The module graph, root-only source
 hygiene, 13 checker tests, and order-sensitivity regression pass. The local
 checks use reduced imports; a full standard Lake build and dependency-pin
 verification remain pending.
+
+## New stability from the homogeneous vector
+
+`FreeConeRestriction` proves that restricting jointly boring ambient
+paths to any successor-closed free cone selection is jointly boring;
+`restrict_boring_extension` preserves all covered endpoints above a
+specified original prefix. The proof uses hereditary safety, not
+independence. `PartialConeCoverage` identifies every eligible retained
+ambient tuple with an actual boring product tuple of the selected free
+cone trees. `PartialConeNewStability` supplies the ambient hypotheses
+for every boring extension in the graft's own evolution. Its distinguished
+default path is the original default path, and the protected root image
+is the extension's prefix.
+
+`partialConeRefinement_stable_of_vector` compares the vector coordinate
+at the extension and at level zero of the cone product.
+`partialCone_aligned_vector_stabilizes` combines this new stability with
+prior stability, an unchanged protected prefix, and the actual boring
+strong product, conditional on the lower-dimensional strong theorem.
+`CheckNewStableVectorRefinement` instantiates this with two aligned
+prefixes and the proved one-dimensional strong theorem. The remaining
+stabilization tasks are finite-stage iteration, fusion, and the concrete
+Ellentuck instance; arbitrary-root-set realization is still separate.
+
+All 12 new exported declarations passed their direct axiom audit; the fresh
+partial non-density audit covers 1257 declarations. The crosswalk checks 599
+exact source declarations, with 15 density, projection and generic fusion
+reports carried over from earlier checks. The module graph (186 production
+modules), root-only source hygiene, 13 checker tests, and order-sensitivity
+regression pass. These local checks use reduced imports; a full standard
+Lake build and dependency-pin verification remain pending.

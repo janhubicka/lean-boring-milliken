@@ -266,9 +266,13 @@ for dependencies that are currently supplied implicitly.
    identifies all first-component default paths in the refinement, including
    the protected prefix and crossing. `PartialConeStableVector` transfers
    prior stability into the refined product at and below the protected level,
-   while retaining the homogeneous vector in the same graft. Prove that the
-   newly processed tuples become stable, then run the finite stages and fuse
-   the refinements.
+   while retaining the homogeneous vector in the same graft.
+   `FreeConeRestriction` restricts jointly boring ambient paths to any free
+   cone selection; `PartialConeCoverage` proves reverse coverage in actual
+   selected cone products. `PartialConeNewStability` proves that the newly
+   processed tuples become stable in that same protected graft. Run the finite
+   stages and fuse the refinements; general arbitrary-root-set realization
+   remains separate.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the
