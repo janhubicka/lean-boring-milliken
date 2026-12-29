@@ -4933,5 +4933,215 @@
     "blob": "aef915a318e3bb2d49df8795ed4a7a9d93d4cc6a",
     "status": "partial",
     "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/SublevelRange.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.rangeOrderIso",
+    "blob": "c639faa163a2454947f116e769e16866820322fe",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/SublevelRange.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.rangeOrderIso_index",
+    "blob": "c639faa163a2454947f116e769e16866820322fe",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/SublevelRange.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.range_card_eq",
+    "blob": "c639faa163a2454947f116e769e16866820322fe",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/SublevelRange.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.rangeOrderIso_eq_cast",
+    "blob": "c639faa163a2454947f116e769e16866820322fe",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/SublevelRange.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.range_index_eq_cast",
+    "blob": "c639faa163a2454947f116e769e16866820322fe",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/SublevelRange.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.heq_of_range_eq",
+    "blob": "c639faa163a2454947f116e769e16866820322fe",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementIndexComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.iteratedSublevel",
+    "blob": "38efcf9588985de253cf6b0e795883f7f8dbe452",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementIndexComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeSublevel",
+    "blob": "38efcf9588985de253cf6b0e795883f7f8dbe452",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementIndexComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeSublevel_range",
+    "blob": "38efcf9588985de253cf6b0e795883f7f8dbe452",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementIndexComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeWidth_eq",
+    "blob": "38efcf9588985de253cf6b0e795883f7f8dbe452",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementIndexComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeIndex",
+    "blob": "38efcf9588985de253cf6b0e795883f7f8dbe452",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementIndexComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeIndex_spec",
+    "blob": "38efcf9588985de253cf6b0e795883f7f8dbe452",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementIndexComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeSublevel_heq",
+    "blob": "38efcf9588985de253cf6b0e795883f7f8dbe452",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementSafetyComposition.lean",
+    "declaration": "BoringMilliken.OrderedSafety.transport_symm_transport",
+    "blob": "f6bee4ceb158d1bcc2ab9c32edb42464862c9e8e",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementSafetyComposition.lean",
+    "declaration": "BoringMilliken.OrderedSafety.select_range_heq",
+    "blob": "f6bee4ceb158d1bcc2ab9c32edb42464862c9e8e",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementSafetyComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.iteratedChildEquiv",
+    "blob": "f6bee4ceb158d1bcc2ab9c32edb42464862c9e8e",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementSafetyComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.iteratedSafety_eq",
+    "blob": "f6bee4ceb158d1bcc2ab9c32edb42464862c9e8e",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementSafetyComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeSafety_heq",
+    "blob": "f6bee4ceb158d1bcc2ab9c32edb42464862c9e8e",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementSafetyComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeChildEquiv",
+    "blob": "f6bee4ceb158d1bcc2ab9c32edb42464862c9e8e",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementTargetComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeTarget_eq",
+    "blob": "0b8af303dba2d9577d2e168f47f61ecff8d5d0d1",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementDefaultComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeDefaultChild_eq",
+    "blob": "68cbb8615df2336f9dd67402e8029145afaa517f",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementDefaultComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeDefaultTarget_eq",
+    "blob": "68cbb8615df2336f9dd67402e8029145afaa517f",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementDefaultComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeDefaultPath_eq",
+    "blob": "68cbb8615df2336f9dd67402e8029145afaa517f",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementDefaultComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.target_defaultPath_eq",
+    "blob": "68cbb8615df2336f9dd67402e8029145afaa517f",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementDefaultComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeTargetDefaultPath_eq",
+    "blob": "68cbb8615df2336f9dd67402e8029145afaa517f",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementColourComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeIndex_coord",
+    "blob": "672d40605cb02a5870d970a2a171cf850f0db012",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementColourComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeRoots_eq",
+    "blob": "672d40605cb02a5870d970a2a171cf850f0db012",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementColourComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.ambientTuple_index",
+    "blob": "672d40605cb02a5870d970a2a171cf850f0db012",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementColourComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeAmbientTuple_eq",
+    "blob": "672d40605cb02a5870d970a2a171cf850f0db012",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementColourComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeColour_eq",
+    "blob": "672d40605cb02a5870d970a2a171cf850f0db012",
+    "status": "partial",
+    "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
   }
 ]

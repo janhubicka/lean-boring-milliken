@@ -62,3 +62,16 @@ geometric refinements compose to an actual boring strong refinement.
 This advances the finite-stabilization passage; it does not yet verify
 the identification of its induced safety, default paths, and
 tuple/colour transport with iteration, or the infinite fusion.
+
+### Canonical composition of the induced systems
+
+`SublevelRange` and `RefinementIndexComposition` identify the ordered
+selected ranges exactly. `RefinementSafetyComposition` identifies the
+safe choices and child equivalences under those casts;
+`RefinementTargetComposition` proves that each corresponding child
+has the same target. `RefinementDefaultComposition` compares the actual
+default paths from arbitrary tail levels. `RefinementColourComposition`
+identifies the root indices and original tuple and colour projections
+for canonically corresponding boring tuples. The existence of such a
+bijection for all boring tuples and the infinite fusion identification
+remain to be checked; the manuscript marks are consequently partial.

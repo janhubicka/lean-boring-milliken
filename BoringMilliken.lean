@@ -199,3 +199,9 @@ import BoringMilliken.SublevelTransport
 import BoringMilliken.StrongBoundaryComposition
 import BoringMilliken.StrongCompositionBoundaryGeometry
 import BoringMilliken.RefinementComposition
+import BoringMilliken.SublevelRange
+import BoringMilliken.RefinementIndexComposition
+import BoringMilliken.RefinementSafetyComposition
+import BoringMilliken.RefinementTargetComposition
+import BoringMilliken.RefinementDefaultComposition
+import BoringMilliken.RefinementColourComposition

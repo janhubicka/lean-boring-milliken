@@ -331,3 +331,13 @@ of the induced tuple/colour maps. Use these to compose actual finite
 chains of refinements and then freeze their levels in the infinite
 fusion; the abstract finite stabilization schedule alone does not
 establish this last step.
+
+**Update:** actual composite and iterated selected systems now agree
+on their ordered indices, prescribed safe choices, child targets, and
+each default path. `RefinementColourComposition` proves that the
+canonical root correspondence preserves original tuple and colour
+projection whenever the corresponding tuples are both boring.
+Next establish the unconditional boring-tuple equivalence, then
+identify the frozen levels and all their boring tuples in the single
+actual infinite nested fusion. Do not infer this from merely
+having an abstract sequence of finite stabilization states.

@@ -1,0 +1,72 @@
+'BoringMilliken.OrderedSublevel.rangeOrderIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSublevel.rangeOrderIso_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSublevel.range_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSublevel.rangeOrderIso_eq_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSublevel.range_index_eq_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSublevel.heq_of_range_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.iteratedSublevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeSublevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeSublevel_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeWidth_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeIndex_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeSublevel_heq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedSafety.transport_symm_transport' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedSafety.select_range_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.iteratedChildEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.iteratedSafety_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeSafety_heq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeChildEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeTarget_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeDefaultChild_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeDefaultTarget_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeDefaultPath_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.target_defaultPath_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeTargetDefaultPath_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeIndex_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeRoots_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.ambientTuple_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeAmbientTuple_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeColour_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -998,3 +998,30 @@ paths with the iterated restriction/transport, exact compatibility of
 the composed tuple and colour maps, and the actual infinite nested
 fusion. No density proof or final boring HL/Ellentuck claim is marked
 complete.
+
+### Canonical coordinates, selected safety, targets, and default paths
+
+The six new production modules `SublevelRange`,
+`RefinementIndexComposition`, `RefinementSafetyComposition`,
+`RefinementTargetComposition`, `RefinementDefaultComposition`, and
+`RefinementColourComposition` were compiled with the same recovered local
+Lean 4.35.0-rc3 dependency closure. Equal selected ranges have exactly the
+same ordered enumeration after canonical Fin casts. The actual composite
+induces the same safety systems (including the specified safe choices)
+as iteration, the same child targets, and the same default paths from
+every starting level. Original root coordinates agree, and the original
+tuple and colour projections agree for boring tuples whose indices
+correspond under the canonical casts.
+
+All 30 new declarations pass direct transitive axiom audits (only the
+standard whitelist); see `local-composition-compatibility-axioms.txt`.
+All 735 manuscript-linked blobs and unique audit queries match. The
+207-module graph, root-only source hygiene, 13 checker tests, and
+order-sensitivity regression pass. This remains a reduced-import replay,
+not a standard Lake build or a fresh audit of every earlier declaration.
+
+Remaining: construct the bijection on all boring tuples under these
+coordinate identifications, establish the protected finite-level
+identifications in one actual infinite nested fusion, and complete the
+concrete boring Halpern–Läuchli and Ellentuck applications. Density is
+outside the present scope.

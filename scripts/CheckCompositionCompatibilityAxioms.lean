@@ -1,0 +1,37 @@
+import BoringMilliken.SublevelRange
+import BoringMilliken.RefinementIndexComposition
+import BoringMilliken.RefinementSafetyComposition
+import BoringMilliken.RefinementTargetComposition
+import BoringMilliken.RefinementDefaultComposition
+import BoringMilliken.RefinementColourComposition
+
+#print axioms BoringMilliken.OrderedSublevel.rangeOrderIso
+#print axioms BoringMilliken.OrderedSublevel.rangeOrderIso_index
+#print axioms BoringMilliken.OrderedSublevel.range_card_eq
+#print axioms BoringMilliken.OrderedSublevel.rangeOrderIso_eq_cast
+#print axioms BoringMilliken.OrderedSublevel.range_index_eq_cast
+#print axioms BoringMilliken.OrderedSublevel.heq_of_range_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.iteratedSublevel
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeSublevel
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeSublevel_range
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeWidth_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeIndex
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeIndex_spec
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeSublevel_heq
+#print axioms BoringMilliken.OrderedSafety.transport_symm_transport
+#print axioms BoringMilliken.OrderedSafety.select_range_heq
+#print axioms BoringMilliken.StabilizationState.Refinement.iteratedChildEquiv
+#print axioms BoringMilliken.StabilizationState.Refinement.iteratedSafety_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeSafety_heq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeChildEquiv
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeTarget_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeDefaultChild_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeDefaultTarget_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeDefaultPath_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.target_defaultPath_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeTargetDefaultPath_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeIndex_coord
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeRoots_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.ambientTuple_index
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeAmbientTuple_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeColour_eq
