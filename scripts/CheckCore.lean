@@ -1,3 +1,10 @@
+import BoringMilliken.SelectedPathEquiv
+import BoringMilliken.PartialConeTupleEquiv
+import BoringMilliken.SelectedForestStableAt
+import BoringMilliken.FiniteStabilizationState
+import BoringMilliken.FiniteStabilizationStep
+import BoringMilliken.FiniteStabilization
+import BoringMilliken.StabilizationSchedule
 import BoringMilliken.FreeConeRestriction
 import BoringMilliken.PartialConeCoverage
 import BoringMilliken.PartialConeNewStability
@@ -1433,3 +1440,61 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.PartialConeNewStability
 #print axioms BoringMilliken.OrderedForest.partialConeRefinement_stable_of_vector
 #print axioms BoringMilliken.OrderedForest.partialCone_aligned_vector_stabilizes
+
+#print axioms BoringMilliken.OrderedForest.selectedPathIndex_bijective
+#print axioms BoringMilliken.OrderedForest.selectedPathIndexEquiv
+#print axioms BoringMilliken.OrderedForest.selectedPathTupleEquiv
+#print axioms BoringMilliken.OrderedForest.selectedPathBoringTupleEquiv
+#print axioms BoringMilliken.OrderedForest.selectedPathBoringTupleEquiv_ancestor
+#print axioms BoringMilliken.OrderedForest.partialConeRefinementFrontierEquiv
+#print axioms BoringMilliken.OrderedForest.partialConeRefinementFrontierEquiv_apply
+#print axioms BoringMilliken.OrderedForest.partialConeRefinementEarlierEquiv
+#print axioms BoringMilliken.OrderedForest.partialConeRefinementEarlierEquiv_apply
+#print axioms BoringMilliken.OrderedForest.partialConeRefinementFrontierEquiv_ancestor
+#print axioms BoringMilliken.OrderedForest.partialConeRefinementEarlierEquiv_ancestor
+#print axioms BoringMilliken.LevelEvolution.defaultStableAt_relabel_iff
+#print axioms BoringMilliken.LevelEvolution.defaultStableAt_transport
+#print axioms BoringMilliken.OrderedForest.strongRootToAmbient_strictMono
+#print axioms BoringMilliken.OrderedForest.strongRootToAmbient_first
+#print axioms BoringMilliken.OrderedForest.selectedForestBoringTupleEquiv
+#print axioms BoringMilliken.OrderedForest.selectedForestRootColour
+#print axioms BoringMilliken.OrderedForest.selectedForest_defaultStableAt_iff
+#print axioms BoringMilliken.StabilizationState
+#print axioms BoringMilliken.StabilizationState.evolution
+#print axioms BoringMilliken.StabilizationState.Tuple
+#print axioms BoringMilliken.StabilizationState.Stable
+#print axioms BoringMilliken.StabilizationState.Refinement
+#print axioms BoringMilliken.StabilizationState.Refinement.selectedEvolution
+#print axioms BoringMilliken.StabilizationState.Refinement.roots
+#print axioms BoringMilliken.StabilizationState.Refinement.selectedColour
+#print axioms BoringMilliken.StabilizationState.Refinement.target
+#print axioms BoringMilliken.StabilizationState.Refinement.selectedTupleEquiv
+#print axioms BoringMilliken.StabilizationState.Refinement.ambientTuple
+#print axioms BoringMilliken.StabilizationState.Refinement.target_colour
+#print axioms BoringMilliken.StabilizationState.Refinement.target_stable_iff
+#print axioms BoringMilliken.StabilizationState.ProtectedStep
+#print axioms BoringMilliken.StabilizationState.ProtectedStep.target
+#print axioms BoringMilliken.StabilizationState.VectorStrong
+#print axioms BoringMilliken.StabilizationState.exists_protectedStep
+#print axioms BoringMilliken.StabilizationState.Unstable
+#print axioms BoringMilliken.StabilizationState.unstableCount
+#print axioms BoringMilliken.StabilizationState.ProtectedStep.unstableEmbedding
+#print axioms BoringMilliken.StabilizationState.ProtectedStep.unstableCount_lt
+#print axioms BoringMilliken.StabilizationState.ProtectedChain
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.length
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.transport
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.preserves
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.preserves_level
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientLevels
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientLevels_strictMono
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientLevels_fixed
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientTuple
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.ambientTuple_colour
+#print axioms BoringMilliken.StabilizationState.exists_finite_stabilization
+#print axioms BoringMilliken.StabilizationState.exists_finite_stabilization_through
+#print axioms BoringMilliken.StabilizationState.StablePrefix
+#print axioms BoringMilliken.StabilizationState.StablePrefix.advance
+#print axioms BoringMilliken.StabilizationState.stabilizationSchedule
+#print axioms BoringMilliken.StabilizationState.stabilizationScheduleChain
+#print axioms BoringMilliken.StabilizationState.stabilizationSchedule_stable
+#print axioms BoringMilliken.StabilizationState.stabilizationSchedule_levels_fixed

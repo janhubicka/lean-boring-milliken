@@ -889,3 +889,42 @@ reports carried over from earlier checks. The module graph (186 production
 modules), root-only source hygiene, 13 checker tests, and order-sensitivity
 regression pass. These local checks use reduced imports; a full standard
 Lake build and dependency-pin verification remain pending.
+
+## Finite stabilization and the stage schedule
+
+`SelectedPathEquiv` proves a covering boring path map induces an exact
+bijection of boring tuples; `PartialConeTupleEquiv` specializes it to the
+protected frontier and all earlier levels. The transport follows actual
+ambient ancestry. `SelectedForestStableAt` identifies individual
+stability (not merely the global predicate) across the actual selected
+forest's edge relabelling and proves the selected root order is inherited.
+
+`FiniteStabilizationState` records actual ordered forests and colourings,
+strong-product refinements, the selected-forest colour pullback, and
+protected steps with tuple bijections, ambient ancestry, and persistence
+of stability. `FiniteStabilizationStep` constructs a protected step from
+the whole aligned family containing a specified tuple, using the previous
+vector theorem. The chosen tuple becomes stable in the actual next-state
+forest.
+
+`FiniteStabilization` uses the inverse tuple bijection to embed the new
+unstable tuples in the old ones, missing any newly stabilized tuple.
+The number decreases strictly. `exists_finite_stabilization_through`
+constructs an actual finite chain ending with every tuple through the
+frontier stable, provided earlier levels were stable. The chain composes
+the protected tuple bijections, original ambient level maps, and actual
+boring-tuple colour pullbacks. `StabilizationSchedule` chooses such a
+chain at each successive frontier, with stability of all processed
+levels and fixed earlier level numbers. Composing the strong products
+as ambient strong subtrees and obtaining the single fusion limit remain
+open. The general arbitrary-root-set construction is still separate.
+
+All 57 new named declarations passed their direct axiom audit; the fresh
+partial non-density audit covers 1314 declarations. The crosswalk checks
+656 exact source declarations, with 15 density, projection and generic
+fusion reports carried over from earlier checks. The dimension-two
+integration check uses the proved one-dimensional strong theorem for
+every finite vector colour type. The module graph (193 production
+modules), root-only source hygiene, 13 checker tests, and order-sensitivity
+regression pass. The local checks use reduced imports; a full standard
+Lake build and dependency-pin verification remain pending.

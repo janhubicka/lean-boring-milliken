@@ -4191,5 +4191,404 @@
     "blob": "67289a954c620da22165b9a9588031048d8e0b25",
     "status": "partial",
     "marker": "claim:stabilize, reverse coverage and newly processed tuple stability"
+  },
+  {
+    "path": "BoringMilliken/SelectedPathEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedPathIndex_bijective",
+    "blob": "889a88231010dd46cd0e7e0dbb59c7cdc8cdd1f1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedPathEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedPathIndexEquiv",
+    "blob": "889a88231010dd46cd0e7e0dbb59c7cdc8cdd1f1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedPathEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedPathTupleEquiv",
+    "blob": "889a88231010dd46cd0e7e0dbb59c7cdc8cdd1f1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedPathEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedPathBoringTupleEquiv",
+    "blob": "889a88231010dd46cd0e7e0dbb59c7cdc8cdd1f1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedPathEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedPathBoringTupleEquiv_ancestor",
+    "blob": "889a88231010dd46cd0e7e0dbb59c7cdc8cdd1f1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/PartialConeTupleEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinementFrontierEquiv",
+    "blob": "70b6cd5a15672e01429206e71eef50e63b83b42d",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/PartialConeTupleEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinementFrontierEquiv_apply",
+    "blob": "70b6cd5a15672e01429206e71eef50e63b83b42d",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/PartialConeTupleEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinementEarlierEquiv",
+    "blob": "70b6cd5a15672e01429206e71eef50e63b83b42d",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/PartialConeTupleEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinementEarlierEquiv_apply",
+    "blob": "70b6cd5a15672e01429206e71eef50e63b83b42d",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/PartialConeTupleEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinementFrontierEquiv_ancestor",
+    "blob": "70b6cd5a15672e01429206e71eef50e63b83b42d",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/PartialConeTupleEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.partialConeRefinementEarlierEquiv_ancestor",
+    "blob": "70b6cd5a15672e01429206e71eef50e63b83b42d",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestStableAt.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultStableAt_relabel_iff",
+    "blob": "27ae24eb4ae6a214b8ad73849dca4b3cd0131705",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestStableAt.lean",
+    "declaration": "BoringMilliken.LevelEvolution.defaultStableAt_transport",
+    "blob": "27ae24eb4ae6a214b8ad73849dca4b3cd0131705",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestStableAt.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootToAmbient_strictMono",
+    "blob": "27ae24eb4ae6a214b8ad73849dca4b3cd0131705",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestStableAt.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootToAmbient_first",
+    "blob": "27ae24eb4ae6a214b8ad73849dca4b3cd0131705",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestStableAt.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedForestBoringTupleEquiv",
+    "blob": "27ae24eb4ae6a214b8ad73849dca4b3cd0131705",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestStableAt.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedForestRootColour",
+    "blob": "27ae24eb4ae6a214b8ad73849dca4b3cd0131705",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/SelectedForestStableAt.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedForest_defaultStableAt_iff",
+    "blob": "27ae24eb4ae6a214b8ad73849dca4b3cd0131705",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.evolution",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Tuple",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Stable",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.selectedEvolution",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.roots",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.selectedColour",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.target",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.selectedTupleEquiv",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.ambientTuple",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.target_colour",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.target_stable_iff",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedStep",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationState.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedStep.target",
+    "blob": "2cdc90052703d84b0fedabf3dd151549db8354a1",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationStep.lean",
+    "declaration": "BoringMilliken.StabilizationState.VectorStrong",
+    "blob": "43062cfc00585d0dd6568d308b908fae6445c200",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilizationStep.lean",
+    "declaration": "BoringMilliken.StabilizationState.exists_protectedStep",
+    "blob": "43062cfc00585d0dd6568d308b908fae6445c200",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.Unstable",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.unstableCount",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedStep.unstableEmbedding",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedStep.unstableCount_lt",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.length",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.transport",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.preserves",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.preserves_level",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientLevels",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientLevels_strictMono",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientLevels_fixed",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientTuple",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.ambientTuple_colour",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.exists_finite_stabilization",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/FiniteStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.exists_finite_stabilization_through",
+    "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/StabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.StablePrefix",
+    "blob": "4a62b95aa07f64ede5e54b893393dcf684b2dced",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/StabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.StablePrefix.advance",
+    "blob": "4a62b95aa07f64ede5e54b893393dcf684b2dced",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/StabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.stabilizationSchedule",
+    "blob": "4a62b95aa07f64ede5e54b893393dcf684b2dced",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/StabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.stabilizationScheduleChain",
+    "blob": "4a62b95aa07f64ede5e54b893393dcf684b2dced",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/StabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.stabilizationSchedule_stable",
+    "blob": "4a62b95aa07f64ede5e54b893393dcf684b2dced",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
+  },
+  {
+    "path": "BoringMilliken/StabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.stabilizationSchedule_levels_fixed",
+    "blob": "4a62b95aa07f64ede5e54b893393dcf684b2dced",
+    "status": "partial",
+    "marker": "claim:stabilize, actual finite iteration and protected schedule"
   }
 ]

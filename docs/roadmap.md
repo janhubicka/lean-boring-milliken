@@ -270,9 +270,13 @@ for dependencies that are currently supplied implicitly.
    `FreeConeRestriction` restricts jointly boring ambient paths to any free
    cone selection; `PartialConeCoverage` proves reverse coverage in actual
    selected cone products. `PartialConeNewStability` proves that the newly
-   processed tuples become stable in that same protected graft. Run the finite
-   stages and fuse the refinements; general arbitrary-root-set realization
-   remains separate.
+   processed tuples become stable in that same protected graft.
+   `PartialConeTupleEquiv` and `SelectedForestStableAt` establish exact
+   finite tuple transport and individual stability in the actual next-state
+   forest. `FiniteStabilization` proves termination of each finite chain
+   and `StabilizationSchedule` constructs successively stable prefixes.
+   Compose the actual strong-product refinements and construct their fusion
+   limit; general arbitrary-root-set realization remains separate.
 4. Define full schemes and subscheme composition, check the projection
    and lifting theorem including finite/infinite realizability, and the
    exact depth/tail equations. Prove A.1–A.4 plus closedness with the
