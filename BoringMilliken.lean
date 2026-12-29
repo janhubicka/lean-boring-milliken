@@ -265,3 +265,8 @@ import BoringMilliken.DensityForestWalk
 import BoringMilliken.DensityWalkDrift
 import BoringMilliken.DensityWalkAverage
 import BoringMilliken.DensityPrescriptions
+import BoringMilliken.DensityPrescriptionCount
+import BoringMilliken.DensityFiniteAMGM
+import BoringMilliken.DensityIndependent
+import BoringMilliken.DensityGridLaw
+import BoringMilliken.DensityGridCompare

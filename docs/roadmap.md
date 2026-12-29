@@ -518,3 +518,11 @@ surjective-prescription readouts and factorial-fraction monotonicity are
 also checked. The next priority is the finite independent-list/grid event,
 the mixed-grid AM–GM and lower surjection count, before the cone induction
 and boring transfers.
+
+**Update (mixed-grid comparison):** the product surjective fraction bound
+uses Mathlib's bijection cardinality; the pointwise finite AM–GM estimate,
+product probability identities including independent resampling, actual
+row conditioning and the all-row mixed-grid inequality are checked.
+Remaining grid steps: conditional cone law decomposition, Jensen lower
+bound, surjective projection event and assembly. Then finish cone
+induction and independent boring transfers.

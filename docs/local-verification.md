@@ -1299,3 +1299,19 @@ pass. Complete report SHA256:
 `283903084e2141322852375737e62a9267285d3bff4e1a4d9f9af27ed641a48b`.
 This is the recovered reduced-import replay, not an ordinary full Lake
 build. The remaining grid assumptions are explicit, not admitted proofs.
+
+## Mixed-grid comparison and prescription counting (2026-12-29)
+
+Five new project modules and the pinned Mathlib
+`Mathlib.Data.Fintype.Perm` source compile in the recovered local
+environment. The aggregate replay checked 2060 modules (zero failed
+or blocked). The complete CheckCore audit now contains 1947 axiom
+queries, including all 44 new declarations; the direct report is
+`docs/local-density-grid-axioms.txt`. The axiom report checker, exact
+source linkage for 1274 declarations, source hygiene for 272 Lean
+files, module graph, order-sensitivity and the 13 checker tests all
+pass. Complete report SHA256:
+`0e4e8fd9578759fbb8ff66d84bfb119b5ce43fd925a4080b609fb980a8b2e112`.
+This remains the recovered reduced-import replay, not an ordinary full
+Lake build. The mixed-grid comparison is proved, but the assembly
+with actual cone laws and the remaining density induction are open.

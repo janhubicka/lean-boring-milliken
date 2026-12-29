@@ -405,3 +405,36 @@ for them, the lower surjective fraction bound, and the good-grid
 restriction to one entry per successor. Then close finite and infinite
 cone induction and the density transfers. No full density theorem is
 claimed yet.
+
+## Density validation: surjective counts and the full mixed-grid comparison
+
+The remaining numerical comparison and count now have concrete finite
+probability proofs:
+
+- `DensityPrescriptionCount.ontoPrefix_injective` injects the product of
+  a bijective initial block and an arbitrary tail into onto lists.
+  It uses Mathlib's `Fintype.card_equiv` (from
+  `Mathlib.Data.Fintype.Perm`, recovered from the pinned revision).
+  `onto_prescription_fraction_lower` gives the exact product lower bound
+  for unequal branching.
+- `DensityFiniteAMGM.prod_le_mean_of_powers` proves the pointwise AM–GM
+  inequality in the needed finite power form using elementary finite
+  equalization and integer-power Jensen, without analytic imports.
+- `DensityIndependent` gives normalization, monotonicity, slotwise event
+  factorization, mixture (total probability), projection, conditioning,
+  and resampling identities for arbitrary finite heterogeneous slots.
+- `DensityGridLaw.gridProbability_condition_row` proves the exact
+  conditional factorization of the good-grid event on fixing other rows.
+  `gridProbability_row_amgm` yields its comparison with the average
+  of constant-prescription rows.
+- `DensityGridCompare.gridProbability_mixed_le` proves the full
+  mixed-grid comparison by finite induction over rows and the resampling
+  identity. Its conclusion is precisely the generic finite grid
+  comparison (Q_s\le R_s); it assumes nonnegative slot weights and
+  nonempty lists, but no additional AM–GM or comparison hypotheses.
+
+Next: instantiate the slot weights with actual finite cone laws, prove
+the Jensen lower bound for repeated identical draws, connect the
+surjective-prescription grid to the event with one entry per successor,
+and assemble the actual grid drift and amplification. The full density
+Halpern–Läuchli theorem is not claimed yet.

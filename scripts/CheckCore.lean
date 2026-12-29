@@ -211,6 +211,11 @@ import BoringMilliken.DensityForestWalk
 import BoringMilliken.DensityWalkDrift
 import BoringMilliken.DensityWalkAverage
 import BoringMilliken.DensityPrescriptions
+import BoringMilliken.DensityPrescriptionCount
+import BoringMilliken.DensityFiniteAMGM
+import BoringMilliken.DensityIndependent
+import BoringMilliken.DensityGridLaw
+import BoringMilliken.DensityGridCompare
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -2153,3 +2158,48 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.Density.prescription_uniform_fiber
 #print axioms BoringMilliken.Density.prescription_uniform_average
 #print axioms BoringMilliken.Density.factorial_fraction_antitone
+
+#print axioms BoringMilliken.Density.ontoPrefix
+#print axioms BoringMilliken.Density.ontoPrefix_injective
+#print axioms BoringMilliken.Density.onto_list_card_lower
+#print axioms BoringMilliken.Density.onto_list_fraction_lower
+#print axioms BoringMilliken.Density.ontoPrescriptionEquiv
+#print axioms BoringMilliken.Density.onto_prescription_fraction_lower
+#print axioms BoringMilliken.Density.prod_le_one_of_sum_eq_card
+#print axioms BoringMilliken.Density.prod_le_average_pow
+#print axioms BoringMilliken.Density.prod_le_mean_of_powers
+#print axioms BoringMilliken.Density.independentWeight
+#print axioms BoringMilliken.Density.independentWeight_nonneg
+#print axioms BoringMilliken.Density.independentWeight_total
+#print axioms BoringMilliken.Density.independentExpectation
+#print axioms BoringMilliken.Density.independentProbability
+#print axioms BoringMilliken.Density.independentProbability_mono
+#print axioms BoringMilliken.Density.independentProbability_bounds
+#print axioms BoringMilliken.Density.independentProbability_slotwise
+#print axioms BoringMilliken.Density.independent_mixture_expectation
+#print axioms BoringMilliken.Density.independent_mixture_probability
+#print axioms BoringMilliken.Density.independentExpectation_split
+#print axioms BoringMilliken.Density.independentProjection
+#print axioms BoringMilliken.Density.independentExpectation_splitAt
+#print axioms BoringMilliken.Density.independentExpectation_resample
+#print axioms BoringMilliken.Density.gridGood
+#print axioms BoringMilliken.Density.gridProbability
+#print axioms BoringMilliken.Density.gridProbability_bounds
+#print axioms BoringMilliken.Density.rowWorks
+#print axioms BoringMilliken.Density.gridGood_splitAt
+#print axioms BoringMilliken.Density.rowChance
+#print axioms BoringMilliken.Density.rowChance_nonneg
+#print axioms BoringMilliken.Density.gridProbability_condition_row
+#print axioms BoringMilliken.Density.constantRow
+#print axioms BoringMilliken.Density.constantRow_self
+#print axioms BoringMilliken.Density.constantRow_other
+#print axioms BoringMilliken.Density.gridProbability_constantRow
+#print axioms BoringMilliken.Density.gridProbability_row_amgm
+#print axioms BoringMilliken.Density.uniformPosition
+#print axioms BoringMilliken.Density.uniformPosition_total
+#print axioms BoringMilliken.Density.constantRows
+#print axioms BoringMilliken.Density.constantRows_empty
+#print axioms BoringMilliken.Density.constantRows_nonneg
+#print axioms BoringMilliken.Density.constantRows_insert
+#print axioms BoringMilliken.Density.gridProbability_constantRows_le
+#print axioms BoringMilliken.Density.gridProbability_mixed_le

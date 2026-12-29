@@ -371,3 +371,11 @@ average now needs only grid loss. `DensityPrescriptions` provides the
 uniform joint marginal of surjective prescriptions by relabelling and
 the monotonic factorial fraction. The actual grid comparison/count and
 the strong-subtree induction still remain.
+
+The mixed-grid layer (`DensityPrescriptionCount`, `DensityFiniteAMGM`,
+`DensityIndependent`, `DensityGridLaw`, `DensityGridCompare`) now
+proves the product lower bound on the onto prescription fraction using
+Mathlib's cardinality of bijections; elementary finite AM–GM, finite
+independent probability laws, exact row conditioning, and the complete
+all-row mixed-grid comparison. The actual tree-cone instantiation,
+Jensen lower bound, surjective restriction and cone induction remain.
