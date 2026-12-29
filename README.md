@@ -352,47 +352,40 @@ See [the manuscript crosswalk](docs/manuscript-validation.md) and
 
 ### Density progress
 
-The density proof now has reusable finite weighted components in
-`DensityAveraging`, `DensityPathPairs`, `DensityGridDrift`, and
-`DensityThreshold`. These cover pair counting on a terminal
-probability space, integer-power Jensen, the numerical mixed-grid
-drift and telescope under explicit hypotheses, the finite root
-average, and quantitative tail extraction. The full density
-Halpern–Läuchli theorem is not yet formalized: actual tree measures,
-random-grid prescription hypotheses, cone induction, and the boring
-transfer still require proofs.
+The density proof has reusable finite weighted components
+(`DensityAveraging`, `DensityPathPairs`, `DensityGridDrift`,
+`DensityThreshold`) and concrete finite tree random-walk laws
+(`DensityWalk`, `DensityForestWalk`, `DensityWalkPairs`,
+`DensityWalkDrift`, `DensityWalkAverage`). These cover pair counting,
+integer-power Jensen, weighted telescoping, finite root averages, and
+quantitative threshold extraction.
 
-The subsequent walk layer (`DensityWalk`, `DensityForestWalk`,
-`DensityWalkPairs`, `DensityWalkDrift`, `DensityWalkAverage`) constructs
-the actual finite tree random-walk law, including independent product
-weights, ancestor fibres, conditional cone probabilities and the
-branch-pair and conservation identities. The numerical finite root
-average now needs only grid loss. `DensityPrescriptions` provides the
-uniform joint marginal of surjective prescriptions by relabelling and
-the monotonic factorial fraction. The actual grid comparison/count and
-the strong-subtree induction still remain.
+The independent rectangular-grid layer proves the exact row comparison,
+uniform mixtures, surjective-prescription cardinality and readout
+identities, and the actual cone Jensen and terminal indicator.
+`DensityBoundedGridDrift` combines the prescription mass and Jensen
+bounds for integer branching bounds using Mathlib's instance-independent
+`Nat.card`. `DensityForestGridLaw` identifies the actual child fibres,
+conditional laws and product-child average; `DensityForestGridDrift`
+then proves both concrete drift inequalities.
 
-The mixed-grid layer (`DensityPrescriptionCount`, `DensityFiniteAMGM`,
-`DensityIndependent`, `DensityGridLaw`, `DensityGridCompare`) now
-proves the product lower bound on the onto prescription fraction using
-Mathlib's cardinality of bijections; elementary finite AM–GM, finite
-independent probability laws, exact row conditioning, and the complete
-all-row mixed-grid comparison. The next layer now proves the exact
-conditional cone mixture, independent injective readout, surjective grid
-restriction, and Jensen lower bound for the actual forest grid potential.
-The terminal potential is the indicator of the dense event. The remaining
-work is to assemble the local mixed-grid drift from these identities and
-then complete the cone induction and boring density transfers.
+**The grid amplification lemma and dense-extensions lemma are fully
+checked on actual ambient forests.** `DensityForestAmplification`
+telescopes the actual drift and proves the finite root average with no
+grid-loss hypothesis. `DensityDependentExtraction` and
+`DensityForestSelection` give the infinite root selection, as well as
+the finite many-high-success estimate at the manuscript's budget.
+`DensityGridWitness` turns positive extension probability into an
+actual supported good grid; the height-two grid consequence is checked
+under its explicit numerical budget.
 
-The mixed-grid assembly now proves the exact finite law of total
-probability on rectangular grids, both unrestricted and surjective
-prescription average identities, and the numerical drift from these
-actual independent laws. The only remaining inputs to the generic
-drift are the lower bound on the onto mass and the lower bound on the
-mixed potential, which have separate proved lemmas. Normalization
-and the Jensen inequality for the uniform mixtures are also checked.
-Specializing these results to the integer branching bounds and the
-actual forest child averages is still pending.
+Remaining: construct the split cone forest and prove transport of its
+random-walk measure, package the witness into strong subtrees, assemble
+the finite quantitative and infinite cone induction, verify the branching
+constant arithmetic, and transfer to the density corollaries and independent
+boring systems. The full density Halpern–Läuchli theorem is not yet
+claimed. The checked geometric threshold argument supplies the
+quantitative conclusion of the manuscript's revised rearrangement proof.
 
 ## Poset applications
 

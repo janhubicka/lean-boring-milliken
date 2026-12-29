@@ -1,3 +1,10 @@
+import BoringMilliken.DensityBoundedGridDrift
+import BoringMilliken.DensityForestGridLaw
+import BoringMilliken.DensityForestGridDrift
+import BoringMilliken.DensityForestAmplification
+import BoringMilliken.DensityDependentExtraction
+import BoringMilliken.DensityGridWitness
+import BoringMilliken.DensityForestSelection
 import BoringMilliken.PosetCodingLift
 import BoringMilliken.PosetCodingPrefix
 import BoringMilliken.PosetCodingSelection
@@ -2736,3 +2743,30 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.PosetWords.DenseCoding.universalSource
 #print axioms BoringMilliken.PosetWords.DenseCoding.universalSource_agrees
 #print axioms BoringMilliken.PosetWords.DenseCoding.codingNodes_universal
+
+-- Actual forest density amplification and root selection
+#print axioms BoringMilliken.Density.gridProbability_mixture_drift_natCard
+#print axioms BoringMilliken.Density.uniform_mixed_grid_drift
+#print axioms BoringMilliken.Density.ForestChild
+#print axioms BoringMilliken.Density.forestChildFintype
+#print axioms BoringMilliken.Density.forestChildNonempty
+#print axioms BoringMilliken.Density.forestChild_card
+#print axioms BoringMilliken.Density.forestExtensionProbability
+#print axioms BoringMilliken.Density.forestExtensionProbability_bounds
+#print axioms BoringMilliken.Density.forestConeWeight_uniform_mixture
+#print axioms BoringMilliken.Density.forest_childAverage_eq_uniform
+#print axioms BoringMilliken.Density.forestGridProbability_drift
+#print axioms BoringMilliken.Density.ForestBranchingBound
+#print axioms BoringMilliken.Density.forestLaterExtension
+#print axioms BoringMilliken.Density.forestLaterExtension_bounds
+#print axioms BoringMilliken.Density.forestLaterExtension_zero
+#print axioms BoringMilliken.Density.forest_grid_amplification
+#print axioms BoringMilliken.Density.forest_dense_extension_average
+#print axioms BoringMilliken.Density.infinite_extensions_of_dependent_average
+#print axioms BoringMilliken.Density.infinite_extensions_of_dense_average
+#print axioms BoringMilliken.Density.independentProbability_pos_exists
+#print axioms BoringMilliken.Density.gridProbability_pos_exists_supported
+#print axioms BoringMilliken.Density.forestExtensionProbability_pos_exists
+#print axioms BoringMilliken.Density.forest_infinite_dense_extensions
+#print axioms BoringMilliken.Density.forest_dense_two_level_grid
+#print axioms BoringMilliken.Density.forest_many_dense_extensions

@@ -1,0 +1,31 @@
+'BoringMilliken.Density.gridProbability_mixture_drift_natCard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.uniform_mixed_grid_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.ForestChild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestChildFintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestChildNonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestChild_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestExtensionProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestExtensionProbability_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestConeWeight_uniform_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forest_childAverage_eq_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestGridProbability_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.ForestBranchingBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestLaterExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestLaterExtension_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestLaterExtension_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forest_grid_amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forest_dense_extension_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.infinite_extensions_of_dependent_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.infinite_extensions_of_dense_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.independentProbability_pos_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.gridProbability_pos_exists_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestExtensionProbability_pos_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.forest_infinite_dense_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forest_dense_two_level_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forest_many_dense_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]

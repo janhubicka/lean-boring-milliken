@@ -571,3 +571,14 @@ and its concluding universality claim are now proved: exact full-map
 transport, common suffix and padding maps, unique recursive lift,
 finite-prefix coherence, and the exact relative factorization are all
 checked. The concrete density drift and cone induction remain open.
+
+
+**Update (concrete density amplification and root selection).** Both
+local mixed-grid inequalities and the full telescoping lemma now compile
+on ambient forest levels, as do the finite and infinite dense-extensions
+conclusions. Positive probability gives a supported extension grid and
+the finite count of large extension probabilities is checked at the
+manuscript's budget. Next: split-cone measure transport and gluing,
+branching budget arithmetic, finite/infinite induction, correlation and
+last-level corollaries, and independent boring transfers. The density
+Ramsey theorem itself remains open in the formalization.

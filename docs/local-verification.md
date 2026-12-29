@@ -1477,3 +1477,22 @@ regrouping, relative projection from range containment, exact
 factorization, and universality of dense coding nodes. Full
 identification of the transported boring extension systems and the
 concrete density induction are separately pending.
+
+## Concrete density grid amplification (2026-12-29)
+
+The recovered pinned Lean replay compiled 2107 reachable modules with
+zero failures or blocks. CheckCore has 2453 queries, including 25 new
+direct queries in `scripts/CheckDensityAmplificationAxioms.lean`.
+The corresponding report is `docs/local-density-amplification-axioms.txt`
+(SHA-256 `823c76e5f75a5bafd25096b80cbe42015d16efcb203ae5391d9cf3ab49827218`).
+The exact-source manifest has 1780 directly audited entries and 319
+reachable project Lean files. The source hygiene, module graph,
+order-sensitivity and 13 report-checker regression tests passed.
+Only ordinary Lean axioms were recorded.
+
+The actual forest grid drift, terminal telescoping, finite root average
+and infinite dense-extensions lemma are now proved, as are supported
+good-grid witnesses and the finite strong-correlation counting bound.
+The proof of the complete density Halpern–Läuchli theorem still needs
+the cone measure/gluing induction, branching arithmetic and density
+transfers. This is a reduced-import replay, not an ordinary Lake build.

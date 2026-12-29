@@ -565,3 +565,36 @@ correspondence (that transport by the binary embeddings identifies the
 boring systems in both directions, on all maps) is still a separate
 pending statement; it is not required by the formalized coding Ramsey
 proof, which uses range containment and exact relative projection.
+
+
+## Density validation: actual grid amplification and dense extensions
+
+This supersedes the earlier partial grid-drift and dense-root entries.
+
+- `gridProbability_mixture_drift_natCard` avoids a dependent Fintype
+  instance conversion by using Mathlib's `Nat.card`;
+  `uniform_mixed_grid_drift` gives the integer-bounded local estimate.
+- `forestConeWeight_uniform_mixture` and
+  `forest_childAverage_eq_uniform` identify the genuine coordinate
+  successor laws and the ambient forest child average.
+- `forestGridProbability_drift` proves both inequalities in
+  equation `eq:mixed-grid` for actual forests.
+- `forest_grid_amplification` proves all of Lemma
+  `lem:grid-amplification`; `forest_dense_extension_average` and
+  `forest_infinite_dense_extensions` prove both parts of Lemma
+  `lem:dense-extensions`, no local drift assumption remaining.
+- `forestExtensionProbability_pos_exists` gives actual continuation
+  nodes above every immediate successor with every readout in the
+  terminal dense event. `forest_dense_two_level_grid` proves the
+  height-two grid conclusion with the explicit numerical budget.
+- `forest_many_dense_extensions` verifies the finite count of high
+  success levels used in strong correlation. The split-coordinate
+  conditioning in that corollary still requires formalization.
+
+Still open: shifted cone measure transport and the geometric gluing in
+`obs:cone-step`, finite quantitative branching arithmetic and the
+finite/infinite cone induction for `thm:density-hl`, the full density
+corollaries and independent boring transfers. The threshold selection
+inequality is checked by the geometric alternative, rather than the
+new rank-integral proof. No mathematical error was identified in this
+pass.

@@ -12283,5 +12283,180 @@
     "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
     "status": "verified",
     "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundedGridDrift.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_mixture_drift_natCard",
+    "blob": "a5a35c9cec7eef9c1613844f40b69a5c029e8b59",
+    "status": "verified",
+    "marker": "lem:grid-amplification: integer branching bounds; instance-independent prescription cardinalities"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundedGridDrift.lean",
+    "declaration": "BoringMilliken.Density.uniform_mixed_grid_drift",
+    "blob": "a5a35c9cec7eef9c1613844f40b69a5c029e8b59",
+    "status": "verified",
+    "marker": "lem:grid-amplification: integer branching bounds; instance-independent prescription cardinalities"
+  },
+  {
+    "path": "BoringMilliken/DensityForestGridLaw.lean",
+    "declaration": "BoringMilliken.Density.ForestChild",
+    "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+    "status": "verified",
+    "marker": "lem:grid-amplification: actual child-fibre grid and cone mixture"
+  },
+  {
+    "path": "BoringMilliken/DensityForestGridLaw.lean",
+    "declaration": "BoringMilliken.Density.forestChildFintype",
+    "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+    "status": "verified",
+    "marker": "lem:grid-amplification: actual child-fibre grid and cone mixture"
+  },
+  {
+    "path": "BoringMilliken/DensityForestGridLaw.lean",
+    "declaration": "BoringMilliken.Density.forestChildNonempty",
+    "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+    "status": "verified",
+    "marker": "lem:grid-amplification: actual child-fibre grid and cone mixture"
+  },
+  {
+    "path": "BoringMilliken/DensityForestGridLaw.lean",
+    "declaration": "BoringMilliken.Density.forestChild_card",
+    "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+    "status": "verified",
+    "marker": "lem:grid-amplification: actual child-fibre grid and cone mixture"
+  },
+  {
+    "path": "BoringMilliken/DensityForestGridLaw.lean",
+    "declaration": "BoringMilliken.Density.forestExtensionProbability",
+    "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+    "status": "verified",
+    "marker": "lem:grid-amplification: actual child-fibre grid and cone mixture"
+  },
+  {
+    "path": "BoringMilliken/DensityForestGridLaw.lean",
+    "declaration": "BoringMilliken.Density.forestExtensionProbability_bounds",
+    "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+    "status": "verified",
+    "marker": "lem:grid-amplification: actual child-fibre grid and cone mixture"
+  },
+  {
+    "path": "BoringMilliken/DensityForestGridLaw.lean",
+    "declaration": "BoringMilliken.Density.forestConeWeight_uniform_mixture",
+    "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+    "status": "verified",
+    "marker": "lem:grid-amplification: actual child-fibre grid and cone mixture"
+  },
+  {
+    "path": "BoringMilliken/DensityForestGridLaw.lean",
+    "declaration": "BoringMilliken.Density.forest_childAverage_eq_uniform",
+    "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+    "status": "verified",
+    "marker": "lem:grid-amplification: actual child-fibre grid and cone mixture"
+  },
+  {
+    "path": "BoringMilliken/DensityForestGridDrift.lean",
+    "declaration": "BoringMilliken.Density.forestGridProbability_drift",
+    "blob": "b82c623f82e8a14e53c2aefefa0207a50b557786",
+    "status": "verified",
+    "marker": "lem:grid-amplification: both actual forest drift inequalities"
+  },
+  {
+    "path": "BoringMilliken/DensityForestAmplification.lean",
+    "declaration": "BoringMilliken.Density.ForestBranchingBound",
+    "blob": "f4a20bcf822bd6a5e6ced2c30f37e2c90b1d0fd6",
+    "status": "verified",
+    "marker": "lem:grid-amplification and lem:dense-extensions: exact finite forest loss and root average"
+  },
+  {
+    "path": "BoringMilliken/DensityForestAmplification.lean",
+    "declaration": "BoringMilliken.Density.forestLaterExtension",
+    "blob": "f4a20bcf822bd6a5e6ced2c30f37e2c90b1d0fd6",
+    "status": "verified",
+    "marker": "lem:grid-amplification and lem:dense-extensions: exact finite forest loss and root average"
+  },
+  {
+    "path": "BoringMilliken/DensityForestAmplification.lean",
+    "declaration": "BoringMilliken.Density.forestLaterExtension_bounds",
+    "blob": "f4a20bcf822bd6a5e6ced2c30f37e2c90b1d0fd6",
+    "status": "verified",
+    "marker": "lem:grid-amplification and lem:dense-extensions: exact finite forest loss and root average"
+  },
+  {
+    "path": "BoringMilliken/DensityForestAmplification.lean",
+    "declaration": "BoringMilliken.Density.forestLaterExtension_zero",
+    "blob": "f4a20bcf822bd6a5e6ced2c30f37e2c90b1d0fd6",
+    "status": "verified",
+    "marker": "lem:grid-amplification and lem:dense-extensions: exact finite forest loss and root average"
+  },
+  {
+    "path": "BoringMilliken/DensityForestAmplification.lean",
+    "declaration": "BoringMilliken.Density.forest_grid_amplification",
+    "blob": "f4a20bcf822bd6a5e6ced2c30f37e2c90b1d0fd6",
+    "status": "verified",
+    "marker": "lem:grid-amplification and lem:dense-extensions: exact finite forest loss and root average"
+  },
+  {
+    "path": "BoringMilliken/DensityForestAmplification.lean",
+    "declaration": "BoringMilliken.Density.forest_dense_extension_average",
+    "blob": "f4a20bcf822bd6a5e6ced2c30f37e2c90b1d0fd6",
+    "status": "verified",
+    "marker": "lem:grid-amplification and lem:dense-extensions: exact finite forest loss and root average"
+  },
+  {
+    "path": "BoringMilliken/DensityDependentExtraction.lean",
+    "declaration": "BoringMilliken.Density.infinite_extensions_of_dependent_average",
+    "blob": "0c7ec61dcc42904970cb87d8e0009fff2510c348",
+    "status": "verified",
+    "marker": "lem:dense-extensions: dependent-level finite-to-infinite extraction"
+  },
+  {
+    "path": "BoringMilliken/DensityDependentExtraction.lean",
+    "declaration": "BoringMilliken.Density.infinite_extensions_of_dense_average",
+    "blob": "0c7ec61dcc42904970cb87d8e0009fff2510c348",
+    "status": "verified",
+    "marker": "lem:dense-extensions: dependent-level finite-to-infinite extraction"
+  },
+  {
+    "path": "BoringMilliken/DensityGridWitness.lean",
+    "declaration": "BoringMilliken.Density.independentProbability_pos_exists",
+    "blob": "9c8e4a7b3d37b752300d93f9aa731c0161f4b340",
+    "status": "verified",
+    "marker": "obs:cone-step: positive extension probability supplies an actual supported good grid"
+  },
+  {
+    "path": "BoringMilliken/DensityGridWitness.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_pos_exists_supported",
+    "blob": "9c8e4a7b3d37b752300d93f9aa731c0161f4b340",
+    "status": "verified",
+    "marker": "obs:cone-step: positive extension probability supplies an actual supported good grid"
+  },
+  {
+    "path": "BoringMilliken/DensityGridWitness.lean",
+    "declaration": "BoringMilliken.Density.forestExtensionProbability_pos_exists",
+    "blob": "9c8e4a7b3d37b752300d93f9aa731c0161f4b340",
+    "status": "verified",
+    "marker": "obs:cone-step: positive extension probability supplies an actual supported good grid"
+  },
+  {
+    "path": "BoringMilliken/DensityForestSelection.lean",
+    "declaration": "BoringMilliken.Density.forest_infinite_dense_extensions",
+    "blob": "a732c9a3a2ca72d679a64ccd8d4eeee2b916faab",
+    "status": "verified",
+    "marker": "lem:dense-extensions and cor:density-correlation: finite/infinite root selection and many high-success levels"
+  },
+  {
+    "path": "BoringMilliken/DensityForestSelection.lean",
+    "declaration": "BoringMilliken.Density.forest_dense_two_level_grid",
+    "blob": "a732c9a3a2ca72d679a64ccd8d4eeee2b916faab",
+    "status": "verified",
+    "marker": "lem:dense-extensions and cor:density-correlation: finite/infinite root selection and many high-success levels"
+  },
+  {
+    "path": "BoringMilliken/DensityForestSelection.lean",
+    "declaration": "BoringMilliken.Density.forest_many_dense_extensions",
+    "blob": "a732c9a3a2ca72d679a64ccd8d4eeee2b916faab",
+    "status": "verified",
+    "marker": "lem:dense-extensions and cor:density-correlation: finite/infinite root selection and many high-success levels"
   }
 ]
