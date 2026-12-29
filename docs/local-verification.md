@@ -945,3 +945,25 @@ exact source declarations, with 15 historical density/projection/generic
 fusion reports reused. Module graph (196 production modules), root-only
 source hygiene, 13 checker tests and order-sensitivity regression pass.
 Full standard Lake build and dependency-pin verification remain pending.
+
+## Exact ordered-safety composition
+
+The local workspace was reset after the previous checkpoint. The full
+project source tree was restored and hash-checked against the pushed
+commit, and the pinned Lean toolchain and required dependency subset for
+these proofs were rebuilt. `SublevelComposition` proves that selecting
+ordered sublevels twice is literally the composite selection; it compares
+both the boring predicate and specified safe choices. `SublevelTransport`
+proves commutation with child relabelling and combines these operations
+into a single composite restriction/transport equality. This is purely
+finite-level algebra; the geometric boundary lift and actual child-label
+compatibility are still open.
+
+All 10 new named declarations were directly checked locally and pass the
+axiom whitelist, see `local-sublevel-composition-axioms.txt`. All 693
+linked source blobs and the corresponding direct-audit queries have been
+checked statically; the earlier 683 declarations retain their previous
+audit status, not a new whole-project replay. The 198-module graph,
+root-only source hygiene, 13 checker tests and order-sensitivity
+regression pass. The extended dependency reconstruction and full standard
+Lake build are not yet complete.

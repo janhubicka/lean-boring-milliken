@@ -1,0 +1,13 @@
+import BoringMilliken.SublevelComposition
+import BoringMilliken.SublevelTransport
+
+#print axioms BoringMilliken.OrderedSublevel.compose
+#print axioms BoringMilliken.OrderedSublevel.compose_index
+#print axioms BoringMilliken.Prescription.liftSublevel_compose
+#print axioms BoringMilliken.OrderedSafety.select
+#print axioms BoringMilliken.OrderedSafety.select_boring
+#print axioms BoringMilliken.OrderedSafety.select_safe
+#print axioms BoringMilliken.OrderedSafety.select_compose
+#print axioms BoringMilliken.OrderedSafety.select_transport
+#print axioms BoringMilliken.OrderedSafety.transport_trans
+#print axioms BoringMilliken.OrderedSafety.select_transport_select_transport

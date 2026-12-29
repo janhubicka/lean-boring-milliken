@@ -4779,5 +4779,75 @@
     "blob": "87a86a1d2f4358cfcdfbefbff6f0d7947125c199",
     "status": "partial",
     "marker": "finite stabilization: geometric strong-product composition, exact node/tuple transport and root boringness"
+  },
+  {
+    "path": "BoringMilliken/SublevelComposition.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.compose",
+    "blob": "09b5b46db44cc3da5cb5c5a6b969e04c3a0eeea8",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/SublevelComposition.lean",
+    "declaration": "BoringMilliken.OrderedSublevel.compose_index",
+    "blob": "09b5b46db44cc3da5cb5c5a6b969e04c3a0eeea8",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/SublevelComposition.lean",
+    "declaration": "BoringMilliken.Prescription.liftSublevel_compose",
+    "blob": "09b5b46db44cc3da5cb5c5a6b969e04c3a0eeea8",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/SublevelComposition.lean",
+    "declaration": "BoringMilliken.OrderedSafety.select",
+    "blob": "09b5b46db44cc3da5cb5c5a6b969e04c3a0eeea8",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/SublevelComposition.lean",
+    "declaration": "BoringMilliken.OrderedSafety.select_boring",
+    "blob": "09b5b46db44cc3da5cb5c5a6b969e04c3a0eeea8",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/SublevelComposition.lean",
+    "declaration": "BoringMilliken.OrderedSafety.select_safe",
+    "blob": "09b5b46db44cc3da5cb5c5a6b969e04c3a0eeea8",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/SublevelComposition.lean",
+    "declaration": "BoringMilliken.OrderedSafety.select_compose",
+    "blob": "09b5b46db44cc3da5cb5c5a6b969e04c3a0eeea8",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/SublevelTransport.lean",
+    "declaration": "BoringMilliken.OrderedSafety.select_transport",
+    "blob": "33517908b3b25c4f7aac402c0ddc3ce813ae54ea",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/SublevelTransport.lean",
+    "declaration": "BoringMilliken.OrderedSafety.transport_trans",
+    "blob": "33517908b3b25c4f7aac402c0ddc3ce813ae54ea",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/SublevelTransport.lean",
+    "declaration": "BoringMilliken.OrderedSafety.select_transport_select_transport",
+    "blob": "33517908b3b25c4f7aac402c0ddc3ce813ae54ea",
+    "status": "partial",
+    "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
   }
 ]

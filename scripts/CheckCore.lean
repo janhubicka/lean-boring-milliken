@@ -1,3 +1,5 @@
+import BoringMilliken.SublevelComposition
+import BoringMilliken.SublevelTransport
 import BoringMilliken.StrongProductComposition
 import BoringMilliken.FiniteStabilizationGeometry
 import BoringMilliken.RefinementTupleGeometry
@@ -1528,3 +1530,13 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.StabilizationState.Refinement.composeTrees
 #print axioms BoringMilliken.StabilizationState.Refinement.composeTrees_levels
 #print axioms BoringMilliken.StabilizationState.Refinement.composeTrees_root_boring
+#print axioms BoringMilliken.OrderedSublevel.compose
+#print axioms BoringMilliken.OrderedSublevel.compose_index
+#print axioms BoringMilliken.Prescription.liftSublevel_compose
+#print axioms BoringMilliken.OrderedSafety.select
+#print axioms BoringMilliken.OrderedSafety.select_boring
+#print axioms BoringMilliken.OrderedSafety.select_safe
+#print axioms BoringMilliken.OrderedSafety.select_compose
+#print axioms BoringMilliken.OrderedSafety.select_transport
+#print axioms BoringMilliken.OrderedSafety.transport_trans
+#print axioms BoringMilliken.OrderedSafety.select_transport_select_transport

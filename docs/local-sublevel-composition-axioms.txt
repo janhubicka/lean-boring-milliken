@@ -1,0 +1,12 @@
+'BoringMilliken.OrderedSublevel.compose' does not depend on any axioms
+'BoringMilliken.OrderedSublevel.compose_index' does not depend on any axioms
+'BoringMilliken.Prescription.liftSublevel_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.select_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.select_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.select_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.select_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedSafety.transport_trans' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedSafety.select_transport_select_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

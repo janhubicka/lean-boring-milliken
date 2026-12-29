@@ -309,3 +309,13 @@ of the composed boundary maps (using the full-lift theorem), compare their
 induced safety and default paths with iterative relabelling, and construct
 the actual nested fusion. None of these remaining claims follows from
 carrier inclusion alone.
+
+The finite-level algebra for composition is now complete in
+`SublevelComposition` and `SublevelTransport`: exact composed lift of
+prescriptions, equality of ordered-safety structures under two selections,
+commutation with dependent child relabelling and equality of a pair of
+selection/relabelling operations with the composite. These statements
+include the specified safe choice on every prescription, not just
+boringness or the default. Proving that the actual geometric composite
+child equivalences agree with these algebraic composites and that each
+composed boundary is jointly boring remains open.
