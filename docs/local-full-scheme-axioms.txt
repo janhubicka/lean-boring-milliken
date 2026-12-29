@@ -1,0 +1,150 @@
+'BoringMilliken.OrderedForest.FullExtensionMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.endpoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.image_descends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.image_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.paths_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.ext_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.ext_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.ofPartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.ofPartial_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.rootProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.ofRootProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.ofRootProduct_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.rootProduct_toRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.ofRootProduct_rootProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.rootProduct_ofRootProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.rootProductEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock.asMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.levels_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.rootMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.boundaryMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ofMaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ofMaps_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_boundary_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ext_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock.asMap_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ofMaps_rootMap_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ofMaps_boundaryMap_heq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_eq_of_maps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ofMaps_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.liftRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.liftBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.liftStrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.liftStrong_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.liftBoundary_next_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.liftStrong_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.ext_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.eq_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.identityBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.extensionBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.extensionBlock_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.prefix_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.prefix_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.prefix_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.prefix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.prefix_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.prefix_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ofPrefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ofPrefixes_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.prefixes_compatible_of_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.exists_scheme_of_compatible_prefixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock.Respects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock.respects_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock.respects_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock.eq_of_respects_of_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.RangeSubscheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.index_eq_of_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.exists_covering_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_antisymm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.schemeApproximationSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemePrefixes_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.extend_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.levels_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.RangeSubscheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.exists_covering_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.truncate_rangeSubscheme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.empty_rangeSubscheme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.prefix_rangeSubscheme_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock.boundedFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.finish_lt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.height_le_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeLeFin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeLeFin_lowerFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeFinitization' depends on axioms: [propext, Classical.choice, Quot.sound]

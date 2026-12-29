@@ -373,3 +373,24 @@ the proved HL input for A.4), and the cone and neighbourhood
 projection identifications. Reuse the checked abstract Ellentuck and
 projection results upstream for the concrete Milliken conclusion.
 The full standard Lake replay remains outstanding. Density is deferred.
+
+**Update:** finite and infinite full extension scheme types, the
+absolute projection and its exact surjectivity (via safe completion)
+are checked. The height-one full map/product-tuple bijection is
+available independently of infinite schemes. The new range-ancestor
+comparison asks that every endpoint of each subscheme block descend
+from an endpoint of each crossed containing block, and that target
+levels be selected from the containing scheme. This is a partial
+order. It avoids keeping arbitrary choices of intermediate maps in
+the order witnesses. The actual finite prefixes satisfy the A.1
+interface and the sequential closedness criterion; for the range
+comparison the complete A.2 interface is constructed.
+
+Next prove the equivalence of the range-ancestor condition to the
+manuscript's omitted-level composition (using uniqueness of paths
+and safe completion of the partial intermediate basic maps).
+Establish relative projection-surjectivity and finite extension
+inside a containing scheme, the exact depth/shift/splice identities,
+and A.3/A.4. The abstract Ellentuck theorem can then be applied to
+the concrete space, and the neighbourhood projection transferred to
+boring strong products. The density section remains deferred.

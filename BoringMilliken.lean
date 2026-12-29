@@ -218,3 +218,11 @@ import BoringMilliken.FrozenPrefixStability
 import BoringMilliken.FrozenDefaultPaths
 import BoringMilliken.ActualFusionStability
 import BoringMilliken.BoringHalpernLauchli
+import BoringMilliken.FullExtensionMap
+import BoringMilliken.FullScheme
+import BoringMilliken.FullSchemeProjection
+import BoringMilliken.FiniteScheme
+import BoringMilliken.SchemeRangeOrder
+import BoringMilliken.SchemeApproximations
+import BoringMilliken.FiniteSchemeOrder
+import BoringMilliken.SchemeFinitization

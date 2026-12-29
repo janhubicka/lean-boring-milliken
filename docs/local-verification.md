@@ -1080,3 +1080,37 @@ exact blobs and unique audit commands. The 220-module production graph,
 root-only source hygiene, 13 checker tests and order-sensitivity regression
 pass. This is a reduced-import local replay, not a standard Lake build
 or a fresh complete replay. No density formalization was added.
+
+### Full extension schemes and range-order finitization
+
+The eight new modules `FullExtensionMap`, `FullScheme`,
+`FullSchemeProjection`, `FiniteScheme`, `SchemeRangeOrder`,
+`SchemeApproximations`, `FiniteSchemeOrder` and `SchemeFinitization`
+compiled locally. The `SchemeFinitization` import closure contains
+1044 checked modules in the recovered dependency environment.
+Full boring maps retain every endpoint, are finite at fixed
+source/target levels, and at source zero correspond bijectively
+to boring product tuples. An infinite scheme projects to a boring
+strong product with exactly the original levels and restrictions to
+the selected boundaries. Conversely every boring strong product is
+the exact projection of a full scheme obtained by safe completion.
+
+The range-ancestor order on full schemes is a partial order; its
+finite variant is reflexive and transitive. Finite prefixes are
+realized, separated, coherent, and compatible prefixes reconstruct a
+full scheme. The resulting upstream `ApproximationSystem` and
+`Finitization` are constructed, including the finite lower cones,
+finite-prefix characterization of the infinite order and initial
+segment clause. The sequential closedness criterion is checked.
+The range-ancestor condition must still be identified with the
+manuscript's omitted-level composition relation. Neither relative
+projection-surjectivity inside a prescribed scheme nor A.3/A.4 of
+this concrete system is proved yet.
+
+All 94 new named declarations pass direct transitive axiom audits
+(only the standard whitelist); see `local-full-scheme-axioms.txt`.
+All 922 linked blobs and unique audit commands match. The
+228-module production graph, root-only source hygiene, 13 checker
+tests and order-sensitivity regression pass. As before this is a
+reduced-import local replay, not a standard Lake build. Density is
+unchanged.

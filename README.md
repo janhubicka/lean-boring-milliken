@@ -65,8 +65,8 @@ See `docs/local-verification.md` for the precise boundary.
   finite priority step from the branch claim and default stability, and
   `DimensionInduction` transfers it to actual ambient endpoint maps.
   `SelectedForestInduction` now applies lower-dimensional density to an actual
-  selected strong forest, leaving the stabilizing strong product as the
-  remaining unproved induction input.
+  selected strong forest; the stabilizing strong product is supplied by
+  the actual fusion in `ActualFusionStability`.
   `DefaultBeforeFree` and `DefaultBranchConditioning` prove the ordered-safe
   compatibility of free paths with all default branches to their left.
   `FreeConeSelection`, `FreeConeForest`, and `PartialConeGeometry` realize the
@@ -258,6 +258,14 @@ See `docs/local-verification.md` for the precise boundary.
   safe successor. Children need not be uniquely determined by their labels.
 * `Density` and `InfiniteExtraction`: reusable weighted telescoping, averaging,
   and the finite-to-infinite density extraction lemma.
+* `FullExtensionMap`, `FullScheme`, and `FullSchemeProjection`: actual full
+  boring maps and schemes, height-one product equivalence, and absolute
+  surjectivity onto boring strong products by safe completion.
+* `FiniteScheme`, `SchemeRangeOrder`, `SchemeApproximations`,
+  `FiniteSchemeOrder`, and `SchemeFinitization`: finite prefixes, their
+  reconstruction and realization, the range-ancestor order, and A.1/A.2
+  in the upstream abstraction. The equivalence of the range order with
+  omitted-level composition and the concrete A.3/A.4 remain to be checked.
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 

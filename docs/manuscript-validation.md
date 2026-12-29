@@ -110,3 +110,28 @@ Lake build still need an audit, so the marks distinguish the verified
 interface from a fully audited manuscript match. This does not yet
 prove the concrete topological Ramsey space of full extension schemes,
 or the resulting Milliken theorem.
+
+### Full extension schemes, absolute projection and A.1/A.2
+
+The definitions use absolute source/target levels and the existing
+actual boring endpoint maps. A full map is determined by its actual
+endpoints, and a full map with source zero is exactly a boring product
+tuple. `FullScheme.projection` constructs the manuscript's infinite
+strong product and proves its boringness; `projection_boundary_agrees`
+identifies the restriction of the full map on the selected boundary.
+`FullScheme.projection_surjective` proves absolute surjectivity, not
+yet Observation es-str's relative surjectivity inside a fixed
+containing scheme. That relative condition remains essential for
+both the Milliken height-one step and the neighbourhood projection.
+
+`FiniteScheme` constructs the actual height-indexed prefixes,
+including the empty prefix and extension by successive identity
+maps. A.1 is packaged using `schemeApproximationSystem`;
+`schemePrefixes_closed` proves the compatible-prefix reconstruction
+criterion. The finite and infinite `RangeSubscheme` comparisons
+are defined by level selection and ancestor membership in the range
+of every crossed block. `schemeFinitization` checks all three A.2
+conditions for this order, without assuming A.3 or A.4. The
+correspondence to the composition-of-full-and-basic-maps definition
+in the manuscript is an outstanding obligation, so marks at the
+manuscript's A.2 and partial-order claims are partial.

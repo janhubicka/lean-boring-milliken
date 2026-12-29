@@ -1,0 +1,103 @@
+import BoringMilliken.FullExtensionMap
+import BoringMilliken.FullScheme
+import BoringMilliken.FullSchemeProjection
+import BoringMilliken.FiniteScheme
+import BoringMilliken.SchemeRangeOrder
+import BoringMilliken.SchemeApproximations
+import BoringMilliken.FiniteSchemeOrder
+import BoringMilliken.SchemeFinitization
+
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.image
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.endpoint_eq
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.image_descends
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.image_injective
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.paths_boring
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.ext_map
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.ext_image
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.ofPartial
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.ofPartial_agrees
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.identity
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.rootProduct
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.ofRootProduct
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.ofRootProduct_image
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.rootProduct_toRoot
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.ofRootProduct_rootProduct
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.rootProduct_ofRootProduct
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.rootProductEquiv
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.finish
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.asMap
+#print axioms BoringMilliken.OrderedForest.FullScheme
+#print axioms BoringMilliken.OrderedForest.FullScheme.levels
+#print axioms BoringMilliken.OrderedForest.FullScheme.levels_strict
+#print axioms BoringMilliken.OrderedForest.FullScheme.rootMap
+#print axioms BoringMilliken.OrderedForest.FullScheme.boundaryMap
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_levels
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_levels
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_boring
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_root
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_boundary_agrees
+#print axioms BoringMilliken.OrderedForest.FullScheme.ext_block
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.asMap_heq
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_rootMap_heq
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_boundaryMap_heq
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_eq_of_maps
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_projection
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftRoot
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftBoundary
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftStrong
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftStrong_levels
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftBoundary_next_mem
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftStrong_projection
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_surjective
+#print axioms BoringMilliken.OrderedForest.FiniteScheme
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.ext_block
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.empty
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.eq_empty
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.truncate
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.identityBlock
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.extensionBlock
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.extensionBlock_of_lt
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.extend
+#print axioms BoringMilliken.OrderedForest.FullScheme.approx
+#print axioms BoringMilliken.OrderedForest.FullScheme.prefix_truncate
+#print axioms BoringMilliken.OrderedForest.FullScheme.prefix_extend
+#print axioms BoringMilliken.OrderedForest.FullScheme.prefix_surjective
+#print axioms BoringMilliken.OrderedForest.FullScheme.prefix_zero
+#print axioms BoringMilliken.OrderedForest.FullScheme.prefix_separated
+#print axioms BoringMilliken.OrderedForest.FullScheme.prefix_coherent
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofPrefixes
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofPrefixes_prefix
+#print axioms BoringMilliken.OrderedForest.FullScheme.prefixes_compatible_of_succ
+#print axioms BoringMilliken.OrderedForest.FullScheme.exists_scheme_of_compatible_prefixes
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.Respects
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.respects_refl
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.respects_trans
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.eq_of_respects_of_levels
+#print axioms BoringMilliken.OrderedForest.FullScheme.RangeSubscheme
+#print axioms BoringMilliken.OrderedForest.FullScheme.index_eq_of_interval
+#print axioms BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_refl
+#print axioms BoringMilliken.OrderedForest.FullScheme.exists_covering_block
+#print axioms BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_trans
+#print axioms BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_antisymm
+#print axioms BoringMilliken.OrderedForest.schemeApproximationSystem
+#print axioms BoringMilliken.OrderedForest.schemePrefixes_closed
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.levels
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.extend_levels
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.levels_strict
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.RangeSubscheme
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_refl
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.exists_covering_block
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_trans
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.truncate_rangeSubscheme
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.empty_rangeSubscheme
+#print axioms BoringMilliken.OrderedForest.FullScheme.prefix_rangeSubscheme_iff
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.boundedFinite
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.finish_lt_bound
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.height_le_bound
+#print axioms BoringMilliken.OrderedForest.schemeLeFin
+#print axioms BoringMilliken.OrderedForest.schemeLeFin_lowerFinite
+#print axioms BoringMilliken.OrderedForest.schemeFinitization
