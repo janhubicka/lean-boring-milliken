@@ -383,3 +383,13 @@ restriction, and Jensen lower bound for the actual forest grid potential.
 The terminal potential is the indicator of the dense event. The remaining
 work is to assemble the local mixed-grid drift from these identities and
 then complete the cone induction and boring density transfers.
+
+The mixed-grid assembly now proves the exact finite law of total
+probability on rectangular grids, both unrestricted and surjective
+prescription average identities, and the numerical drift from these
+actual independent laws. The only remaining inputs to the generic
+drift are the lower bound on the onto mass and the lower bound on the
+mixed potential, which have separate proved lemmas. Normalization
+and the Jensen inequality for the uniform mixtures are also checked.
+Specializing these results to the integer branching bounds and the
+actual forest child averages is still pending.

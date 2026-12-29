@@ -1,0 +1,23 @@
+import BoringMilliken.DensityGridMixture
+import BoringMilliken.DensityMixedGrid
+import BoringMilliken.DensityUniformGridDrift
+
+#print axioms BoringMilliken.Density.uniformAverage
+#print axioms BoringMilliken.Density.sum_uniformAverage
+#print axioms BoringMilliken.Density.uniformAverage_comm
+#print axioms BoringMilliken.Density.uniformAverage_const
+#print axioms BoringMilliken.Density.independentWeight_uniform
+#print axioms BoringMilliken.Density.independentExpectation_uniform
+#print axioms BoringMilliken.Density.gridProbability_mixture
+#print axioms BoringMilliken.Density.gridProbability_uniform_mixture
+#print axioms BoringMilliken.Density.uniformAverage_prescription_readout
+#print axioms BoringMilliken.Density.onto_prescription_readout_sum
+#print axioms BoringMilliken.Density.gridGamma
+#print axioms BoringMilliken.Density.gridGamma_pos
+#print axioms BoringMilliken.Density.gridGamma_le_one
+#print axioms BoringMilliken.Density.sum_uniform_weight
+#print axioms BoringMilliken.Density.gridProbability_mixture_drift
+#print axioms BoringMilliken.Density.uniformMixture
+#print axioms BoringMilliken.Density.uniformMixture_nonneg
+#print axioms BoringMilliken.Density.uniformMixture_total
+#print axioms BoringMilliken.Density.uniformMixture_grid_jensen

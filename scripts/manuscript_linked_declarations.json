@@ -9126,5 +9126,138 @@
     "blob": "23a6d541418f6095183b2c0b3faef8483eeec7c0",
     "status": "relative",
     "marker": "actual forest grid potential"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.uniformAverage",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.sum_uniformAverage",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.uniformAverage_comm",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.uniformAverage_const",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.independentWeight_uniform",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.independentExpectation_uniform",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_mixture",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_uniform_mixture",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.uniformAverage_prescription_readout",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityGridMixture.lean",
+    "declaration": "BoringMilliken.Density.onto_prescription_readout_sum",
+    "blob": "47e321cef013379feba222839c9af2698bb5a927",
+    "status": "relative",
+    "marker": "uniform grid mixture and prescription averages"
+  },
+  {
+    "path": "BoringMilliken/DensityMixedGrid.lean",
+    "declaration": "BoringMilliken.Density.gridGamma",
+    "blob": "728bc13d196358872ec1abebf70e24982272aade",
+    "status": "relative",
+    "marker": "actual mixed-grid drift from prescription mass and potential lower bound"
+  },
+  {
+    "path": "BoringMilliken/DensityMixedGrid.lean",
+    "declaration": "BoringMilliken.Density.gridGamma_pos",
+    "blob": "728bc13d196358872ec1abebf70e24982272aade",
+    "status": "relative",
+    "marker": "actual mixed-grid drift from prescription mass and potential lower bound"
+  },
+  {
+    "path": "BoringMilliken/DensityMixedGrid.lean",
+    "declaration": "BoringMilliken.Density.gridGamma_le_one",
+    "blob": "728bc13d196358872ec1abebf70e24982272aade",
+    "status": "relative",
+    "marker": "actual mixed-grid drift from prescription mass and potential lower bound"
+  },
+  {
+    "path": "BoringMilliken/DensityMixedGrid.lean",
+    "declaration": "BoringMilliken.Density.sum_uniform_weight",
+    "blob": "728bc13d196358872ec1abebf70e24982272aade",
+    "status": "relative",
+    "marker": "actual mixed-grid drift from prescription mass and potential lower bound"
+  },
+  {
+    "path": "BoringMilliken/DensityMixedGrid.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_mixture_drift",
+    "blob": "728bc13d196358872ec1abebf70e24982272aade",
+    "status": "relative",
+    "marker": "actual mixed-grid drift from prescription mass and potential lower bound"
+  },
+  {
+    "path": "BoringMilliken/DensityUniformGridDrift.lean",
+    "declaration": "BoringMilliken.Density.uniformMixture",
+    "blob": "24e4d0df133fe06791887be878dfb5b4ef92cae8",
+    "status": "relative",
+    "marker": "uniform mixtures and quantitative drift"
+  },
+  {
+    "path": "BoringMilliken/DensityUniformGridDrift.lean",
+    "declaration": "BoringMilliken.Density.uniformMixture_nonneg",
+    "blob": "24e4d0df133fe06791887be878dfb5b4ef92cae8",
+    "status": "relative",
+    "marker": "uniform mixtures and quantitative drift"
+  },
+  {
+    "path": "BoringMilliken/DensityUniformGridDrift.lean",
+    "declaration": "BoringMilliken.Density.uniformMixture_total",
+    "blob": "24e4d0df133fe06791887be878dfb5b4ef92cae8",
+    "status": "relative",
+    "marker": "uniform mixtures and quantitative drift"
+  },
+  {
+    "path": "BoringMilliken/DensityUniformGridDrift.lean",
+    "declaration": "BoringMilliken.Density.uniformMixture_grid_jensen",
+    "blob": "24e4d0df133fe06791887be878dfb5b4ef92cae8",
+    "status": "relative",
+    "marker": "uniform mixtures and quantitative drift"
   }
 ]

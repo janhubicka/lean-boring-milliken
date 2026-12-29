@@ -537,3 +537,16 @@ the independent product law. The forest grid potential has the desired
 Jensen lower bound and terminal indicator. Remaining: instantiate the
 prescription average and drift inequalities, telescope on actual cones,
 then finish the cone induction and boring density transfers.
+
+
+**Update (generic mixed-grid drift):** the two-layer mixture identity,
+uniform joint laws, both prescription readout averages, and the
+generic drift inequality for actual independent finite mixtures
+are kernel-checked. The uniform mixture has normalized nonnegative
+weights and its grid Jensen lower bound is checked. The remaining
+specialization to the integer branching bounds has hit an elaboration
+timeout, so no complete forest drift or amplification theorem is
+claimed yet. Continue by making the matching Fintype instances and
+the prescription fraction and Jensen hypotheses explicit, then
+identify the forest child averages and telescope before the density
+cone induction and boring transfers.

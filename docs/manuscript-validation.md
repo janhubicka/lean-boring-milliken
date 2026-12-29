@@ -461,3 +461,22 @@ These results remove the remaining independent probability and
 conditional measure estimates, but do not yet assemble the concrete
 prescription averages into the local drift theorem. The cone induction
 and boring density transfers remain open in Lean.
+
+## Density validation: generic mixed-grid assembly
+
+- `DensityGridMixture` proves that uniformly mixing each entry of
+  a rectangular grid gives the actual uniform average of its conditional
+  prescription probabilities. It also proves the full and surjective
+  prescription readout-sum identities.
+- `DensityMixedGrid.gridProbability_mixture_drift` proves both local
+  drift inequalities for independent finite mixtures. It requires only
+  a lower bound on the onto prescription fraction and a lower bound
+  on the original mixed potential; the pointwise comparison, mixture
+  and all prescription averages are conclusions of checked lemmas.
+- `DensityUniformGridDrift` proves nonnegativity and normalization
+  of the uniform mixture and its grid Jensen bound.
+
+The generic drift remains an interface, not a proof of
+`lem:grid-amplification` on ambient forest levels. The final specialization
+to integer branching bounds and actual forest child averages needs
+further elaboration work. No new mathematical error was identified.

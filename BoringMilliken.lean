@@ -275,3 +275,6 @@ import BoringMilliken.DensityGridJensen
 import BoringMilliken.DensityGridRestrict
 import BoringMilliken.DensityConeLaw
 import BoringMilliken.DensityConeGrid
+import BoringMilliken.DensityGridMixture
+import BoringMilliken.DensityMixedGrid
+import BoringMilliken.DensityUniformGridDrift

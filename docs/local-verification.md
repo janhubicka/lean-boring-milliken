@@ -1331,3 +1331,19 @@ This remains the recovered reduced-import replay, not an ordinary full
 Lake build. The concrete Jensen bound, terminal potential, mixture and
 surjective restriction are checked. Actual drift assembly and the
 density cone induction and boring transfers are not yet proved.
+
+## Generic mixed-grid assembly (2026-12-29)
+
+Three new project modules compile in the recovered pinned-source local
+environment. The aggregate replay checked 2068 modules (zero failed
+or blocked). The complete CheckCore audit contains 1996 axiom queries,
+including all 19 new declarations; the direct report is
+`docs/local-density-mixed-grid-axioms.txt`. The axiom report checker,
+exact source linkage for 1323 declarations, source hygiene for 280 Lean
+files, module graph, order-sensitivity and the 13 checker tests all pass.
+Complete report SHA256:
+`a4b23b0ea02e304866857e4a6e31f95138ef0d26dd5e36d6b83eb5c3b9b3923f`.
+This remains the recovered reduced-import replay, not an ordinary full
+Lake build. The generic drift and uniform-mixture probability estimates
+are checked. Elaboration of the final specialization to the actual
+forest levels remains incomplete; no unfinished proof is included.
