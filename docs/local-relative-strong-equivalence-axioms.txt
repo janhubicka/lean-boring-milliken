@@ -1,0 +1,35 @@
+'BoringMilliken.StrongComposition.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.compose_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StrongComposition.exists_levelFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.exists_composeVector_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeVector_root_boring_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_tail_path_ancestor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_tail_boring_of_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.composeStrong_boundary_boring_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.composeVector_boring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringPoint_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringPoint_surjective_of_refines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringPoint_range_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringApprox_exists_relative_realizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringApprox_range_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringApproxEquivContained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringPointEquivContained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

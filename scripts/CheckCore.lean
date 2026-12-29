@@ -1,3 +1,9 @@
+import BoringMilliken.PosetInducedSafety
+import BoringMilliken.StrongProductFactor
+import BoringMilliken.StrongVectorFactor
+import BoringMilliken.StrongTailReflection
+import BoringMilliken.StrongBoundaryReflection
+import BoringMilliken.RelativeStrongEquivalence
 import BoringMilliken.StrongStepRealization
 import BoringMilliken.StrongStepEquiv
 import BoringMilliken.StrongApproximationDensity
@@ -3191,3 +3197,39 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.composeBoringApprox_subset_iff
 #print axioms BoringMilliken.OrderedForest.composeBoringApprox_subcarrier_iff
 #print axioms BoringMilliken.OrderedForest.composeBoringApproxEquivRange
+
+#print axioms BoringMilliken.StrongComposition.factor
+#print axioms BoringMilliken.StrongComposition.compose_factor
+#print axioms BoringMilliken.StrongComposition.exists_levelFactor
+#print axioms BoringMilliken.OrderedForest.exists_composeVector_eq
+#print axioms BoringMilliken.OrderedForest.composeVector_root_boring_reflect
+#print axioms BoringMilliken.OrderedForest.strongEvolution_tail_path_ancestor
+#print axioms BoringMilliken.OrderedForest.strongEvolution_tail_boring_of_endpoints
+#print axioms BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_boring_iff
+#print axioms BoringMilliken.OrderedForest.composeStrong_boundary_boring_reflect
+#print axioms BoringMilliken.OrderedForest.composeVector_boring_iff
+#print axioms BoringMilliken.OrderedForest.composeBoringPoint_injective
+#print axioms BoringMilliken.OrderedForest.composeBoringPoint_surjective_of_refines
+#print axioms BoringMilliken.OrderedForest.composeBoringPoint_range_iff
+#print axioms BoringMilliken.OrderedForest.boringApprox_exists_relative_realizer
+#print axioms BoringMilliken.OrderedForest.composeBoringApprox_range_iff
+#print axioms BoringMilliken.OrderedForest.composeBoringApproxEquivContained
+#print axioms BoringMilliken.OrderedForest.composeBoringPointEquivContained
+
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource_image
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource_bijective
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource_star_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedEvolution_boring_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedChildBit
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource_target
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedForest_target
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedForest_boring_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv_node
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedChildToSource
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv_target
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv_apply
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedChildToSource_bit
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv_boring_iff

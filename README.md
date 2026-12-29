@@ -461,9 +461,12 @@ EmptyStrongApproximationDensity prove the actual finite-approximation
 family theorems, not only tuple readouts, at all original bounds.
 RelativeStrongApproximation embeds the induced finite approximation
 space into the actual original-forest finite approximations, preserving
-and reflecting finite-carrier containment. The remaining crosswalk is the
-converse: every ambient boring finite approximation contained in the
-selected strong forest is boring in the induced system.
+and reflecting finite-carrier containment. StrongProductFactor and
+StrongVectorFactor recover the relative strong tree without thinning.
+StrongTailReflection and StrongBoundaryReflection reflect the joint
+boring prescriptions, and RelativeStrongEquivalence identifies both the
+finite and infinite induced approximation spaces with exactly the
+ambient boring approximations or points contained in the chosen forest.
 The finite threshold selection inequality is checked by the geometric
 alternative rather than the rank-integral proof.
 
@@ -493,8 +496,10 @@ ranges and retaining prescribed routes. `PosetEnvelopeSchedule`,
 marks by compressing the actual containing scheme, including the
 common height `1+k+4^k`. `PosetWords.bigRamsey_universal` proves finite
 big Ramsey degrees of every countably infinite universal partial order,
-with no geometric envelope hypothesis. The stronger induced-system
-correspondence between the transported boring systems remains a separate open formalization task.
+with no geometric envelope hypothesis. PosetInducedSafety gives an exact per-level equivalence of the source
+and induced binary partial prescriptions, reflects boringness, and
+commutes with actual child maps. The explicit two-stage ternary word-map
+composition identity can still be recorded as a separate declaration.
 `GapPathSampling` and `CompressedMapTransport` prove the exact equivalence
 of full boring maps on arbitrary retained levels and their original
 endpoints, including transport back to a compressed basic choice.

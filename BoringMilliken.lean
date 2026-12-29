@@ -363,3 +363,9 @@ import BoringMilliken.StrongApproximationDensity
 import BoringMilliken.EmptyStrongStepEquiv
 import BoringMilliken.EmptyStrongApproximationDensity
 import BoringMilliken.RelativeStrongApproximation
+import BoringMilliken.StrongProductFactor
+import BoringMilliken.StrongVectorFactor
+import BoringMilliken.StrongTailReflection
+import BoringMilliken.StrongBoundaryReflection
+import BoringMilliken.RelativeStrongEquivalence
+import BoringMilliken.PosetInducedSafety

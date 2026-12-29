@@ -690,3 +690,26 @@ carrier lies in the containing strong forest must arise from a boring
 approximation in its induced system. This is also the residual direction
 of the manuscript's early induced-system equivalence. The stronger
 poset induced-system identification remains separate.
+
+
+## Exact induced strong approximation spaces and poset safety
+
+The former converse induced-system representation obligation is now
+checked. StrongProductFactor factors an ambient strong subtree through
+the identity compression, and StrongVectorFactor synchronizes those
+factors. StrongTailReflection handles arbitrary active domains and
+different starting levels; StrongBoundaryReflection reflects the entire
+joint boundary prescription. RelativeStrongEquivalence gives exact
+equivalences for ambient boring infinite points and finite
+approximations contained in a boring strong forest. Its finite
+realization theorem requires only finite-carrier containment, not that
+the original infinite realizer is contained.
+
+For the poset application, PosetInducedSafety identifies selected nodes
+with source binary vectors, preserves their comparison relation, labels
+each actual child by the free bit, and proves compatibility of both
+actual edge maps. selectedPrescriptionEquiv_boring_iff is the exact
+two-way boringness statement for the correspondence of all partial
+prescriptions. The separate explicit identity of composed ternary
+word maps has not yet been packaged as a declaration; the finite
+word-range factorization used for the Ramsey theorems was already checked.

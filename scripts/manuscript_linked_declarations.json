@@ -15006,5 +15006,243 @@
     "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
     "status": "verified",
     "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongProductFactor.lean",
+    "declaration": "BoringMilliken.StrongComposition.factor",
+    "blob": "c9a68262b49ca782d1c4e5812db2a71a557175b8",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/StrongProductFactor.lean",
+    "declaration": "BoringMilliken.StrongComposition.compose_factor",
+    "blob": "c9a68262b49ca782d1c4e5812db2a71a557175b8",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/StrongProductFactor.lean",
+    "declaration": "BoringMilliken.StrongComposition.exists_levelFactor",
+    "blob": "c9a68262b49ca782d1c4e5812db2a71a557175b8",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/StrongVectorFactor.lean",
+    "declaration": "BoringMilliken.OrderedForest.exists_composeVector_eq",
+    "blob": "77e86faaa95ba2f6c1a3a6ed3d68f3eff6428bcb",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/StrongVectorFactor.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_root_boring_reflect",
+    "blob": "77e86faaa95ba2f6c1a3a6ed3d68f3eff6428bcb",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/StrongTailReflection.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_tail_path_ancestor",
+    "blob": "99844af65acef1db1df010d452c38544b88f549d",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/StrongTailReflection.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_tail_boring_of_endpoints",
+    "blob": "99844af65acef1db1df010d452c38544b88f549d",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundaryReflection.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_boring_iff",
+    "blob": "32bf315ef6465167a067625709f7e29bc1a1965a",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundaryReflection.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeStrong_boundary_boring_reflect",
+    "blob": "32bf315ef6465167a067625709f7e29bc1a1965a",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_boring_iff",
+    "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringPoint_injective",
+    "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringPoint_surjective_of_refines",
+    "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringPoint_range_iff",
+    "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringApprox_exists_relative_realizer",
+    "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringApprox_range_iff",
+    "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringApproxEquivContained",
+    "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringPointEquivContained",
+    "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+    "status": "verified",
+    "marker": "exact relative boring strong products and finite approximations"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedSource",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedSource_image",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedSource_bijective",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedSource_star_iff",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedEvolution_boring_iff",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedChildBit",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedSource_target",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedForest_target",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedForest_boring_iff",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv_node",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedChildToSource",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv_target",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv_apply",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedChildToSource_bit",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
+  },
+  {
+    "path": "BoringMilliken/PosetInducedSafety.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv_boring_iff",
+    "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+    "status": "verified",
+    "marker": "exact poset induced monotone partial prescriptions and free-bit targets"
   }
 ]

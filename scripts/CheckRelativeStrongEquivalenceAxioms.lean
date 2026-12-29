@@ -1,0 +1,23 @@
+import BoringMilliken.StrongProductFactor
+import BoringMilliken.StrongVectorFactor
+import BoringMilliken.StrongTailReflection
+import BoringMilliken.StrongBoundaryReflection
+import BoringMilliken.RelativeStrongEquivalence
+
+#print axioms BoringMilliken.StrongComposition.factor
+#print axioms BoringMilliken.StrongComposition.compose_factor
+#print axioms BoringMilliken.StrongComposition.exists_levelFactor
+#print axioms BoringMilliken.OrderedForest.exists_composeVector_eq
+#print axioms BoringMilliken.OrderedForest.composeVector_root_boring_reflect
+#print axioms BoringMilliken.OrderedForest.strongEvolution_tail_path_ancestor
+#print axioms BoringMilliken.OrderedForest.strongEvolution_tail_boring_of_endpoints
+#print axioms BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_boring_iff
+#print axioms BoringMilliken.OrderedForest.composeStrong_boundary_boring_reflect
+#print axioms BoringMilliken.OrderedForest.composeVector_boring_iff
+#print axioms BoringMilliken.OrderedForest.composeBoringPoint_injective
+#print axioms BoringMilliken.OrderedForest.composeBoringPoint_surjective_of_refines
+#print axioms BoringMilliken.OrderedForest.composeBoringPoint_range_iff
+#print axioms BoringMilliken.OrderedForest.boringApprox_exists_relative_realizer
+#print axioms BoringMilliken.OrderedForest.composeBoringApprox_range_iff
+#print axioms BoringMilliken.OrderedForest.composeBoringApproxEquivContained
+#print axioms BoringMilliken.OrderedForest.composeBoringPointEquivContained

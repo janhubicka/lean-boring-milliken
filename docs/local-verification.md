@@ -1648,3 +1648,27 @@ The stronger poset induced-system identification also remains separate.
 The second public full Lake run (52606901802) was still in its strict
 verification step at the local audit. Main pushes no longer cancel an
 in-flight main audit, preserving its result and dependency cache.
+
+## Exact induced strong space and binary safety (2026-12-29)
+
+The recovered pinned Lean replay checked 2186 reachable modules with
+zero failures or blocks. CheckCore has 2851 direct queries, including
+17 new queries in scripts/CheckRelativeStrongEquivalenceAxioms.lean and
+17 in scripts/CheckPosetInducedSafetyAxioms.lean. The corresponding
+reports are docs/local-relative-strong-equivalence-axioms.txt
+(SHA-256 62a1325540b44b052609ef2a9a779cab0cb33ed7f82a2457a8283d7fe60665d0)
+and docs/local-poset-induced-safety-axioms.txt
+(SHA-256 41a4e5bef2a2653f536545e264af9ee6d588ad6e3911e29dcd6dc50a54e26358).
+The manifest has 2178 directly audited exact-source entries. The
+new declarations depend only on ordinary Lean axioms.
+
+The general relative boring approximation equivalence is checked
+in both directions, for all finite heights and infinite points. The
+poset's actual induced safety is identified on all partial
+prescriptions with commuting child maps. The separate explicit
+composed ternary word-map identity is not yet a standalone declaration.
+
+The second and third public full Lake runs (52606901802 and
+52609894011) both completed successfully, including the strict gate.
+The current change was checked using recovered pinned local replay;
+the new public Lake run is independent confirmation, not assumed green.

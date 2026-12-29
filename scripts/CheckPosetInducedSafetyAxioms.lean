@@ -1,0 +1,19 @@
+import BoringMilliken.PosetInducedSafety
+
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource_image
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource_bijective
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource_star_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedEvolution_boring_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedChildBit
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedSource_target
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedForest_target
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedForest_boring_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv_node
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedChildToSource
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv_target
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv_apply
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedChildToSource_bit
+#print axioms BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv_boring_iff
