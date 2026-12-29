@@ -13599,5 +13599,509 @@
     "blob": "23ffaeda30d90b3ef9c8bb27ba21410b0c0b0d05",
     "status": "verified",
     "marker": "cor:density-last-level: exact finite bound and prescribed last level"
+  },
+  {
+    "path": "BoringMilliken/PrunedAmbient.lean",
+    "declaration": "BoringMilliken.PrunedKernel",
+    "blob": "55913177fe2bf901459df581f820659e1699d279",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/PrunedAmbient.lean",
+    "declaration": "BoringMilliken.PrunedKernel.covBy_iff",
+    "blob": "55913177fe2bf901459df581f820659e1699d279",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/PrunedAmbient.lean",
+    "declaration": "BoringMilliken.PrunedKernel.ambient",
+    "blob": "55913177fe2bf901459df581f820659e1699d279",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/PrunedAmbient.lean",
+    "declaration": "BoringMilliken.PrunedKernel.pred_val",
+    "blob": "55913177fe2bf901459df581f820659e1699d279",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/PrunedAmbient.lean",
+    "declaration": "BoringMilliken.PrunedKernel.iterate_pred_val",
+    "blob": "55913177fe2bf901459df581f820659e1699d279",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/PrunedAmbient.lean",
+    "declaration": "BoringMilliken.PrunedKernel.ambient_level",
+    "blob": "55913177fe2bf901459df581f820659e1699d279",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.Segment",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.Good",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.segment_refl",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.segment_mono_end",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.good_down",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.segment_mono_start",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.segment_append",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.exists_segment",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.kernel",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentEdges.lean",
+    "declaration": "BoringMilliken.IndependentEdges.good_segment",
+    "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.Kept",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.kept_good",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.kept_level",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.lift_next_exists",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.liftSelection",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.liftSelection_next_segment",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.liftSelection_frontier_good",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.liftStrong",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.liftStrong_good",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/IndependentStrongLift.lean",
+    "declaration": "BoringMilliken.IndependentEdges.liftStrong_segment",
+    "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.goodForest",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.IndependentStrongProduct",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.IndependentLevelGood",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.liftGoodForest",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.liftGoodForest_boring",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.liftGoodForest_good",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.finite_independent_densityHL",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.infinite_independent_densityHL",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.finite_independent_densityHL_infinite_levels",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransfer.lean",
+    "declaration": "BoringMilliken.Density.finite_independent_densityHL_last_level",
+    "blob": "d300039c1356bf58fdb2ca88d92de0b286273df9",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentEdges.lean",
+    "declaration": "BoringMilliken.Forest.ungraded",
+    "blob": "2ebc7bc311d7f54726beeacde52bcbdaab4b3220",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentEdges.lean",
+    "declaration": "BoringMilliken.Forest.ungraded_injective",
+    "blob": "2ebc7bc311d7f54726beeacde52bcbdaab4b3220",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentEdges.lean",
+    "declaration": "BoringMilliken.Forest.ungraded_level_eq",
+    "blob": "2ebc7bc311d7f54726beeacde52bcbdaab4b3220",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentEdges.lean",
+    "declaration": "BoringMilliken.OrderedForest.edgeAllowed",
+    "blob": "2ebc7bc311d7f54726beeacde52bcbdaab4b3220",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentEdges.lean",
+    "declaration": "BoringMilliken.OrderedForest.edgeAllowed_indexed",
+    "blob": "2ebc7bc311d7f54726beeacde52bcbdaab4b3220",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentEdges.lean",
+    "declaration": "BoringMilliken.OrderedForest.edgeAllowed_exists",
+    "blob": "2ebc7bc311d7f54726beeacde52bcbdaab4b3220",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentEdges.lean",
+    "declaration": "BoringMilliken.OrderedForest.singletonEdges",
+    "blob": "2ebc7bc311d7f54726beeacde52bcbdaab4b3220",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentEdges.lean",
+    "declaration": "BoringMilliken.LevelEvolution.PathFamily.boring_iff_singletons",
+    "blob": "2ebc7bc311d7f54726beeacde52bcbdaab4b3220",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.edgeAllowed_iff_of_nodes",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.path_nodes_ancestor",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.vertex",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.vertex_spec",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.vertex_level",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.vertex_enum",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.vertex_zero",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.vertex_mono",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.vertex_covBy",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.vertex_edge_allowed",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.vertex_segment_iff",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.endpoint_vertex_eq",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.endpoint_boring_iff_segments",
+    "blob": "956fd783b2390823ed6e39c0f4ef4f0dc5120eab",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.product_boring_iff_good",
+    "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.goodProductEquiv",
+    "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.independentStrongProduct_to_ordered",
+    "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.finite_ordered_independent_densityHL",
+    "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.infinite_ordered_independent_densityHL",
+    "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_infinite_levels",
+    "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/OrderedIndependentDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_last_level",
+    "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/InducedIndependence.lean",
+    "declaration": "BoringMilliken.OrderedSafety.independent_transport",
+    "blob": "e5df06e7030f606932c2fec5cd0201695fdec171",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/InducedIndependence.lean",
+    "declaration": "BoringMilliken.OrderedSafety.independent_select",
+    "blob": "e5df06e7030f606932c2fec5cd0201695fdec171",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/InducedIndependence.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedStrongBoringSystem_independent",
+    "blob": "e5df06e7030f606932c2fec5cd0201695fdec171",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/InducedIndependence.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelConeModel_independent",
+    "blob": "e5df06e7030f606932c2fec5cd0201695fdec171",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/RelativeDensityLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.relativeDensityLift",
+    "blob": "89d4fd3844fed5f85b870d4c4e026a823039e53d",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/SchemeDensityLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeDensityLift",
+    "blob": "826eff5f6f1d596cd54a92a9a576eafad6b13e3b",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/SchemeDensityLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeDensity_infinite",
+    "blob": "826eff5f6f1d596cd54a92a9a576eafad6b13e3b",
+    "status": "verified",
+    "marker": "independent boring density transfer; exact selected forest and induced safety"
   }
 ]

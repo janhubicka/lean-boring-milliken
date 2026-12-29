@@ -335,3 +335,13 @@ import BoringMilliken.DensityForestCorrelation
 import BoringMilliken.StrongTerminalFrontier
 import BoringMilliken.DensityPullback
 import BoringMilliken.DensityLastLevel
+import BoringMilliken.PrunedAmbient
+import BoringMilliken.IndependentEdges
+import BoringMilliken.IndependentStrongLift
+import BoringMilliken.DensityIndependentTransfer
+import BoringMilliken.OrderedIndependentEdges
+import BoringMilliken.OrderedIndependentPaths
+import BoringMilliken.OrderedIndependentDensity
+import BoringMilliken.InducedIndependence
+import BoringMilliken.RelativeDensityLift
+import BoringMilliken.SchemeDensityLift

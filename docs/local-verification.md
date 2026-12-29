@@ -1567,3 +1567,19 @@ a recovered reduced-import replay, not an ordinary full Lake build.
 
 The last-level corollary is proved at the exact finite density-HL
 threshold. Independent boring and fat-density transfers remain.
+
+## Independent boring density and one-level transfer (2026-12-29)
+
+The recovered pinned Lean replay checked 2162 reachable modules with
+zero failures or blocks. CheckCore has 2688 queries, including 72 new
+direct queries in scripts/CheckIndependentDensityAxioms.lean. The
+corresponding report is docs/local-independent-density-axioms.txt
+(SHA-256 2ca02c5922f497af78d115a7a43b43fa6c6638e6566995bd71d3da68dc9e481d).
+The exact-source manifest has 2015 directly audited entries;
+347 production Lean files are reachable. Only ordinary Lean axioms
+were recorded in the new report.
+
+This is a recovered reduced-import replay, not an ordinary full Lake
+build. The independent density corollary (all heights, last level)
+and the infinite one-level scheme statement are proved; the finite
+one-level scheme and protected strong-subtree cases remain.

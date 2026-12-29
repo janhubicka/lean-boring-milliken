@@ -425,8 +425,23 @@ selection lemma; `StrongTerminalFrontier` realizes a moved terminal
 frontier while retaining the earlier strong prefix; `DensityLastLevel`
 proves the exact last-level statement on actual forests.
 
-Remaining: independent boring and fat-density transfers. The finite threshold selection inequality is
-checked by the geometric alternative rather than the rank-integral proof.
+The independent boring density corollary (finite, infinite, finite height on
+infinite levels, and prescribed terminal level) is proved. PrunedAmbient
+provides actual rooted pruned subtypes, IndependentEdges identifies
+singleton-allowed paths, IndependentStrongLift completes the omitted
+ambient branches without adding any good frontier nodes, and
+OrderedIndependentDensity proves the exact equivalence with ordered
+boring maps and actual boring products. Only the good trees need the
+uniform branching bound.
+
+InducedIndependence proves independence of actual selected strong and
+cone forests. RelativeDensityLift proves transfer through strong
+composition, and SchemeDensityLift proves the prefix-preserving
+projection lift and infinite one-level density theorem for extension
+schemes. Remaining: the finite-height scheme statement and the protected
+arbitrary-root-set strong-subtree case of one-level density. The finite
+threshold selection inequality is checked by the geometric alternative
+rather than the rank-integral proof.
 
 ## Poset applications
 

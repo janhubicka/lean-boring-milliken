@@ -620,3 +620,13 @@ fat-density transfers.
 The independent pullback law and exact terminal-frontier continuation
 give the full last-level corollary at the same quantitative bound.
 Remaining: independent boring density and the fat-density transfers.
+
+**Update (independent boring density and one-level transfer).**
+The independent theorem is complete on the original ordered forest,
+including the exact quantitative bound and last-level variant. The
+pruned kernel retains levels and good tuples exactly, and completion
+does not create new good selected nodes. Independence is inherited by
+the actual selected and all-level cone safety systems. Relative strong
+composition and prefix-preserving scheme lifting are checked; the
+infinite-height scheme case is complete. Remaining: assemble the finite
+scheme and protected strong-subtree cases of the one-level theorem.

@@ -696,3 +696,34 @@ and fat-density transfers.
 
 The remaining density statements are the independent boring and
 one-level-extension (fat-density) transfers.
+
+## Density validation: independent boring extensions and one-level transfer
+
+- PrunedKernel.ambient_level identifies the same ambient level of each
+  retained node. IndependentEdges.kernel is the actual pruned subtree
+  of boring nodes.
+- endpoint_boring_iff_segments and goodProductEquiv identify the
+  original ordered boring maps and boring products with singleton
+  paths in the pruned kernel.
+- liftStrong, liftStrong_segment, liftStrong_good complete the
+  remaining ambient branches and preserve precisely the good frontier
+  nodes; independentStrongProduct_to_ordered verifies actual boring
+  root and joint boundary maps.
+- finite_ordered_independent_densityHL,
+  infinite_ordered_independent_densityHL,
+  finite_ordered_independent_densityHL_infinite_levels, and
+  finite_ordered_independent_densityHL_last_level prove the density
+  corollaries at their exact budgets.
+- selectedStrongBoringSystem_independent and
+  allLevelConeModel_independent verify inheritance of independence;
+  relativeDensityLift preserves all dense readouts under actual
+  strong composition.
+- schemeDensityLift preserves the fixed prefix and exact tail levels
+  while transferring membership of every one-step approximation;
+  schemeDensity_infinite proves the infinite scheme case with the
+  pulled-back density events.
+
+The complete one-level theorem remains partially verified: finite-height
+scheme refinement and the protected strong-subtree case still require
+assembly. The prior arbitrary-root-set realization and stronger poset
+induced-system identification also remain open.

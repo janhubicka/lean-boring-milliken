@@ -1,0 +1,90 @@
+'BoringMilliken.PrunedKernel' does not depend on any axioms
+'BoringMilliken.PrunedKernel.covBy_iff' does not depend on any axioms
+'BoringMilliken.PrunedKernel.ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PrunedKernel.pred_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PrunedKernel.iterate_pred_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PrunedKernel.ambient_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges' does not depend on any axioms
+'BoringMilliken.IndependentEdges.Segment' does not depend on any axioms
+'BoringMilliken.IndependentEdges.Good' does not depend on any axioms
+'BoringMilliken.IndependentEdges.segment_refl' does not depend on any axioms
+'BoringMilliken.IndependentEdges.segment_mono_end' does not depend on any axioms
+'BoringMilliken.IndependentEdges.good_down' does not depend on any axioms
+'BoringMilliken.IndependentEdges.segment_mono_start' does not depend on any axioms
+'BoringMilliken.IndependentEdges.segment_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.exists_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.good_segment' does not depend on any axioms
+'BoringMilliken.IndependentEdges.Kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.kept_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.kept_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.lift_next_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.liftSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.liftSelection_next_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.liftSelection_frontier_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.liftStrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.liftStrong_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IndependentEdges.liftStrong_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.goodForest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.IndependentStrongProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.IndependentLevelGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.liftGoodForest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.liftGoodForest_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.liftGoodForest_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.finite_independent_densityHL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.infinite_independent_densityHL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.finite_independent_densityHL_infinite_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.finite_independent_densityHL_last_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Forest.ungraded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.ungraded_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Forest.ungraded_level_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.edgeAllowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.edgeAllowed_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.edgeAllowed_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.singletonEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.PathFamily.boring_iff_singletons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.edgeAllowed_iff_of_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.path_nodes_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.vertex_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.vertex_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.vertex_enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.vertex_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.vertex_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.vertex_covBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.vertex_edge_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.vertex_segment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.endpoint_vertex_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.endpoint_boring_iff_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.product_boring_iff_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.goodProductEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.independentStrongProduct_to_ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.finite_ordered_independent_densityHL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.infinite_ordered_independent_densityHL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_infinite_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_last_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedSafety.independent_transport' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.OrderedSafety.independent_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongBoringSystem_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.allLevelConeModel_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.relativeDensityLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeDensityLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeDensity_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,83 @@
+import BoringMilliken.PrunedAmbient
+import BoringMilliken.IndependentEdges
+import BoringMilliken.IndependentStrongLift
+import BoringMilliken.DensityIndependentTransfer
+import BoringMilliken.OrderedIndependentEdges
+import BoringMilliken.OrderedIndependentPaths
+import BoringMilliken.OrderedIndependentDensity
+import BoringMilliken.InducedIndependence
+import BoringMilliken.RelativeDensityLift
+import BoringMilliken.SchemeDensityLift
+
+#print axioms BoringMilliken.PrunedKernel
+#print axioms BoringMilliken.PrunedKernel.covBy_iff
+#print axioms BoringMilliken.PrunedKernel.ambient
+#print axioms BoringMilliken.PrunedKernel.pred_val
+#print axioms BoringMilliken.PrunedKernel.iterate_pred_val
+#print axioms BoringMilliken.PrunedKernel.ambient_level
+#print axioms BoringMilliken.IndependentEdges
+#print axioms BoringMilliken.IndependentEdges.Segment
+#print axioms BoringMilliken.IndependentEdges.Good
+#print axioms BoringMilliken.IndependentEdges.segment_refl
+#print axioms BoringMilliken.IndependentEdges.segment_mono_end
+#print axioms BoringMilliken.IndependentEdges.good_down
+#print axioms BoringMilliken.IndependentEdges.segment_mono_start
+#print axioms BoringMilliken.IndependentEdges.segment_append
+#print axioms BoringMilliken.IndependentEdges.exists_segment
+#print axioms BoringMilliken.IndependentEdges.kernel
+#print axioms BoringMilliken.IndependentEdges.good_segment
+#print axioms BoringMilliken.IndependentEdges.Kept
+#print axioms BoringMilliken.IndependentEdges.kept_good
+#print axioms BoringMilliken.IndependentEdges.kept_level
+#print axioms BoringMilliken.IndependentEdges.lift_next_exists
+#print axioms BoringMilliken.IndependentEdges.liftSelection
+#print axioms BoringMilliken.IndependentEdges.liftSelection_next_segment
+#print axioms BoringMilliken.IndependentEdges.liftSelection_frontier_good
+#print axioms BoringMilliken.IndependentEdges.liftStrong
+#print axioms BoringMilliken.IndependentEdges.liftStrong_good
+#print axioms BoringMilliken.IndependentEdges.liftStrong_segment
+#print axioms BoringMilliken.Density.goodForest
+#print axioms BoringMilliken.Density.IndependentStrongProduct
+#print axioms BoringMilliken.Density.IndependentLevelGood
+#print axioms BoringMilliken.Density.liftGoodForest
+#print axioms BoringMilliken.Density.liftGoodForest_boring
+#print axioms BoringMilliken.Density.liftGoodForest_good
+#print axioms BoringMilliken.Density.finite_independent_densityHL
+#print axioms BoringMilliken.Density.infinite_independent_densityHL
+#print axioms BoringMilliken.Density.finite_independent_densityHL_infinite_levels
+#print axioms BoringMilliken.Density.finite_independent_densityHL_last_level
+#print axioms BoringMilliken.Forest.ungraded
+#print axioms BoringMilliken.Forest.ungraded_injective
+#print axioms BoringMilliken.Forest.ungraded_level_eq
+#print axioms BoringMilliken.OrderedForest.edgeAllowed
+#print axioms BoringMilliken.OrderedForest.edgeAllowed_indexed
+#print axioms BoringMilliken.OrderedForest.edgeAllowed_exists
+#print axioms BoringMilliken.OrderedForest.singletonEdges
+#print axioms BoringMilliken.LevelEvolution.PathFamily.boring_iff_singletons
+#print axioms BoringMilliken.OrderedForest.edgeAllowed_iff_of_nodes
+#print axioms BoringMilliken.OrderedForest.path_nodes_ancestor
+#print axioms BoringMilliken.OrderedForest.vertex
+#print axioms BoringMilliken.OrderedForest.vertex_spec
+#print axioms BoringMilliken.OrderedForest.vertex_level
+#print axioms BoringMilliken.OrderedForest.vertex_enum
+#print axioms BoringMilliken.OrderedForest.vertex_zero
+#print axioms BoringMilliken.OrderedForest.vertex_mono
+#print axioms BoringMilliken.OrderedForest.vertex_covBy
+#print axioms BoringMilliken.OrderedForest.vertex_edge_allowed
+#print axioms BoringMilliken.OrderedForest.vertex_segment_iff
+#print axioms BoringMilliken.OrderedForest.endpoint_vertex_eq
+#print axioms BoringMilliken.OrderedForest.endpoint_boring_iff_segments
+#print axioms BoringMilliken.OrderedForest.product_boring_iff_good
+#print axioms BoringMilliken.OrderedForest.goodProductEquiv
+#print axioms BoringMilliken.OrderedForest.independentStrongProduct_to_ordered
+#print axioms BoringMilliken.OrderedForest.finite_ordered_independent_densityHL
+#print axioms BoringMilliken.OrderedForest.infinite_ordered_independent_densityHL
+#print axioms BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_infinite_levels
+#print axioms BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_last_level
+#print axioms BoringMilliken.OrderedSafety.independent_transport
+#print axioms BoringMilliken.OrderedSafety.independent_select
+#print axioms BoringMilliken.OrderedForest.selectedStrongBoringSystem_independent
+#print axioms BoringMilliken.OrderedForest.allLevelConeModel_independent
+#print axioms BoringMilliken.OrderedForest.relativeDensityLift
+#print axioms BoringMilliken.OrderedForest.schemeDensityLift
+#print axioms BoringMilliken.OrderedForest.schemeDensity_infinite
