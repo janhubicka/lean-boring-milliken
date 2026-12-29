@@ -1,0 +1,72 @@
+'BoringMilliken.OrderedForest.FiniteScheme.snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.snoc_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.snoc_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_next_image_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boundaryRootSet_ancestor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStep_realize_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStep_realize_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootSetConeValue_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.rootSetGoodValue_image_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringApprox_sourceLevel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringApprox_level_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.StrongStepTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.StrongStepApproxAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.StrongStepReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStepReads_exists_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStepReads_exists_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStepReads_tuple_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStepReads_approx_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStepEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStepEquiv_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeVector_initialPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeVector_approx_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStepTupleFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStepDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongStepApprox_mem_of_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongApproximationDensity_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongApproximationDensity_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongApproximationDensity_finite_infinite_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.StrongRootApproxAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.StrongRootReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.boringRoot_realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootReads_exists_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootReads_exists_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootReads_tuple_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootReads_approx_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootTupleFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongRootApprox_mem_of_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongRootApproximationDensity_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongRootApproximationDensity_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongRootApproximationDensity_finite_infinite_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringApprox_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringApprox_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringApprox_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringApprox_subset_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringApprox_subcarrier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.composeBoringApproxEquivRange' depends on axioms: [propext, Classical.choice, Quot.sound]

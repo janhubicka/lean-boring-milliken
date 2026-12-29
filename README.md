@@ -453,9 +453,17 @@ boring partial endpoint maps and cone tuples, including their exact images.
 StrongOneStepDensity and IntrinsicStrongDensity cover the entire actual
 next source level of every intrinsic extension at the original bounds;
 EmptyStrongDensity handles the empty prefix, and StrongStepApproximation
-proves uniqueness from the prefix and new level. The remaining crosswalk is
-the realization of every good tuple over a fixed intrinsic prefix and the
-explicit original-forest finite-approximation identification.
+proves uniqueness from the prefix and new level. StrongStepRealization and StrongStepEquiv prove the exact bijection between
+good cone tuples and actual finite strong extensions of the nonempty
+boring prefix, with no infinite realization stored. EmptyStrongStepEquiv
+gives the exact empty-prefix bijection. StrongApproximationDensity and
+EmptyStrongApproximationDensity prove the actual finite-approximation
+family theorems, not only tuple readouts, at all original bounds.
+RelativeStrongApproximation embeds the induced finite approximation
+space into the actual original-forest finite approximations, preserving
+and reflecting finite-carrier containment. The remaining crosswalk is the
+converse: every ambient boring finite approximation contained in the
+selected strong forest is boring in the induced system.
 The finite threshold selection inequality is checked by the geometric
 alternative rather than the rank-integral proof.
 

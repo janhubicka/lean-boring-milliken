@@ -1,0 +1,57 @@
+import BoringMilliken.StrongStepRealization
+import BoringMilliken.StrongStepEquiv
+import BoringMilliken.StrongApproximationDensity
+import BoringMilliken.EmptyStrongStepEquiv
+import BoringMilliken.EmptyStrongApproximationDensity
+import BoringMilliken.RelativeStrongApproximation
+
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.snoc
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.snoc_truncate
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.snoc_last
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_next_image_iff
+#print axioms BoringMilliken.OrderedForest.boundaryRootSet_ancestor_iff
+#print axioms BoringMilliken.OrderedForest.strongStep_realize_endpoint
+#print axioms BoringMilliken.OrderedForest.strongStep_realize_good
+#print axioms BoringMilliken.OrderedForest.rootSetConeValue_injective
+#print axioms BoringMilliken.OrderedForest.rootSetGoodValue_image_injective
+#print axioms BoringMilliken.OrderedForest.boringApprox_sourceLevel_eq
+#print axioms BoringMilliken.OrderedForest.boringApprox_level_eq
+#print axioms BoringMilliken.OrderedForest.StrongStepTuple
+#print axioms BoringMilliken.OrderedForest.StrongStepApproxAt
+#print axioms BoringMilliken.OrderedForest.StrongStepReads
+#print axioms BoringMilliken.OrderedForest.strongStepReads_exists_approx
+#print axioms BoringMilliken.OrderedForest.strongStepReads_exists_tuple
+#print axioms BoringMilliken.OrderedForest.strongStepReads_tuple_unique
+#print axioms BoringMilliken.OrderedForest.strongStepReads_approx_unique
+#print axioms BoringMilliken.OrderedForest.strongStepEquiv
+#print axioms BoringMilliken.OrderedForest.strongStepEquiv_reads
+#print axioms BoringMilliken.OrderedForest.composeVector_initialPart
+#print axioms BoringMilliken.OrderedForest.composeVector_approx_eq_iff
+#print axioms BoringMilliken.OrderedForest.strongStepTupleFamily
+#print axioms BoringMilliken.OrderedForest.strongStepDensity
+#print axioms BoringMilliken.OrderedForest.strongStepApprox_mem_of_readout
+#print axioms BoringMilliken.OrderedForest.strongApproximationDensity_finite
+#print axioms BoringMilliken.OrderedForest.strongApproximationDensity_infinite
+#print axioms BoringMilliken.OrderedForest.strongApproximationDensity_finite_infinite_levels
+#print axioms BoringMilliken.OrderedForest.StrongRootApproxAt
+#print axioms BoringMilliken.OrderedForest.StrongRootReads
+#print axioms BoringMilliken.OrderedForest.boringRoot_realize
+#print axioms BoringMilliken.OrderedForest.strongRootReads_exists_approx
+#print axioms BoringMilliken.OrderedForest.strongRootReads_exists_tuple
+#print axioms BoringMilliken.OrderedForest.strongRootReads_tuple_unique
+#print axioms BoringMilliken.OrderedForest.strongRootReads_approx_unique
+#print axioms BoringMilliken.OrderedForest.strongRootEquiv
+#print axioms BoringMilliken.OrderedForest.strongRootTupleFamily
+#print axioms BoringMilliken.OrderedForest.strongRootDensity
+#print axioms BoringMilliken.OrderedForest.strongRootApprox_mem_of_readout
+#print axioms BoringMilliken.OrderedForest.strongRootApproximationDensity_finite
+#print axioms BoringMilliken.OrderedForest.strongRootApproximationDensity_infinite
+#print axioms BoringMilliken.OrderedForest.strongRootApproximationDensity_finite_infinite_levels
+#print axioms BoringMilliken.OrderedForest.composeBoringPoint
+#print axioms BoringMilliken.OrderedForest.composeBoringApprox
+#print axioms BoringMilliken.OrderedForest.composeBoringApprox_carrier
+#print axioms BoringMilliken.OrderedForest.composeBoringApprox_injective
+#print axioms BoringMilliken.OrderedForest.composeBoringApprox_commutes
+#print axioms BoringMilliken.OrderedForest.composeBoringApprox_subset_iff
+#print axioms BoringMilliken.OrderedForest.composeBoringApprox_subcarrier_iff
+#print axioms BoringMilliken.OrderedForest.composeBoringApproxEquivRange

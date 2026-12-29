@@ -1625,3 +1625,26 @@ interpreted the token `<m` as matroid notation. The comparisons in
 these files and FiniteSchemeTail are now spaced. The recovered replay
 is not a substitute for the full public CI run; the new commit must
 pass the ordinary Lake gate before claiming release-grade verification.
+
+## Exact strong one-step approximation density (2026-12-29)
+
+The recovered pinned Lean replay checked 2180 reachable modules with
+zero failures or blocks. CheckCore has 2817 direct queries, including
+50 new queries in scripts/CheckStrongApproximationDensityAxioms.lean.
+The report is docs/local-strong-approximation-density-axioms.txt
+(SHA-256 5cad924cee51fa46c597cc784cabd745ff440b4afa497c2190cb9fa5bfe9fd0b).
+The manifest has 2144 directly audited exact-source entries; all 365
+production Lean files are reachable. Only ordinary Lean axioms occur
+in these new declarations.
+
+Both empty and nonempty prefix tuple-to-approximation equivalences,
+finite and infinite density for actual approximation families, and
+exact relative finite-carrier composition and containment are checked.
+The remaining converse representation direction is reflection of
+ambient finite boringness to the selected strong forest's induced
+system (the general induced-system identification in the manuscript).
+The stronger poset induced-system identification also remains separate.
+
+The second public full Lake run (52606901802) was still in its strict
+verification step at the local audit. Main pushes no longer cancel an
+in-flight main audit, preserving its result and dependency cache.

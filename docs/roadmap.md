@@ -664,3 +664,29 @@ Remaining representation work: realize every good cone tuple as an
 intrinsic one-step approximation over the fixed prefix and explicitly
 assemble the original-forest finite-carrier crosswalk; the stronger
 poset induced-system identification remains separate.
+
+
+## Actual one-step approximation density and relative finite transport
+
+- StrongStepRealization appends a safely completed boundary map to a
+  fixed nonempty boring prefix; the entire next frontier is exactly
+  the prescribed endpoint image.
+- StrongStepEquiv is a bijection between good boundary-cone tuples
+  and actual finite boring approximations extending that prefix at a
+  specified relative level. EmptyStrongStepEquiv gives the corresponding
+  empty-prefix bijection. The proofs do not store any infinite realizer.
+- StrongApproximationDensity and EmptyStrongApproximationDensity
+  define density directly for families of these finite approximations
+  and give all finite and infinite height variants with exact bounds
+  and finite-truncation containment.
+- RelativeStrongApproximation gives the actual finite-carrier image
+  under composition, preserves and reflects finite-carrier containment,
+  and identifies the induced finite space with its original-forest
+  image.
+
+The remaining density representation issue is the converse induced
+system identification: an ambient boring finite approximation whose
+carrier lies in the containing strong forest must arise from a boring
+approximation in its induced system. This is also the residual direction
+of the manuscript's early induced-system equivalence. The stronger
+poset induced-system identification remains separate.

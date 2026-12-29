@@ -14656,5 +14656,355 @@
     "blob": "987fb5e50a860349f59ec529f6192b0068f6323c",
     "status": "verified",
     "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/StrongStepRealization.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.snoc",
+    "blob": "9c8cdf5dbc166a25ff56774432d47e8efb4d89ff",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepRealization.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.snoc_truncate",
+    "blob": "9c8cdf5dbc166a25ff56774432d47e8efb4d89ff",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepRealization.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.snoc_last",
+    "blob": "9c8cdf5dbc166a25ff56774432d47e8efb4d89ff",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepRealization.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_next_image_iff",
+    "blob": "9c8cdf5dbc166a25ff56774432d47e8efb4d89ff",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepRealization.lean",
+    "declaration": "BoringMilliken.OrderedForest.boundaryRootSet_ancestor_iff",
+    "blob": "9c8cdf5dbc166a25ff56774432d47e8efb4d89ff",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepRealization.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStep_realize_endpoint",
+    "blob": "9c8cdf5dbc166a25ff56774432d47e8efb4d89ff",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepRealization.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStep_realize_good",
+    "blob": "9c8cdf5dbc166a25ff56774432d47e8efb4d89ff",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeValue_injective",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetGoodValue_image_injective",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringApprox_sourceLevel_eq",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringApprox_level_eq",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.StrongStepTuple",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.StrongStepApproxAt",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.StrongStepReads",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStepReads_exists_approx",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStepReads_exists_tuple",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStepReads_tuple_unique",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStepReads_approx_unique",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStepEquiv",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStepEquiv_reads",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_initialPart",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_approx_eq_iff",
+    "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStepTupleFamily",
+    "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStepDensity",
+    "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStepApprox_mem_of_readout",
+    "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongApproximationDensity_finite",
+    "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongApproximationDensity_infinite",
+    "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongApproximationDensity_finite_infinite_levels",
+    "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.StrongRootApproxAt",
+    "blob": "7f80dab0188f6bf4e568db86b5d2f09fcb61e7b0",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.StrongRootReads",
+    "blob": "7f80dab0188f6bf4e568db86b5d2f09fcb61e7b0",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.boringRoot_realize",
+    "blob": "7f80dab0188f6bf4e568db86b5d2f09fcb61e7b0",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootReads_exists_approx",
+    "blob": "7f80dab0188f6bf4e568db86b5d2f09fcb61e7b0",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootReads_exists_tuple",
+    "blob": "7f80dab0188f6bf4e568db86b5d2f09fcb61e7b0",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootReads_tuple_unique",
+    "blob": "7f80dab0188f6bf4e568db86b5d2f09fcb61e7b0",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootReads_approx_unique",
+    "blob": "7f80dab0188f6bf4e568db86b5d2f09fcb61e7b0",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongStepEquiv.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootEquiv",
+    "blob": "7f80dab0188f6bf4e568db86b5d2f09fcb61e7b0",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootTupleFamily",
+    "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootDensity",
+    "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootApprox_mem_of_readout",
+    "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootApproximationDensity_finite",
+    "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootApproximationDensity_infinite",
+    "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongRootApproximationDensity_finite_infinite_levels",
+    "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringPoint",
+    "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringApprox",
+    "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringApprox_carrier",
+    "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringApprox_injective",
+    "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringApprox_commutes",
+    "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringApprox_subset_iff",
+    "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringApprox_subcarrier_iff",
+    "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
+  },
+  {
+    "path": "BoringMilliken/RelativeStrongApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeBoringApproxEquivRange",
+    "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+    "status": "verified",
+    "marker": "exact strong one-step approximation density and relative finite-carrier transport"
   }
 ]
