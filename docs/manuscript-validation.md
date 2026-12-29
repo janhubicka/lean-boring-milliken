@@ -515,23 +515,27 @@ further elaboration work. No new mathematical error was identified.
   equivalence is checked by `image_range_subset_iff`. The stronger
   induced-system correspondence in the preceding paragraph still
   needs the compressed scheme transport and composition argument.
-- `PosetWords.Envelope` proves precisely the marked-level bound
-  `1+k+4^k` and that each skipped column repeats a strictly earlier
-  marked column, including the absent-letter symbol. Geometric realization
-  of the marks by a strong subtree is still pending.
-- `bigRamsey_of_envelopes` proves the abstract
-  reduction in `thm:poset-brd`, including range factoring, composition,
-  finiteness of the set of genuine embedding patterns, and the palette
-  bound `|V|^|A|`. `PosetWords.bigRamsey_of_geometricCover` now
-  instantiates the checked scheme Milliken theorem and relative finite
-  lifting, so the sole remaining application-specific hypothesis is
-  `HasGeometricEnvelopeCover`: realization of the bounded intrinsic
-  finite envelope inside the containing strong product. One may index
-  the colour vector directly by embeddings, avoiding the extra symbol.
+- `PosetWords.Envelope` proves the marked-level bound `1+k+4^k`
+  and repeated-column property. `OrderedForest.FullScheme.compress`
+  composes actual full boring maps with common basic choices at omitted
+  splits and proves the relative subscheme and route-retention laws.
+  `PosetWords.Envelope.boundedEnvelope` now constructs the actual
+  finite subscheme of height exactly `1+k+4^k` and proves coverage of
+  every prescribed word, including the empty family. Its projection
+  gives the boring finite strong product in `lem:poset-envelopes`.
+- `PosetWords.bigRamsey_poset` and `PosetWords.bigRamsey_universal`
+  prove `thm:poset-brd` via the actual bounded envelope, scheme
+  Milliken and the finite colour vector indexed by genuine embeddings.
+  The bound is `|V|^|A|` with `V` the finite word poset of height
+  `1+|A|+4^|A|`. Universality of the countably infinite partial order
+  supplies an embedding of the countable word poset, and its own
+  enumeration supplies the reverse embedding. No geometric cover or
+  envelope Ramsey hypothesis remains.
 - `PosetWords.DenseCoding.block_cover` proves the initial
   block-cover construction in `thm:poset-coding` with strictly
   increasing boundaries. Boring scheme transport and the factorization
   through a selected scheme still require proof.
 
-These additions do not assert the final poset big Ramsey degree or
-coding-tree Ramsey theorems unconditionally.
+The poset big Ramsey degree theorem is now proved. The separate
+coding-tree Ramsey theorem and the stronger induced-system
+correspondence in the preceding discussion are still pending.

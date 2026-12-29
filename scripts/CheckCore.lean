@@ -1,3 +1,7 @@
+import BoringMilliken.SchemeCompression
+import BoringMilliken.PosetEnvelopeSchedule
+import BoringMilliken.PosetEnvelopeTrace
+import BoringMilliken.PosetEnvelopeCover
 import BoringMilliken.PosetSchemeProjection
 import BoringMilliken.PosetFiniteEmbedding
 import BoringMilliken.RegularWordTree
@@ -2524,3 +2528,61 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.PosetWords.bigRamsey_of_schemeCover
 #print axioms BoringMilliken.PosetWords.HasGeometricEnvelopeCover
 #print axioms BoringMilliken.PosetWords.bigRamsey_of_geometricCover
+
+-- Poset envelope construction and big Ramsey degrees
+#print axioms BoringMilliken.OrderedForest.FullScheme.boundaryAbsolute
+#print axioms BoringMilliken.OrderedForest.FullScheme.boundaryAbsolute_image
+#print axioms BoringMilliken.OrderedForest.FullScheme.runInterval
+#print axioms BoringMilliken.OrderedForest.FullScheme.runInterval_zero_image
+#print axioms BoringMilliken.OrderedForest.FullScheme.runInterval_succ_image
+#print axioms BoringMilliken.OrderedForest.FullScheme.runInterval_respects
+#print axioms BoringMilliken.OrderedForest.FullScheme.intervalMap
+#print axioms BoringMilliken.OrderedForest.FullScheme.intervalMap_respects
+#print axioms BoringMilliken.OrderedForest.FullScheme.runInterval_follows
+#print axioms BoringMilliken.OrderedForest.FullScheme.intervalMap_hits
+#print axioms BoringMilliken.OrderedForest.FullScheme.compress
+#print axioms BoringMilliken.OrderedForest.FullScheme.compress_levels
+#print axioms BoringMilliken.OrderedForest.FullScheme.compress_rangeSubscheme
+#print axioms BoringMilliken.OrderedForest.FullScheme.compress_trace_mem
+#print axioms BoringMilliken.PosetWords.Envelope.marks_pos
+#print axioms BoringMilliken.PosetWords.Envelope.schedule
+#print axioms BoringMilliken.PosetWords.Envelope.schedule_strict
+#print axioms BoringMilliken.PosetWords.Envelope.schedule_marked
+#print axioms BoringMilliken.PosetWords.Envelope.schedule_zero
+#print axioms BoringMilliken.PosetWords.Envelope.schedule_terminal
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.bitChoice
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.bitChoice_image
+#print axioms BoringMilliken.PosetWords.BinaryScheme.repeatChoice
+#print axioms BoringMilliken.PosetWords.BinaryScheme.zeroChoice
+#print axioms BoringMilliken.PosetWords.Envelope.repeatIndex
+#print axioms BoringMilliken.PosetWords.Envelope.repeatIndex_spec
+#print axioms BoringMilliken.PosetWords.Envelope.choices
+#print axioms BoringMilliken.PosetWords.Envelope.choices_eq_repeat
+#print axioms BoringMilliken.PosetWords.BinaryNode.route
+#print axioms BoringMilliken.PosetWords.BinaryNode.route_succ
+#print axioms BoringMilliken.PosetWords.BinaryNode.readBit
+#print axioms BoringMilliken.PosetWords.BinaryNode.readBit_eq
+#print axioms BoringMilliken.PosetWords.BinaryNode.readBit_of_prefix
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeNode
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeIndex
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeNode_tree
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeNode_step_prefix
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeNode_prefix
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeNode_readBit
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeIndex_enum
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeIndex_in_range
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeIndex_ancestor
+#print axioms BoringMilliken.PosetWords.BinaryScheme.boundaryAbsolute_vector
+#print axioms BoringMilliken.PosetWords.BinaryScheme.routeIndex_step
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_route_endpoints
+#print axioms BoringMilliken.PosetWords.Envelope.choices_route_step
+#print axioms BoringMilliken.PosetWords.Envelope.compressed
+#print axioms BoringMilliken.PosetWords.Envelope.compressed_refines
+#print axioms BoringMilliken.PosetWords.Envelope.compressed_route_mem
+#print axioms BoringMilliken.PosetWords.Envelope.compressed_endpoints_mem
+#print axioms BoringMilliken.PosetWords.Envelope.boundedEnvelope
+#print axioms BoringMilliken.PosetWords.bigRamsey_poset
+#print axioms BoringMilliken.PosetWords.bigRamsey_allAmalgamation
+#print axioms BoringMilliken.PosetWords.bigRamsey_countableUniversal
+#print axioms BoringMilliken.PosetWords.allAmalgamation_countable
+#print axioms BoringMilliken.PosetWords.bigRamsey_universal

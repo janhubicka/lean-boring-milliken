@@ -10946,5 +10946,397 @@
     "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
     "status": "relative",
     "marker": "thm:poset-brd: transfer conditional only on geometric envelope cover"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.boundaryAbsolute",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.boundaryAbsolute_image",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.runInterval",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.runInterval_zero_image",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.runInterval_succ_image",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.runInterval_respects",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.intervalMap",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.intervalMap_respects",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.runInterval_follows",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.intervalMap_hits",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.compress",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.compress_levels",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.compress_rangeSubscheme",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/SchemeCompression.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.compress_trace_mem",
+    "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+    "status": "verified",
+    "marker": "reusable full-scheme compression"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.marks_pos",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.schedule",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.schedule_strict",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.schedule_marked",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.schedule_zero",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.schedule_terminal",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.bitChoice",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.bitChoice_image",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.repeatChoice",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.zeroChoice",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.repeatIndex",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.repeatIndex_spec",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.choices",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.choices_eq_repeat",
+    "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: marked levels and boring choices"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.route",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.route_succ",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.readBit",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.readBit_eq",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.readBit_of_prefix",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeNode",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeIndex",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeNode_tree",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeNode_step_prefix",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeNode_prefix",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeNode_readBit",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeIndex_enum",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeIndex_in_range",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeIndex_ancestor",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.boundaryAbsolute_vector",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.routeIndex_step",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeTrace.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_route_endpoints",
+    "blob": "f40439d89949b8111226b4405c65fa779d3ec18d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes: exact binary routes"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.choices_route_step",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.compressed",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.compressed_refines",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.compressed_route_mem",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.compressed_endpoints_mem",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.boundedEnvelope",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.bigRamsey_poset",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.bigRamsey_allAmalgamation",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.bigRamsey_countableUniversal",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.allAmalgamation_countable",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelopeCover.lean",
+    "declaration": "BoringMilliken.PosetWords.bigRamsey_universal",
+    "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+    "status": "verified",
+    "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
   }
 ]

@@ -1410,3 +1410,25 @@ The final big Ramsey transfer uses the existing scheme Milliken theorem
 and relative finite realization; its only remaining application-specific
 hypothesis is the intrinsic bounded geometric envelope cover. Induced
 system correspondence and the coding-tree theorem remain open.
+
+## Poset application, geometric envelopes and finite big Ramsey degrees (2026-12-29)
+
+Four additional exported project modules compile in the recovered
+pinned-source local environment. Aggregate replay checked 2089 modules
+(zero failed or blocked); CheckCore contains 2293 axiom queries and the
+56 new declarations are also audited directly in
+`docs/local-poset-envelope-axioms.txt`. Axiom report checks, exact source
+linkage for 1620 declarations, project source hygiene for 301 Lean files,
+module graph, order-sensitivity and the 13 checker tests all pass.
+Complete report SHA256:
+`4272399b143501eb31e379cc82c42afea11e06fc0e90b5110945435e42b3cdd8`.
+
+This remains a recovered reduced-import replay, not an ordinary full
+Lake build. The reusable scheme compression operation verifies both
+relative order and retention of chosen routes. The bounded-envelope
+construction follows the repeated columns at omitted levels and proves
+coverage by the projected finite approximation of height exactly
+`1+k+4^k`. The finite big Ramsey degree theorem for every countably
+infinite universal partial order now follows without any envelope
+hypothesis. The stronger induced-system correspondence and the separate
+coding-tree Ramsey theorem remain to be formalized.

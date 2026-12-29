@@ -295,3 +295,7 @@ import BoringMilliken.PosetBinaryScheme
 import BoringMilliken.PosetSchemeEmbedding
 import BoringMilliken.PosetSchemeProjection
 import BoringMilliken.PosetFiniteEmbedding
+import BoringMilliken.SchemeCompression
+import BoringMilliken.PosetEnvelopeSchedule
+import BoringMilliken.PosetEnvelopeTrace
+import BoringMilliken.PosetEnvelopeCover

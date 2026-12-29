@@ -1,0 +1,74 @@
+'BoringMilliken.OrderedForest.FullScheme.boundaryAbsolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.boundaryAbsolute_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.runInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.runInterval_zero_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.runInterval_succ_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.runInterval_respects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.intervalMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.intervalMap_respects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.runInterval_follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.intervalMap_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.compress_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.compress_rangeSubscheme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.compress_trace_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.marks_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.schedule_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.schedule_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.schedule_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.schedule_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.bitChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.bitChoice_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.repeatChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.zeroChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.repeatIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.repeatIndex_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.choices_eq_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.route' does not depend on any axioms
+'BoringMilliken.PosetWords.BinaryNode.route_succ' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.readBit' depends on axioms: [propext]
+'BoringMilliken.PosetWords.BinaryNode.readBit_eq' depends on axioms: [propext]
+'BoringMilliken.PosetWords.BinaryNode.readBit_of_prefix' depends on axioms: [propext]
+'BoringMilliken.PosetWords.BinaryScheme.routeNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.routeIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.routeNode_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.routeNode_step_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.routeNode_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.routeNode_readBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.routeIndex_enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.routeIndex_in_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.routeIndex_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.boundaryAbsolute_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.routeIndex_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_route_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.Envelope.choices_route_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.compressed_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.compressed_route_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.compressed_endpoints_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.Envelope.boundedEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.bigRamsey_poset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.bigRamsey_allAmalgamation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.bigRamsey_countableUniversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.allAmalgamation_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.bigRamsey_universal' depends on axioms: [propext, Classical.choice, Quot.sound]

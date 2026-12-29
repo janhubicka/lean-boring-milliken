@@ -413,8 +413,12 @@ with the selected strong subtree (also for finite initial parts), proves
 independence from off-carrier completions, and equates word-range
 containment with strong-product containment. `PosetFiniteEmbedding`
 gives the order embeddings for arbitrary boring strong products and
-intrinsic finite boring products, and checks the final big Ramsey degree
-transfer conditional only on `HasGeometricEnvelopeCover`.
-`PosetEnvelope` checks the bounded column marks; their geometric
-realization is that remaining hypothesis. The induced-system
-correspondence and the dense coding-scheme assembly remain open.
+intrinsic finite boring products. `SchemeCompression` is a reusable
+compression operation on full extension schemes, respecting the original
+ranges and retaining prescribed routes. `PosetEnvelopeSchedule`,
+`PosetEnvelopeTrace` and `PosetEnvelopeCover` realize the bounded column
+marks by compressing the actual containing scheme, including the
+common height `1+k+4^k`. `PosetWords.bigRamsey_universal` proves finite
+big Ramsey degrees of every countably infinite universal partial order,
+with no geometric envelope hypothesis. The stronger induced-system
+correspondence and the dense coding-tree application remain open.
