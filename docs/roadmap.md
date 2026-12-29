@@ -341,3 +341,17 @@ Next establish the unconditional boring-tuple equivalence, then
 identify the frozen levels and all their boring tuples in the single
 actual infinite nested fusion. Do not infer this from merely
 having an abstract sequence of finite stabilization states.
+
+**Update:** the full canonical boring-tuple equivalence and exact
+individual stability equivalence are proved in
+`RefinementTupleComposition` and `RefinementStabilityComposition`.
+`ActualStabilization` collapses finite stabilization into one actual
+refinement; `ActualStabilizationSchedule` constructs a nested sequence
+of actual strong products in the same original forest.
+`ActualFusionGeometry` and `FrozenStrongFusion` construct the single
+geometric fusion, prove its exact frozen source levels and inclusion
+in every stage. `ActualFusionBoring` establishes joint boringness of
+the fusion root tuple. Next verify joint boringness of the boundary
+maps using the corresponding two frozen levels; transfer the inherited
+safety, all boring tuples and stability to the limit. The earlier
+obligation of constructing the geometric fusion itself is closed.

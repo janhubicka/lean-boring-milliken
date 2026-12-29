@@ -5143,5 +5143,362 @@
     "blob": "672d40605cb02a5870d970a2a171cf850f0db012",
     "status": "partial",
     "marker": "geometric composition: canonical ordered levels, safety, targets, defaults, and tuple projection"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.rawAmbientTuple",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.rawAmbientTuple_index",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.rawAmbientTuple_boring_iff",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeRawTupleEquiv",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeRawTupleEquiv_val",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeRawAmbientTuple_eq",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeRawTuple_boring_iff",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv_val",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv_ambient",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementTupleComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv_colour",
+    "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementStabilityComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.targetAncestor_iff",
+    "blob": "b94ec2203b1c820b494369e4de8f0dd6e0d55b82",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementStabilityComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeAncestor_iff",
+    "blob": "b94ec2203b1c820b494369e4de8f0dd6e0d55b82",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementStabilityComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeExtends_iff",
+    "blob": "b94ec2203b1c820b494369e4de8f0dd6e0d55b82",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementStabilityComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeFirst_eq",
+    "blob": "b94ec2203b1c820b494369e4de8f0dd6e0d55b82",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementStabilityComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeFirstDefault_iff",
+    "blob": "b94ec2203b1c820b494369e4de8f0dd6e0d55b82",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementStabilityComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeStable_iff",
+    "blob": "b94ec2203b1c820b494369e4de8f0dd6e0d55b82",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/RefinementStabilityComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compositeStableLevel_iff",
+    "blob": "b94ec2203b1c820b494369e4de8f0dd6e0d55b82",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.Collapsed",
+    "blob": "64d2a8221b8a155c3d235376a1866f120cf3ff83",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.prependCollapsed",
+    "blob": "64d2a8221b8a155c3d235376a1866f120cf3ff83",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.ProtectedChain.collapse",
+    "blob": "64d2a8221b8a155c3d235376a1866f120cf3ff83",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilization.lean",
+    "declaration": "BoringMilliken.StabilizationState.exists_actual_stabilization",
+    "blob": "64d2a8221b8a155c3d235376a1866f120cf3ff83",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.ActualStage",
+    "blob": "3531bc577faa1d9d49425840060dea6a016f782e",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.ActualStage.initial",
+    "blob": "3531bc577faa1d9d49425840060dea6a016f782e",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.ActualStage.nextRefinement",
+    "blob": "3531bc577faa1d9d49425840060dea6a016f782e",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.ActualStage.nextRefinement_levels",
+    "blob": "3531bc577faa1d9d49425840060dea6a016f782e",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.ActualStage.nextRefinement_stable",
+    "blob": "3531bc577faa1d9d49425840060dea6a016f782e",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.ActualStage.next",
+    "blob": "3531bc577faa1d9d49425840060dea6a016f782e",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualSchedule",
+    "blob": "3531bc577faa1d9d49425840060dea6a016f782e",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualSchedule_carrier_subset",
+    "blob": "3531bc577faa1d9d49425840060dea6a016f782e",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualStabilizationSchedule.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualSchedule_level_fixed",
+    "blob": "3531bc577faa1d9d49425840060dea6a016f782e",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compose_sourceLevel_fixed",
+    "blob": "c1584f72a2828bf58ded6b00a3d226574195b91d",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualSchedule_sourceLevel_fixed",
+    "blob": "c1584f72a2828bf58ded6b00a3d226574195b91d",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualSchedule_level_frozen",
+    "blob": "c1584f72a2828bf58ded6b00a3d226574195b91d",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualSchedule_sourceLevel_frozen",
+    "blob": "c1584f72a2828bf58ded6b00a3d226574195b91d",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionGeometry.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualSchedule_diagonal_strictMono",
+    "blob": "c1584f72a2828bf58ded6b00a3d226574195b91d",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.FrozenStrongFusion.levels",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.FrozenStrongFusion.carrier",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.FrozenStrongFusion.levels_strictMono",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.FrozenStrongFusion.mem_sourceLevel_iff",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.FrozenStrongFusion.fusion",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.FrozenStrongFusion.fusion_sourceLevel",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.FrozenStrongFusion.fusion_subset",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusionTrees",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusionTrees_levels",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusionTrees_sourceLevel",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusionTrees_subset",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenStrongFusion.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusionTrees_sourceLevel_prefix",
+    "blob": "33ae181d8826ad82c1641665a61e34fa69c014ae",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionBoring.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusionLevels",
+    "blob": "b1b78c893a91ac3d86307829274c0228c9d55519",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionBoring.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusion_rootProduct_eq",
+    "blob": "b1b78c893a91ac3d86307829274c0228c9d55519",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionBoring.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusion_root_boring",
+    "blob": "b1b78c893a91ac3d86307829274c0228c9d55519",
+    "status": "partial",
+    "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
   }
 ]

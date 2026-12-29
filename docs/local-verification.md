@@ -1025,3 +1025,35 @@ coordinate identifications, establish the protected finite-level
 identifications in one actual infinite nested fusion, and complete the
 concrete boring Halpern–Läuchli and Ellentuck applications. Density is
 outside the present scope.
+
+### The actual geometric fusion and stability of composite refinements
+
+The seven new production modules `RefinementTupleComposition`,
+`RefinementStabilityComposition`, `ActualStabilization`,
+`ActualStabilizationSchedule`, `ActualFusionGeometry`,
+`FrozenStrongFusion`, and `ActualFusionBoring` compile in the same
+local recovered Lean 4.35.0-rc3 dependency environment. The full
+boring-tuple equivalence, expressed by canonical ordered index casts,
+preserves and reflects boringness, extension, the first-root default
+condition, colour and individual stability. A finite chain can therefore
+be collapsed to one actual refinement. The schedule now consists of
+nested actual refinements of the single original forest, stable on every
+processed frontier, with their original levels and entire selected
+carriers frozen below the frontier. The diagonal is a genuine strong
+subtree in each original coordinate, contained in every schedule stage,
+with exactly those frozen source levels. Its root tuple is jointly
+boring. This establishes the geometric fusion, conditional on the
+lower-dimensional vector strong theorem used for the finite stages.
+
+All 51 new named declarations pass direct transitive axiom audits
+(only the standard whitelist); see `local-actual-fusion-axioms.txt`.
+All 786 linked blobs and unique direct audit queries match. The
+214-module production graph, root-only source hygiene, 13 checker tests,
+and order-sensitivity regression pass. As before, this is a reduced-import
+local replay, not a standard Lake build or a fresh complete replay.
+
+Remaining: the fusion's joint boundary maps must be verified boring
+using the two frozen adjacent levels; then the induced system and its
+boring tuples, default paths, and stability must be compared with the
+appropriate stages. The final concrete boring HL and Ellentuck theorem
+applications are not yet checked. No density formalization was added.

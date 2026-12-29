@@ -1,0 +1,59 @@
+import BoringMilliken.RefinementTupleComposition
+import BoringMilliken.RefinementStabilityComposition
+import BoringMilliken.ActualStabilization
+import BoringMilliken.ActualStabilizationSchedule
+import BoringMilliken.ActualFusionGeometry
+import BoringMilliken.FrozenStrongFusion
+import BoringMilliken.ActualFusionBoring
+
+#print axioms BoringMilliken.StabilizationState.Refinement.rawAmbientTuple
+#print axioms BoringMilliken.StabilizationState.Refinement.rawAmbientTuple_index
+#print axioms BoringMilliken.StabilizationState.Refinement.rawAmbientTuple_boring_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeRawTupleEquiv
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeRawTupleEquiv_val
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeRawAmbientTuple_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeRawTuple_boring_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv_val
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv_ambient
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv_colour
+#print axioms BoringMilliken.StabilizationState.Refinement.targetAncestor_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeAncestor_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeExtends_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeFirst_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeFirstDefault_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeStable_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.compositeStableLevel_iff
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.Collapsed
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.prependCollapsed
+#print axioms BoringMilliken.StabilizationState.ProtectedChain.collapse
+#print axioms BoringMilliken.StabilizationState.exists_actual_stabilization
+#print axioms BoringMilliken.StabilizationState.ActualStage
+#print axioms BoringMilliken.StabilizationState.ActualStage.initial
+#print axioms BoringMilliken.StabilizationState.ActualStage.nextRefinement
+#print axioms BoringMilliken.StabilizationState.ActualStage.nextRefinement_levels
+#print axioms BoringMilliken.StabilizationState.ActualStage.nextRefinement_stable
+#print axioms BoringMilliken.StabilizationState.ActualStage.next
+#print axioms BoringMilliken.StabilizationState.actualSchedule
+#print axioms BoringMilliken.StabilizationState.actualSchedule_carrier_subset
+#print axioms BoringMilliken.StabilizationState.actualSchedule_level_fixed
+#print axioms BoringMilliken.StabilizationState.Refinement.compose_sourceLevel_fixed
+#print axioms BoringMilliken.StabilizationState.actualSchedule_sourceLevel_fixed
+#print axioms BoringMilliken.StabilizationState.actualSchedule_level_frozen
+#print axioms BoringMilliken.StabilizationState.actualSchedule_sourceLevel_frozen
+#print axioms BoringMilliken.StabilizationState.actualSchedule_diagonal_strictMono
+#print axioms BoringMilliken.FrozenStrongFusion.levels
+#print axioms BoringMilliken.FrozenStrongFusion.carrier
+#print axioms BoringMilliken.FrozenStrongFusion.levels_strictMono
+#print axioms BoringMilliken.FrozenStrongFusion.mem_sourceLevel_iff
+#print axioms BoringMilliken.FrozenStrongFusion.fusion
+#print axioms BoringMilliken.FrozenStrongFusion.fusion_sourceLevel
+#print axioms BoringMilliken.FrozenStrongFusion.fusion_subset
+#print axioms BoringMilliken.StabilizationState.actualFusionTrees
+#print axioms BoringMilliken.StabilizationState.actualFusionTrees_levels
+#print axioms BoringMilliken.StabilizationState.actualFusionTrees_sourceLevel
+#print axioms BoringMilliken.StabilizationState.actualFusionTrees_subset
+#print axioms BoringMilliken.StabilizationState.actualFusionTrees_sourceLevel_prefix
+#print axioms BoringMilliken.StabilizationState.actualFusionLevels
+#print axioms BoringMilliken.StabilizationState.actualFusion_rootProduct_eq
+#print axioms BoringMilliken.StabilizationState.actualFusion_root_boring

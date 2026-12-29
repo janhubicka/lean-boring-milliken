@@ -1,0 +1,117 @@
+'BoringMilliken.StabilizationState.Refinement.rawAmbientTuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.rawAmbientTuple_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.rawAmbientTuple_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeRawTupleEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeRawTupleEquiv_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeRawAmbientTuple_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeRawTuple_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv_ambient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv_colour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.targetAncestor_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeAncestor_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeExtends_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeFirst_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeFirstDefault_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeStable_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compositeStableLevel_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.Collapsed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.prependCollapsed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ProtectedChain.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.exists_actual_stabilization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ActualStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.ActualStage.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.ActualStage.nextRefinement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ActualStage.nextRefinement_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ActualStage.nextRefinement_stable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.ActualStage.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.actualSchedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.actualSchedule_carrier_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualSchedule_level_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compose_sourceLevel_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualSchedule_sourceLevel_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualSchedule_level_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualSchedule_sourceLevel_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualSchedule_diagonal_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.FrozenStrongFusion.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.FrozenStrongFusion.carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.FrozenStrongFusion.levels_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.FrozenStrongFusion.mem_sourceLevel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.FrozenStrongFusion.fusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.FrozenStrongFusion.fusion_sourceLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.FrozenStrongFusion.fusion_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.actualFusionTrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.actualFusionTrees_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.actualFusionTrees_sourceLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualFusionTrees_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.actualFusionTrees_sourceLevel_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualFusionLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.actualFusion_rootProduct_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualFusion_root_boring' depends on axioms: [propext, Classical.choice, Quot.sound]

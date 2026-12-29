@@ -75,3 +75,19 @@ identifies the root indices and original tuple and colour projections
 for canonically corresponding boring tuples. The existence of such a
 bijection for all boring tuples and the infinite fusion identification
 remain to be checked; the manuscript marks are consequently partial.
+
+### Single actual fusion of the finite stabilization stages
+
+`RefinementTupleComposition` constructs the unconditional bijection
+on all boring tuples of the composite and twice-selected systems.
+`RefinementStabilityComposition` proves that this correspondence
+preserves and reflects both coordinatewise extension and stability.
+`ActualStabilization` turns any nonempty finite stabilization chain
+into one actual boring refinement with the required stable levels.
+`ActualStabilizationSchedule` gives the nested sequence in one fixed
+original forest, and `FrozenStrongFusion` proves that the single
+diagonal is a strong product, with exactly the frozen levels and
+contained in every stage. Its jointly boring root tuple is checked
+in `ActualFusionBoring`. The joint boundary maps and the final
+stability transfer to the limit remain partial; the last sentence of
+the fusion proof is not marked fully verified.
