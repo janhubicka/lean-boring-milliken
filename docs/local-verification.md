@@ -1691,3 +1691,25 @@ maps are verified at all finite heights and infinite height. The
 previous public full Lake run (52613714231) also completed successfully.
 The current change was checked using recovered pinned local replay;
 its public Lake run is independent confirmation, not assumed green.
+
+
+## Default strong-product uniqueness and full density example (2026-12-29)
+
+The recovered pinned Lean replay checked 2192 reachable modules with
+zero failures or blocks. CheckCore has 2911 direct queries, including
+26 new queries in scripts/CheckFinalPartialMarksAxioms.lean. The new
+report is docs/local-final-partial-marks-axioms.txt
+(SHA-256 b24253af48ac38de801a18d1e04d447573616259914be10213f90f683651eaed).
+All 2238 manuscript-linked declarations are directly audited against
+their exact source blobs, all 377 production Lean modules are reachable,
+source hygiene and order-sensitivity checks pass, and all 13 audit
+tests pass. No nonstandard axioms occur in the audited declarations.
+
+Default strong products are unique at finite and infinite height.
+The concrete one-right binary example has exact red density one half
+and no entirely red second frontier of a height-two boring strong
+subtree. Both formerly partial manuscript marks can be replaced.
+
+The previous public full Lake run (52617133411) completed successfully.
+The current change was checked using recovered pinned local replay;
+its public Lake run is independent confirmation, not assumed green.

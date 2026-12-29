@@ -733,3 +733,16 @@ the factor word map (not of arbitrary off-carrier completions).
 `FiniteBinaryScheme.embedding_range_subset_iff_exists_compose` give
 the corresponding statements at every finite height, including zero.
 The manuscript's poset composition review TODO can therefore be retired.
+
+
+## Default uniqueness and the final example
+
+Both remaining explicitly partial manuscript marks have now been
+resolved. The local theorem `defaultStrongProduct_unique` identifies
+the entire strong product from its default root and boundaries;
+`defaultStrongProduct_initialPart_unique` needs only the maps before
+the finite cut. `right_density_counterexample` is the concrete
+one-dimensional coupled-system density obstruction, including the
+measure computation and finite-height conclusion. Further work is
+manuscript fidelity, API and proof simplification, not a missing
+main theorem or an outstanding explicitly partial marker.

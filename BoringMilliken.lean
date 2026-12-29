@@ -373,3 +373,5 @@ import BoringMilliken.PosetEndpointCriterion
 import BoringMilliken.PosetBinaryRealization
 import BoringMilliken.PosetBinaryComposition
 import BoringMilliken.PosetBinaryFactor
+import BoringMilliken.DefaultStrongUniqueness
+import BoringMilliken.OneRightCounterexample

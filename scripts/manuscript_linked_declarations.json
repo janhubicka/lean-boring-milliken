@@ -15482,5 +15482,187 @@
     "blob": "878d23268ecbc78cee7b514ee1df3ffc6d8eb3c7",
     "status": "verified",
     "marker": "exact binary realization and ternary word-map composition and factorization"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultFullMap",
+    "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultFullMap_image",
+    "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultScheme",
+    "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultScheme_projection",
+    "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+    "declaration": "BoringMilliken.OrderedForest.default_root_iff",
+    "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_initialPart_unique",
+    "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+    "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_unique",
+    "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightTree",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightForest",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightChildEquiv",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightChildOrders",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightOrdered",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightSystem",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.Red",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.red_append_iff",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightChildEquiv_append",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightSystem_no_two_rights",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.right_single_path_boring",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.right_every_node_boring",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.right_fullMap_at_most_one_red",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.right_no_red_second_level",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightFibreEquiv",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.right_children_card",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.rightFibre_red",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.right_red_density",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
+  },
+  {
+    "path": "BoringMilliken/OneRightCounterexample.lean",
+    "declaration": "BoringMilliken.Examples.right_density_counterexample",
+    "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+    "status": "verified",
+    "marker": "default strong-product uniqueness and concrete one-right density counterexample"
   }
 ]

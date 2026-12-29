@@ -1,14 +1,17 @@
 # lean-boring-milliken
 
 Reusable Lean 4 library for Milliken's theorem with boring extensions.
-This is the first **locally checked proof layer**, not yet a formalization
-of the entire manuscript. GitHub Actions runs the same strict verification gate
-as the local audit now that the repository is public.
+The main Halpern–Läuchli, Milliken, Ellentuck, density and poset
+application theorems are formalized. The manuscript validation markers
+distinguish exact statements from statements formulated through the
+ordered-forest interface; this is not a claim that every unmarked
+expository sentence is formalized. GitHub Actions runs the strict
+verification gate against the pinned dependencies.
 
 ## Build and verification
 
 The project pins Lean 4.35.0-rc3, Mathlib, `lean-milliken`, and a newer `lean-ramsey-space-todorcevic` revision than Milliken’s own pin.
-The full Milliken library has not yet been rebuilt against this newer revision. To reproduce:
+The public Lake workflow has passed with the pinned dependency set. To reproduce:
 
 ```sh
 lake exe cache get
@@ -18,11 +21,10 @@ bash scripts/audit_all_axioms_local.sh
 The local gate checks dependency pins and source hygiene, module reachability,
 a full build of the exported library, all manuscript-linked declaration names
 and source blobs, and each transitive `#print axioms` result. Only `propext`,
-`Classical.choice` and `Quot.sound` are accepted. For the latest compression
-and witness-lifting additions, local replay used reduced-import Mathlib
-facades; the first public full Lake build exposed Mathlib notation collisions in
-three unspaced comparisons; these are corrected and the next public run
-will check the entire pinned build.
+`Classical.choice` and `Quot.sound` are accepted. The latest recovered local replay uses the pinned Lean toolchain and
+recovered dependency modules. Public Lake run 52617133411 completed
+successfully, independently checking the preceding revision against
+the full dependency build.
 See `docs/local-verification.md` for the precise boundary.
 
 ## Reusable interfaces
@@ -522,3 +524,17 @@ regrouping and relative lift factorization. `PosetCodingRamsey` proves
 word embeddings colored as maps, and `DenseCoding.codingNodes_universal`
 for every countably infinite partial order. No assumed coding-lift,
 coverage or factorization hypothesis remains.
+
+
+## Default uniqueness and the density counterexample
+
+`DefaultStrongUniqueness` uses full-scheme agreement on selected
+boundaries to prove uniqueness of the default strong product and
+of every finite prefix, with the exact ambient root-path criterion.
+`OneRightCounterexample.right_density_counterexample` proves the
+introductory example on an actual one-coordinate binary forest:
+all nodes are boring, the red event has exactly one half of the
+uniform-successor walk mass at every positive level, and the second
+frontier of a height-two boring strong subtree cannot be entirely red.
+The positive-gap argument uses the final induced basic map, while the
+zero-gap argument uses the actual left child.
