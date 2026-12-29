@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# BANANA-style strict local gate; no GitHub runners.
+# Strict local gate; no GitHub runners.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 command -v lake >/dev/null
@@ -51,4 +51,10 @@ mkdir -p proof-audit
 lake env lean scripts/CheckCore.lean > proof-audit/core.log 2>&1
 python3 scripts/check_axiom_report.py scripts/CheckCore.lean proof-audit/core.log
 python3 scripts/check_manuscript_linked_declarations.py proof-audit/core.log
+python3 scripts/check_current_manuscript_anchors.py proof-audit/core.log proof-audit/abstract-ellentuck.log
+lake env lean scripts/AuditExportedDeclarations.lean > proof-audit/exported-declarations.log 2>&1 || {
+  cat proof-audit/exported-declarations.log; exit 1;
+}
+cat proof-audit/exported-declarations.log
+lake env lean scripts/CheckPublicAPI.lean
 printf 'PASS: local build, source pins, manuscript links, and transitive axiom audit.\n'

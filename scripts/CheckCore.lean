@@ -3301,3 +3301,5 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.Examples.rightFibre_red
 #print axioms BoringMilliken.Examples.right_red_density
 #print axioms BoringMilliken.Examples.right_density_counterexample
+
+#print axioms BoringMilliken.OrderedForest

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""BANANA-style crosswalk: verify exact blobs and directly audited declarations."""
+"""Historical manuscript crosswalk: verify exact blobs and directly audited declarations."""
 import json
 from pathlib import Path
 import subprocess

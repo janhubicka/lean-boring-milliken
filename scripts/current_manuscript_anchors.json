@@ -1,0 +1,2351 @@
+{
+  "manuscript_snapshot_sha256": "6bd1ba5c8ee291846536143ffc8c8667eb846bfa068c12c0cd6060fab6323e7f",
+  "original_library_revision": "ab590e1191dd31b2ba9aba45038ee3b6addf5e03",
+  "original_ramsey_space_revision": "0cb05e1edfe3161f222112cbc0ef85c4618da8f1",
+  "anchors": [
+    {
+      "path": "BoringMilliken/Forest.lean",
+      "line": 35,
+      "declaration": "BoringMilliken.OrderedForest",
+      "blob": "39e0f24e2ef65ce84763b213bb6dfc82b4756c95",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestRootOrder.lean",
+      "line": 27,
+      "declaration": "BoringMilliken.Forest.orderedWithRootOrder",
+      "blob": "6ff363db3152ffdcc23683e9d335d905c6d90d57",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestRootOrder.lean",
+      "line": 43,
+      "declaration": "BoringMilliken.Forest.orderedWithRootOrder_child_order",
+      "blob": "6ff363db3152ffdcc23683e9d335d905c6d90d57",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OrderedSafety.lean",
+      "line": 68,
+      "declaration": "BoringMilliken.OrderedSafety",
+      "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OrderedSafety.lean",
+      "line": 80,
+      "declaration": "BoringMilliken.OrderedSafety.boring_empty",
+      "blob": "dd7df33da6791f77854a5b2ecfc07005b03a0858",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultSuccessors.lean",
+      "line": 15,
+      "declaration": "BoringMilliken.OrderedSafety.defaultChild",
+      "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultSuccessors.lean",
+      "line": 52,
+      "declaration": "BoringMilliken.LevelEvolution.defaultPath",
+      "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/MonotoneSafety.lean",
+      "line": 78,
+      "declaration": "BoringMilliken.MonotoneLabelData.orderedSafety",
+      "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/MonotoneSafety.lean",
+      "line": 142,
+      "declaration": "BoringMilliken.MonotoneLabelData.no_universallySafe_between",
+      "blob": "38bf904b7cacd778ecbd23aec2fcd296da7640a1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestTuples.lean",
+      "line": 176,
+      "declaration": "BoringMilliken.OrderedForest.product_boring_iff_endpoint",
+      "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestTuples.lean",
+      "line": 163,
+      "declaration": "BoringMilliken.OrderedForest.productRootEquiv",
+      "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootTuples.lean",
+      "line": 55,
+      "declaration": "BoringMilliken.LevelEvolution.RootTuple.boring_prefix",
+      "blob": "aa4fba1251307825f5244ef41900960ea93ba47b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestEndpoints.lean",
+      "line": 331,
+      "declaration": "BoringMilliken.OrderedForest.EndpointMap.completionMap_boring",
+      "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestEndpoints.lean",
+      "line": 268,
+      "declaration": "BoringMilliken.OrderedForest.EndpointMap.complete_missing_step",
+      "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestEndpoints.lean",
+      "line": 282,
+      "declaration": "BoringMilliken.OrderedForest.EndpointMap.complete_left",
+      "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestComposition.lean",
+      "line": 173,
+      "declaration": "BoringMilliken.OrderedForest.identityEndpoint_boring",
+      "blob": "6ceafd413da85b9f7bba571c912480523c2a89b2",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestComposition.lean",
+      "line": 69,
+      "declaration": "BoringMilliken.OrderedForest.EndpointMap.compose_boring",
+      "blob": "6ceafd413da85b9f7bba571c912480523c2a89b2",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestEndpoints.lean",
+      "line": 232,
+      "declaration": "BoringMilliken.OrderedForest.EndpointMap.restrict_boring",
+      "blob": "cf7a44f70bf04d851700637ba94e3e63ddc96caf",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultSuccessors.lean",
+      "line": 32,
+      "declaration": "BoringMilliken.OrderedSafety.defaultMap_boring",
+      "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultSuccessors.lean",
+      "line": 21,
+      "declaration": "BoringMilliken.OrderedSafety.complete_empty_eq_defaultMap",
+      "blob": "b2d21fa0c63d6ac1c86c1da51360eb04bf1f88e1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ProductAssembly.lean",
+      "line": 56,
+      "declaration": "BoringMilliken.OrderedForest.product_endpoint_image_boring_iff",
+      "blob": "4a4169dca03d0ef2e3a1719f71cbb7c450b4cd05",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestTuples.lean",
+      "line": 201,
+      "declaration": "BoringMilliken.OrderedForest.rootTuple_endpoint_image_boring_iff",
+      "blob": "e0a184ff7172d9d9e16fdfac0b862814e19cb00c",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+      "line": 105,
+      "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_unique",
+      "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+      "line": 85,
+      "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_initialPart_unique",
+      "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultStrongUniqueness.lean",
+      "line": 55,
+      "declaration": "BoringMilliken.OrderedForest.default_root_iff",
+      "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultStrongProduct.lean",
+      "line": 57,
+      "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_boring",
+      "blob": "ea06c4f60fc8e439b1a6c446eb98dccc9bc8beee",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultStrongProduct.lean",
+      "line": 46,
+      "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_boundary_default",
+      "blob": "ea06c4f60fc8e439b1a6c446eb98dccc9bc8beee",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SelectedForestSafety.lean",
+      "line": 127,
+      "declaration": "BoringMilliken.OrderedForest.selectedStrongEvolution_eq_relabel",
+      "blob": "4f5682bf1841d397036e4cccd080ad04b7a2d264",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SafeForest.lean",
+      "line": 48,
+      "declaration": "BoringMilliken.OrderedForest.strongBoundary_safe_endpoint",
+      "blob": "524b953d65386d51067e987b1cbc6a75b459b4d8",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SafeForest.lean",
+      "line": 17,
+      "declaration": "BoringMilliken.OrderedForest.strongChildSafety_safe",
+      "blob": "524b953d65386d51067e987b1cbc6a75b459b4d8",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongEvolution.lean",
+      "line": 100,
+      "declaration": "BoringMilliken.OrderedForest.strongEvolution",
+      "blob": "fb420ac2cfa3ccc2978bc202d2a85308c0bc7834",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongEvolution.lean",
+      "line": 118,
+      "declaration": "BoringMilliken.OrderedForest.strongEvolution_boring_iff_selected",
+      "blob": "fb420ac2cfa3ccc2978bc202d2a85308c0bc7834",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongSuccessors.lean",
+      "line": 319,
+      "declaration": "BoringMilliken.OrderedForest.strongChildOrderIso",
+      "blob": "a0ec4522ac0f290eb99ed2362a506380b5a2cefa",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+      "line": 95,
+      "declaration": "BoringMilliken.OrderedForest.composeBoringApprox_range_iff",
+      "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+      "line": 111,
+      "declaration": "BoringMilliken.OrderedForest.composeBoringApproxEquivContained",
+      "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+      "line": 118,
+      "declaration": "BoringMilliken.OrderedForest.composeBoringPointEquivContained",
+      "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongBoundaryReflection.lean",
+      "line": 71,
+      "declaration": "BoringMilliken.OrderedForest.composeStrong_boundary_boring_reflect",
+      "blob": "32bf315ef6465167a067625709f7e29bc1a1965a",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongVectorFactor.lean",
+      "line": 13,
+      "declaration": "BoringMilliken.OrderedForest.exists_composeVector_eq",
+      "blob": "77e86faaa95ba2f6c1a3a6ed3d68f3eff6428bcb",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BoringHalpernLauchli.lean",
+      "line": 39,
+      "declaration": "BoringMilliken.productStrong_positive",
+      "blob": "8e046e6166cf500b65af4b0a0dc5d2d56a3959c5",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BoringHalpernLauchli.lean",
+      "line": 16,
+      "declaration": "BoringMilliken.productSomewhereDense_positive",
+      "blob": "8e046e6166cf500b65af4b0a0dc5d2d56a3959c5",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BoringHalpernLauchli.lean",
+      "line": 33,
+      "declaration": "BoringMilliken.productDense_positive",
+      "blob": "8e046e6166cf500b65af4b0a0dc5d2d56a3959c5",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeMilliken.lean",
+      "line": 179,
+      "declaration": "BoringMilliken.OrderedForest.strongMilliken_global",
+      "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+      "line": 222,
+      "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.boring_approx",
+      "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FullScheme.lean",
+      "line": 41,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme",
+      "blob": "3f5260e3e16137db04d8043ee2f9ae22bbd336bf",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FullExtensionMap.lean",
+      "line": 18,
+      "declaration": "BoringMilliken.OrderedForest.FullExtensionMap",
+      "blob": "27375de7ba42dea5ec009e72c2219c8756f773f0",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FiniteScheme.lean",
+      "line": 13,
+      "declaration": "BoringMilliken.OrderedForest.FiniteScheme",
+      "blob": "7d3e4cbfed7252a62bc603c5128d382e08a5abee",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FullScheme.lean",
+      "line": 99,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_boring",
+      "blob": "3f5260e3e16137db04d8043ee2f9ae22bbd336bf",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FullScheme.lean",
+      "line": 109,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_boundary_agrees",
+      "blob": "3f5260e3e16137db04d8043ee2f9ae22bbd336bf",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FiniteSchemeProjection.lean",
+      "line": 56,
+      "declaration": "BoringMilliken.OrderedForest.FiniteScheme.projectionCarrier_approx",
+      "blob": "ca3726ff3e609b0edcbb6502e56b618222a62be9",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeCompositionOrder.lean",
+      "line": 245,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_iff_rawComposition",
+      "blob": "70bdfd25d554c1788484320e50c1c426e61316f5",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeRangeOrder.lean",
+      "line": 124,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_antisymm",
+      "blob": "bcf2b6d619a6e56fec14eb1cec3b9d5f3a94f71b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FiniteSchemeComposition.lean",
+      "line": 98,
+      "declaration": "BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_iff_rawComposition",
+      "blob": "edabbc194d5330eccbd7a0cb7e3f988739afdbeb",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeCompositionOrder.lean",
+      "line": 266,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.rawComposition_iff_composition",
+      "blob": "70bdfd25d554c1788484320e50c1c426e61316f5",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeMilliken.lean",
+      "line": 103,
+      "declaration": "BoringMilliken.OrderedForest.schemeMilliken_relative",
+      "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DirectSchemeMilliken.lean",
+      "line": 143,
+      "declaration": "BoringMilliken.OrderedForest.schemeMilliken_direct",
+      "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ConcreteEllentuck.lean",
+      "line": 35,
+      "declaration": "BoringMilliken.OrderedForest.strongEllentuck",
+      "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ConcreteEllentuck.lean",
+      "line": 46,
+      "declaration": "BoringMilliken.OrderedForest.strongEllentuck_characterization",
+      "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ConcreteEllentuck.lean",
+      "line": 18,
+      "declaration": "BoringMilliken.OrderedForest.schemeEllentuck",
+      "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ConcreteEllentuck.lean",
+      "line": 41,
+      "declaration": "BoringMilliken.OrderedForest.schemeEllentuck_characterization",
+      "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OneRightCounterexample.lean",
+      "line": 232,
+      "declaration": "BoringMilliken.Examples.right_density_counterexample",
+      "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OneRightCounterexample.lean",
+      "line": 192,
+      "declaration": "BoringMilliken.Examples.right_red_density",
+      "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OneRightCounterexample.lean",
+      "line": 124,
+      "declaration": "BoringMilliken.Examples.right_no_red_second_level",
+      "blob": "43c7f6fe2fc474fd1c591940c0a38613a7026eec",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/Examples.lean",
+      "line": 46,
+      "declaration": "BoringMilliken.Examples.oneRight_not_independent",
+      "blob": "d6c8504f9ff70d35a28f500a92c14b337562a056",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestWalk.lean",
+      "line": 134,
+      "declaration": "BoringMilliken.Density.product_walkWeight_eq_prod",
+      "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestWalk.lean",
+      "line": 149,
+      "declaration": "BoringMilliken.Density.product_walkWeight_total",
+      "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityInfinite.lean",
+      "line": 107,
+      "declaration": "BoringMilliken.Density.infinite_densityHL",
+      "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityQuantitative.lean",
+      "line": 206,
+      "declaration": "BoringMilliken.Density.finite_densityHL_explicit",
+      "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityQuantitative.lean",
+      "line": 226,
+      "declaration": "BoringMilliken.Density.finite_densityHL_explicit_infinite_levels",
+      "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityQuantitative.lean",
+      "line": 176,
+      "declaration": "BoringMilliken.Density.finite_densityHL_unary",
+      "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestCorrelation.lean",
+      "line": 66,
+      "declaration": "BoringMilliken.Density.forest_strong_correlation_finite",
+      "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestCorrelation.lean",
+      "line": 87,
+      "declaration": "BoringMilliken.Density.forest_strong_correlation_infinite",
+      "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestCorrelation.lean",
+      "line": 28,
+      "declaration": "BoringMilliken.Density.forestCorrelationAt_of_le",
+      "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityLastLevel.lean",
+      "line": 78,
+      "declaration": "BoringMilliken.Density.finite_densityHL_last_level",
+      "blob": "23ffaeda30d90b3ef9c8bb27ba21410b0c0b0d05",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/Conditioning.lean",
+      "line": 70,
+      "declaration": "BoringMilliken.OrderedSafety.Independent",
+      "blob": "db1a48ce7a1d3713038cff93607192602c55a289",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OrderedIndependentDensity.lean",
+      "line": 40,
+      "declaration": "BoringMilliken.OrderedForest.goodProductEquiv",
+      "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/IndependentEdges.lean",
+      "line": 67,
+      "declaration": "BoringMilliken.IndependentEdges.kernel",
+      "blob": "8664f0aa15ceb4cfb62e6293d90ec08866acd15f",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PrunedAmbient.lean",
+      "line": 73,
+      "declaration": "BoringMilliken.PrunedKernel.ambient_level",
+      "blob": "55913177fe2bf901459df581f820659e1699d279",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OrderedIndependentDensity.lean",
+      "line": 97,
+      "declaration": "BoringMilliken.OrderedForest.finite_ordered_independent_densityHL",
+      "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OrderedIndependentDensity.lean",
+      "line": 109,
+      "declaration": "BoringMilliken.OrderedForest.infinite_ordered_independent_densityHL",
+      "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OrderedIndependentDensity.lean",
+      "line": 120,
+      "declaration": "BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_infinite_levels",
+      "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongStepEquiv.lean",
+      "line": 192,
+      "declaration": "BoringMilliken.OrderedForest.strongStepEquiv",
+      "blob": "204e607bf898eb0ebd523cd10757a41503f67bba",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/EmptyStrongStepEquiv.lean",
+      "line": 129,
+      "declaration": "BoringMilliken.OrderedForest.strongRootEquiv",
+      "blob": "7f80dab0188f6bf4e568db86b5d2f09fcb61e7b0",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongApproximationDensity.lean",
+      "line": 29,
+      "declaration": "BoringMilliken.OrderedForest.strongStepDensity",
+      "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+      "line": 15,
+      "declaration": "BoringMilliken.OrderedForest.strongRootDensity",
+      "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongApproximationDensity.lean",
+      "line": 66,
+      "declaration": "BoringMilliken.OrderedForest.strongApproximationDensity_finite",
+      "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeDensityFinite.lean",
+      "line": 110,
+      "declaration": "BoringMilliken.OrderedForest.schemeDensity_finite",
+      "blob": "41994ec052b9ee8bd335c75e2d9c0f18e5e7080d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeDensityFinite.lean",
+      "line": 149,
+      "declaration": "BoringMilliken.OrderedForest.schemeDensity_finite_infinite_levels",
+      "blob": "41994ec052b9ee8bd335c75e2d9c0f18e5e7080d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeDensityLift.lean",
+      "line": 103,
+      "declaration": "BoringMilliken.OrderedForest.schemeDensity_infinite",
+      "blob": "826eff5f6f1d596cd54a92a9a576eafad6b13e3b",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongApproximationDensity.lean",
+      "line": 96,
+      "declaration": "BoringMilliken.OrderedForest.strongApproximationDensity_infinite",
+      "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongApproximationDensity.lean",
+      "line": 125,
+      "declaration": "BoringMilliken.OrderedForest.strongApproximationDensity_finite_infinite_levels",
+      "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+      "line": 45,
+      "declaration": "BoringMilliken.OrderedForest.strongRootApproximationDensity_finite",
+      "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+      "line": 68,
+      "declaration": "BoringMilliken.OrderedForest.strongRootApproximationDensity_infinite",
+      "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+      "line": 90,
+      "declaration": "BoringMilliken.OrderedForest.strongRootApproximationDensity_finite_infinite_levels",
+      "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RelativeStrongApproximation.lean",
+      "line": 62,
+      "declaration": "BoringMilliken.OrderedForest.composeBoringApprox_subset_iff",
+      "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ProductColourTransport.lean",
+      "line": 237,
+      "declaration": "BoringMilliken.OrderedForest.productHomogeneous_iff_root",
+      "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ProductColourTransport.lean",
+      "line": 190,
+      "declaration": "BoringMilliken.OrderedForest.boringProduct_extends_iff_root",
+      "blob": "6edfbd999519ca9c88dd1180e427c10bedbd453f",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+      "line": 45,
+      "declaration": "BoringMilliken.OrderedForest.boringProductImage_endpoint_component",
+      "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongHomogeneousTransfer.lean",
+      "line": 136,
+      "declaration": "BoringMilliken.OrderedForest.strongEvolution_transfer_of_boringProduct",
+      "blob": "2439011feb706f12783ed45d9121ad1ed1600fe5",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongFullLift.lean",
+      "line": 55,
+      "declaration": "BoringMilliken.OrderedForest.strongEvolution_fullLift_from_boundary",
+      "blob": "ef562d80a93b5a7aebff41aff22fb9af50580e88",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultStrongTransfer.lean",
+      "line": 210,
+      "declaration": "BoringMilliken.productSomewhereDense_one",
+      "blob": "41ad2c5e21e45e653bb1b240e7fb67de22de6d95",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultStrongColours.lean",
+      "line": 172,
+      "declaration": "BoringMilliken.OrderedForest.exists_boringColor_defaultStrongTree",
+      "blob": "ca5d700d533e6d146b4aa47dc4be0fd438ea3640",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/NestedLevelFusion.lean",
+      "line": 154,
+      "declaration": "BoringMilliken.LevelEvolution.exists_default_vector_levels",
+      "blob": "0f1b663128a34b5ae2dba737b782070292f15489",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestBase.lean",
+      "line": 19,
+      "declaration": "BoringMilliken.OrderedForest.oneDimensional_product_somewhereDense_of_defaultStep",
+      "blob": "ec23cdebcd5198323dd97e7a41165eacf04a375f",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/NestedLevelFusion.lean",
+      "line": 88,
+      "declaration": "BoringMilliken.NestedLevelFusion.exists_nested_levels",
+      "blob": "0f1b663128a34b5ae2dba737b782070292f15489",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BoringNodeColours.lean",
+      "line": 63,
+      "declaration": "BoringMilliken.OrderedForest.exists_stable_boringNode_any",
+      "blob": "d7db8da9e72f10d852f3ff2a918185f306b77324",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StableColours.lean",
+      "line": 35,
+      "declaration": "BoringMilliken.StableColours.exists_stable_upperColours",
+      "blob": "c31d3cdd8072522a82391e2afb6fb24acb595411",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StableColours.lean",
+      "line": 50,
+      "declaration": "BoringMilliken.StableColours.stable_colour_reachable",
+      "blob": "c31d3cdd8072522a82391e2afb6fb24acb595411",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FinitePriority.lean",
+      "line": 19,
+      "declaration": "BoringMilliken.LevelEvolution.complete_single_path",
+      "blob": "1435ff7a17f0aa2ce2be7a45eda61dab291c1f0d",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FinitePriority.lean",
+      "line": 45,
+      "declaration": "BoringMilliken.LevelEvolution.finite_priority",
+      "blob": "1435ff7a17f0aa2ce2be7a45eda61dab291c1f0d",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/CompressedOriginalHomogeneous.lean",
+      "line": 194,
+      "declaration": "BoringMilliken.productSomewhereDense_implies_dense",
+      "blob": "c7afc2188318bbbe979414ffc6e8d8c8247dbd12",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/HLDiagonal.lean",
+      "line": 51,
+      "declaration": "BoringMilliken.HLDiagonal.schedule_dominates",
+      "blob": "e83a59c3d2aa5d772db5fd70c2e16d7b888f788f",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultForest.lean",
+      "line": 73,
+      "declaration": "BoringMilliken.OrderedForest.thin_defaultChild",
+      "blob": "a076b1d45b2ad3edb07f573090568a2608a9cd24",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+      "line": 64,
+      "declaration": "BoringMilliken.OrderedForest.productEndpoint_homogeneous_restrict_default",
+      "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ProductHomogeneousRestriction.lean",
+      "line": 126,
+      "declaration": "BoringMilliken.OrderedForest.productEndpoint_cofinal_homogeneous_one_colour",
+      "blob": "e8ff2483fedcce320d6115cf3be13271ac34ef6b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ProductFailureSchedule.lean",
+      "line": 72,
+      "declaration": "BoringMilliken.OrderedForest.productFailureBound_spec",
+      "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ProductFailureSchedule.lean",
+      "line": 129,
+      "declaration": "BoringMilliken.OrderedForest.productFailureLevels_succ_eq_boundUpTo",
+      "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ProductFailureSchedule.lean",
+      "line": 164,
+      "declaration": "BoringMilliken.OrderedForest.productFailureSchedule_of_notDense",
+      "blob": "e2d1f8e4e94baa6d66aa421417f79700c3747ac1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/CompressedForest.lean",
+      "line": 304,
+      "declaration": "BoringMilliken.OrderedForest.compressedBoring_iff_endpoint",
+      "blob": "d06d5fb521e65f7276247b43f1dcf8695c64b37d",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/CompressedForestBoring.lean",
+      "line": 93,
+      "declaration": "BoringMilliken.OrderedForest.originalCompressedBoringProductEquiv",
+      "blob": "00678b0b33b51211edf6c364f663c2f97e988564",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/CompressedOriginalHomogeneous.lean",
+      "line": 96,
+      "declaration": "BoringMilliken.OrderedForest.compressedOriginal_productHasHomogeneous",
+      "blob": "c7afc2188318bbbe979414ffc6e8d8c8247dbd12",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DenseImpliesStrong.lean",
+      "line": 76,
+      "declaration": "BoringMilliken.productDenseStatement_implies_strong",
+      "blob": "07667bd7aba2cc533848959ff84d10a30bc81e7a",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DenseImpliesStrong.lean",
+      "line": 15,
+      "declaration": "BoringMilliken.OrderedForest.denseStrongProduct_monochromatic",
+      "blob": "07667bd7aba2cc533848959ff84d10a30bc81e7a",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetEndpointTuples.lean",
+      "line": 65,
+      "declaration": "BoringMilliken.OrderedForest.rootSetEndpoint_product",
+      "blob": "f002b79b7ee411d36a714c3cb60b2897febac72b",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetTupleMap.lean",
+      "line": 44,
+      "declaration": "BoringMilliken.OrderedForest.rootSetProduct_map",
+      "blob": "987fb5e50a860349f59ec529f6192b0068f6323c",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetEndpointTuples.lean",
+      "line": 117,
+      "declaration": "BoringMilliken.OrderedForest.rootSetEndpoint_good_image",
+      "blob": "f002b79b7ee411d36a714c3cb60b2897febac72b",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetTupleMap.lean",
+      "line": 91,
+      "declaration": "BoringMilliken.OrderedForest.rootSetGood_map",
+      "blob": "987fb5e50a860349f59ec529f6192b0068f6323c",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetConeForest.lean",
+      "line": 32,
+      "declaration": "BoringMilliken.OrderedForest.rootSetConeEmbed_ancestor_iff",
+      "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetConeForest.lean",
+      "line": 129,
+      "declaration": "BoringMilliken.OrderedForest.rootSetConeEnum_ambient",
+      "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetConeForest.lean",
+      "line": 167,
+      "declaration": "BoringMilliken.OrderedForest.rootSetConeModel_independent",
+      "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetRefinement.lean",
+      "line": 43,
+      "declaration": "BoringMilliken.OrderedForest.rootSetRefinementEquiv",
+      "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetRefinement.lean",
+      "line": 21,
+      "declaration": "BoringMilliken.OrderedForest.rootSetRefinementMap_boring",
+      "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetRefinement.lean",
+      "line": 76,
+      "declaration": "BoringMilliken.OrderedForest.rootSetRefinementTuple_boring_iff",
+      "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetRefinement.lean",
+      "line": 81,
+      "declaration": "BoringMilliken.OrderedForest.rootSetRefinementTuple_ambient",
+      "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetDensityGraft.lean",
+      "line": 50,
+      "declaration": "BoringMilliken.OrderedForest.rootSetGraft_boring",
+      "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetDensityGraft.lean",
+      "line": 56,
+      "declaration": "BoringMilliken.OrderedForest.rootSetGraft_prefix",
+      "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootSetDensityGraft.lean",
+      "line": 63,
+      "declaration": "BoringMilliken.OrderedForest.rootSetGraft_carrier_iff",
+      "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SelectedForestInduction.lean",
+      "line": 130,
+      "declaration": "BoringMilliken.productSomewhereDense_succ_of_dense_and_stabilization",
+      "blob": "5ee01716615603b44dcdaecdb5752a7d30143845",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ActualFusionStability.lean",
+      "line": 55,
+      "declaration": "BoringMilliken.productDefaultStabilization_of_vectorStrong",
+      "blob": "4c02620349918f752efd5e39af91976e7dcb95fe",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FiniteStabilization.lean",
+      "line": 169,
+      "declaration": "BoringMilliken.StabilizationState.exists_finite_stabilization_through",
+      "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StabilizationSchedule.lean",
+      "line": 39,
+      "declaration": "BoringMilliken.StabilizationState.stabilizationSchedule",
+      "blob": "4a62b95aa07f64ede5e54b893393dcf684b2dced",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PrioritySlices.lean",
+      "line": 37,
+      "declaration": "BoringMilliken.LevelEvolution.defaultStableColour_iff_tuples",
+      "blob": "1375bc7532cd5c7421fb7317a977a0e671ec7566",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PartialConePrefix.lean",
+      "line": 282,
+      "declaration": "BoringMilliken.OrderedForest.partialCone_aligned_product_vector_homogeneous",
+      "blob": "f12c603f37dd9276f9fcbd59115c55cc339daebf",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultBeforeFree.lean",
+      "line": 83,
+      "declaration": "BoringMilliken.LevelEvolution.RootTuple.exists_default_branch_colour_vector",
+      "blob": "247a15a1ae59289760ceac91157effafa79ed2db",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DefaultBeforeFree.lean",
+      "line": 62,
+      "declaration": "BoringMilliken.LevelEvolution.RootTuple.default_branch_compatible_family",
+      "blob": "247a15a1ae59289760ceac91157effafa79ed2db",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PartialConeNewStability.lean",
+      "line": 265,
+      "declaration": "BoringMilliken.OrderedForest.partialCone_aligned_vector_stabilizes",
+      "blob": "67289a954c620da22165b9a9588031048d8e0b25",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PartialConeFullDefaults.lean",
+      "line": 139,
+      "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_all_default_paths",
+      "blob": "62260d2335b4ff753f3640d5e8873f9952901c10",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PartialConeStableVector.lean",
+      "line": 52,
+      "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_preserves_prior_stability",
+      "blob": "edbcaed04a5229e07fffb840d3c367716cc2c5f6",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PartialConeCoverage.lean",
+      "line": 41,
+      "declaration": "BoringMilliken.OrderedForest.partialConeRefinement_ambient_vector_coverage",
+      "blob": "ca08200e861409f4d74f2880640318b3ea1b2093",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FiniteStabilization.lean",
+      "line": 44,
+      "declaration": "BoringMilliken.StabilizationState.ProtectedStep.unstableCount_lt",
+      "blob": "8099da9e5e4f80ed2faab35b0232b8c376892978",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RefinementTupleComposition.lean",
+      "line": 95,
+      "declaration": "BoringMilliken.StabilizationState.Refinement.compositeTupleEquiv",
+      "blob": "482f9b10772ba110a95b10e6e39420bbd574db23",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ActualStabilization.lean",
+      "line": 60,
+      "declaration": "BoringMilliken.StabilizationState.exists_actual_stabilization",
+      "blob": "64d2a8221b8a155c3d235376a1866f120cf3ff83",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ActualFusionStability.lean",
+      "line": 22,
+      "declaration": "BoringMilliken.StabilizationState.actualFusion_stable",
+      "blob": "4c02620349918f752efd5e39af91976e7dcb95fe",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FrozenBoundary.lean",
+      "line": 147,
+      "declaration": "BoringMilliken.StabilizationState.actualFusion_boundary_boring",
+      "blob": "ec4ef3a9518a469c71e0c4b51fb96c7c0cc8ae5a",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ActualFusionStability.lean",
+      "line": 14,
+      "declaration": "BoringMilliken.StabilizationState.actualFusion_prefixAgreement",
+      "blob": "4c02620349918f752efd5e39af91976e7dcb95fe",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BranchSliceForest.lean",
+      "line": 116,
+      "declaration": "BoringMilliken.OrderedForest.branchProductClaim_of_productDense",
+      "blob": "4eb968a8447f6642175ef1e5769740d87a7e107b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BranchTaskDiagonal.lean",
+      "line": 120,
+      "declaration": "BoringMilliken.LevelEvolution.BranchPoint.exists_fair_limit",
+      "blob": "6c3ccd3a305bca1e5a2a57d942bc907384d805b1",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BranchTupleMaps.lean",
+      "line": 238,
+      "declaration": "BoringMilliken.OrderedForest.branchProduct_dense_ambient_slices",
+      "blob": "8c68e783e4d7820e6e71666a864fb78dc48373c4",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BranchConditionedPaths.lean",
+      "line": 151,
+      "declaration": "BoringMilliken.LevelEvolution.BranchConditioning.exists_full_ambient_with_branch_and_defaults",
+      "blob": "83a49a91c851b28dbd9b29359d81ce6ccad6c907",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RootBranchConditioning.lean",
+      "line": 61,
+      "declaration": "BoringMilliken.LevelEvolution.ParentEdges.branchConditioning",
+      "blob": "c3cc1f24a0a682a00e15e8eca9fd26403325f348",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BranchConditionedDense.lean",
+      "line": 74,
+      "declaration": "BoringMilliken.OrderedForest.branchConditioned_boring_iff_ambient",
+      "blob": "9d686d65f624e88d6faa4993a1aa99aef5fddff0",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ForestWithout.lean",
+      "line": 305,
+      "declaration": "BoringMilliken.OrderedForest.rightForestEvolution_eq_relabel",
+      "blob": "c6553d56d2525c2ccdef48e123f5fa6180a7c3ad",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/BranchConditionedDense.lean",
+      "line": 105,
+      "declaration": "BoringMilliken.OrderedForest.branchProductColour_dense_of_productDense",
+      "blob": "9d686d65f624e88d6faa4993a1aa99aef5fddff0",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SelectedForestInduction.lean",
+      "line": 54,
+      "declaration": "BoringMilliken.OrderedForest.strongProduct_oneLevel_of_dense_and_defaultStable",
+      "blob": "5ee01716615603b44dcdaecdb5752a7d30143845",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PrioritySlices.lean",
+      "line": 126,
+      "declaration": "BoringMilliken.LevelEvolution.prioritySliceGood_extend",
+      "blob": "1375bc7532cd5c7421fb7317a977a0e671ec7566",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PriorityStates.lean",
+      "line": 66,
+      "declaration": "BoringMilliken.LevelEvolution.finite_priority_on_states",
+      "blob": "0c0c9e427e87022706534db0b06e158df5b039d3",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FiniteRelativeProjection.lean",
+      "line": 134,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.finiteRelativeProjection_iff",
+      "blob": "c3535ce3477eaa977ed5aeaa603b698a7330e490",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeRelativeCompletion.lean",
+      "line": 83,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.relativeCompletion",
+      "blob": "78bb115c1f80d8e587de91a6bc781b16e1d72f77",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FiniteRelativeProjection.lean",
+      "line": 155,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.relativeProjection_iff",
+      "blob": "c3535ce3477eaa977ed5aeaa603b698a7330e490",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+      "line": 181,
+      "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.realize_initialPart",
+      "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+      "line": 204,
+      "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.boring_relative_realized",
+      "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FullExtensionMap.lean",
+      "line": 130,
+      "declaration": "BoringMilliken.OrderedForest.FullExtensionMap.rootProductEquiv",
+      "blob": "27375de7ba42dea5ec009e72c2219c8756f773f0",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RelativeBoringHL.lean",
+      "line": 145,
+      "declaration": "BoringMilliken.OrderedForest.productStrong_relative",
+      "blob": "e7e96a7e7aa4871745aa6977ad3fc216a44bedeb",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DirectSchemeMilliken.lean",
+      "line": 85,
+      "declaration": "BoringMilliken.oneStep_colour_stabilizes",
+      "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DirectSchemeMilliken.lean",
+      "line": 112,
+      "declaration": "BoringMilliken.directFiniteColourApproximation",
+      "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeDepth.lean",
+      "line": 76,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.extend_at_depth",
+      "blob": "52ad7c959559fa28b65a4293f0dec344a4ace6cc",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeDepth.lean",
+      "line": 25,
+      "declaration": "BoringMilliken.OrderedForest.FiniteScheme.hasDepth_iff_cut",
+      "blob": "52ad7c959559fa28b65a4293f0dec344a4ace6cc",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/FiniteSchemeTail.lean",
+      "line": 37,
+      "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_rangeSubscheme_iff",
+      "blob": "e00bd2999c5b7a5b8e83c6447da6e517456f72a2",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeTailRebase.lean",
+      "line": 128,
+      "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftCones_prefix",
+      "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeOneStep.lean",
+      "line": 34,
+      "declaration": "BoringMilliken.OrderedForest.FiniteScheme.oneStep_iff_tail",
+      "blob": "62d07a68b1c3b5d615432f339570ab96fa311ab3",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeTailRebase.lean",
+      "line": 148,
+      "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftCones_rangeSubscheme",
+      "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeFinitization.lean",
+      "line": 93,
+      "declaration": "BoringMilliken.OrderedForest.schemeFinitization",
+      "blob": "ec0f3ce07322847629ef00bd9edef26d254bf9a2",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeApproximations.lean",
+      "line": 14,
+      "declaration": "BoringMilliken.OrderedForest.schemeApproximationSystem",
+      "blob": "c6ef1c8536c6c9b9da7d1714544eb68fd3c02b13",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeAmalgamation.lean",
+      "line": 136,
+      "declaration": "BoringMilliken.OrderedForest.schemeIsMetricallyClosed",
+      "blob": "9156c6b12e75b2b991de2ff452e6f6c45f451cc8",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemePigeonhole.lean",
+      "line": 69,
+      "declaration": "BoringMilliken.OrderedForest.schemePigeonhole",
+      "blob": "4f4a49260daadc31cfd00d963eb96cf4323b2d90",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeAmalgamation.lean",
+      "line": 86,
+      "declaration": "BoringMilliken.OrderedForest.schemeAmalgamation_refine_eq",
+      "blob": "9156c6b12e75b2b991de2ff452e6f6c45f451cc8",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemePigeonhole.lean",
+      "line": 152,
+      "declaration": "BoringMilliken.OrderedForest.schemeAbstractRamseySpace",
+      "blob": "4f4a49260daadc31cfd00d963eb96cf4323b2d90",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/ConcreteEllentuck.lean",
+      "line": 25,
+      "declaration": "BoringMilliken.OrderedForest.strongNeighborhoodProjection",
+      "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeNeighborhoodLift.lean",
+      "line": 92,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.relativeProjection_surjective_with_prefix",
+      "blob": "d6b6ccb921885c43eac947aa633ffe087ec6e8fd",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongApproximationProjection.lean",
+      "line": 104,
+      "declaration": "BoringMilliken.OrderedForest.strongProjection_image_eq",
+      "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongApproximationProjection.lean",
+      "line": 134,
+      "declaration": "BoringMilliken.OrderedForest.strongProjection_cover",
+      "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeMilliken.lean",
+      "line": 88,
+      "declaration": "BoringMilliken.OrderedForest.schemeMilliken",
+      "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeMilliken.lean",
+      "line": 46,
+      "declaration": "BoringMilliken.finiteColourApproximation",
+      "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityConeLaw.lean",
+      "line": 94,
+      "declaration": "BoringMilliken.Density.forest_coneProbability_eq_independent",
+      "blob": "e5a1bf418cb16c09726f75e28d0a1d08cd9dac8f",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestAmplification.lean",
+      "line": 38,
+      "declaration": "BoringMilliken.Density.forest_grid_amplification",
+      "blob": "f4a20bcf822bd6a5e6ced2c30f37e2c90b1d0fd6",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestGridDrift.lean",
+      "line": 12,
+      "declaration": "BoringMilliken.Density.forestGridProbability_drift",
+      "blob": "b82c623f82e8a14e53c2aefefa0207a50b557786",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityBoundedGridDrift.lean",
+      "line": 37,
+      "declaration": "BoringMilliken.Density.uniform_mixed_grid_drift",
+      "blob": "a5a35c9cec7eef9c1613844f40b69a5c029e8b59",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestGridLaw.lean",
+      "line": 59,
+      "declaration": "BoringMilliken.Density.forestConeWeight_uniform_mixture",
+      "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestGridLaw.lean",
+      "line": 75,
+      "declaration": "BoringMilliken.Density.forest_childAverage_eq_uniform",
+      "blob": "cfbccfc091f3ff0acd0ce4f7453a4c539a040357",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityConeGrid.lean",
+      "line": 44,
+      "declaration": "BoringMilliken.Density.forestGridProbability_terminal",
+      "blob": "23a6d541418f6095183b2c0b3faef8483eeec7c0",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityConeGrid.lean",
+      "line": 18,
+      "declaration": "BoringMilliken.Density.forestGridProbability_jensen",
+      "blob": "23a6d541418f6095183b2c0b3faef8483eeec7c0",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityConeLaw.lean",
+      "line": 64,
+      "declaration": "BoringMilliken.Density.coneWeight_child_mixture",
+      "blob": "e5a1bf418cb16c09726f75e28d0a1d08cd9dac8f",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityGridMixture.lean",
+      "line": 88,
+      "declaration": "BoringMilliken.Density.gridProbability_uniform_mixture",
+      "blob": "47e321cef013379feba222839c9af2698bb5a927",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityGridMixture.lean",
+      "line": 112,
+      "declaration": "BoringMilliken.Density.uniformAverage_prescription_readout",
+      "blob": "47e321cef013379feba222839c9af2698bb5a927",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityPrescriptionCount.lean",
+      "line": 85,
+      "declaration": "BoringMilliken.Density.onto_prescription_fraction_lower",
+      "blob": "233bc7f439e2fe75d17e68fc3b165d030f0c83b2",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityGridMixture.lean",
+      "line": 128,
+      "declaration": "BoringMilliken.Density.onto_prescription_readout_sum",
+      "blob": "47e321cef013379feba222839c9af2698bb5a927",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityGridRestrict.lean",
+      "line": 36,
+      "declaration": "BoringMilliken.Density.gridProbability_surjective",
+      "blob": "51dc47bc20702fe76ad60e749140a7626aa1a01d",
+      "status": "relative",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestAmplification.lean",
+      "line": 105,
+      "declaration": "BoringMilliken.Density.forest_dense_extension_average",
+      "blob": "f4a20bcf822bd6a5e6ced2c30f37e2c90b1d0fd6",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityForestSelection.lean",
+      "line": 13,
+      "declaration": "BoringMilliken.Density.forest_infinite_dense_extensions",
+      "blob": "a732c9a3a2ca72d679a64ccd8d4eeee2b916faab",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityGridWitness.lean",
+      "line": 54,
+      "declaration": "BoringMilliken.Density.forestExtensionProbability_pos_exists",
+      "blob": "9c8e4a7b3d37b752300d93f9aa731c0161f4b340",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensitySplitConeMeasure.lean",
+      "line": 29,
+      "declaration": "BoringMilliken.Density.splitDenseEvent_density",
+      "blob": "5426f2a7eda7e3f07198e41bacf01cf33e42656d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensitySplitConeForest.lean",
+      "line": 56,
+      "declaration": "BoringMilliken.Density.splitConeForest_branching",
+      "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityConeTransport.lean",
+      "line": 134,
+      "declaration": "BoringMilliken.Density.cone_treeWeight_eq_coneWeight",
+      "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensitySplitConeGluing.lean",
+      "line": 78,
+      "declaration": "BoringMilliken.Density.glueSplitForest_good",
+      "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensitySplitConeGluing.lean",
+      "line": 34,
+      "declaration": "BoringMilliken.Density.glueSplitForest",
+      "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensitySplitConeGluing.lean",
+      "line": 129,
+      "declaration": "BoringMilliken.Density.glueSplitForest_good_zero",
+      "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityFiniteHeight.lean",
+      "line": 101,
+      "declaration": "BoringMilliken.Density.glue_goodPrefix",
+      "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityInfinite.lean",
+      "line": 68,
+      "declaration": "BoringMilliken.Density.InfiniteDensityState.denseApprox_coherent",
+      "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongFrontierLimit.lean",
+      "line": 133,
+      "declaration": "BoringMilliken.diagonalStrongForest",
+      "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityInfinite.lean",
+      "line": 91,
+      "declaration": "BoringMilliken.Density.InfiniteDensityState.denseLimit_good",
+      "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityQuantitative.lean",
+      "line": 41,
+      "declaration": "BoringMilliken.Density.density_height_two",
+      "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityBoundArithmetic.lean",
+      "line": 162,
+      "declaration": "BoringMilliken.Density.finite_density_budget",
+      "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityQuantitative.lean",
+      "line": 75,
+      "declaration": "BoringMilliken.Density.finite_densityHL_quantitative",
+      "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityBoundArithmetic.lean",
+      "line": 183,
+      "declaration": "BoringMilliken.Density.finite_density_budget_large",
+      "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityBoundArithmetic.lean",
+      "line": 54,
+      "declaration": "BoringMilliken.Density.gridGamma_lower_pow",
+      "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityBoundArithmetic.lean",
+      "line": 109,
+      "declaration": "BoringMilliken.Density.densityTailExponent_ge_four",
+      "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityBoundArithmetic.lean",
+      "line": 128,
+      "declaration": "BoringMilliken.Density.split_densityExponent_le",
+      "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityBlockCorrelation.lean",
+      "line": 73,
+      "declaration": "BoringMilliken.Density.gridProbability_condition_block",
+      "blob": "5ba6f5a3a829f64093723126d9b3487b72ccb75e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityBlockCorrelation.lean",
+      "line": 90,
+      "declaration": "BoringMilliken.Density.gridCorrelation",
+      "blob": "5ba6f5a3a829f64093723126d9b3487b72ccb75e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityPullback.lean",
+      "line": 15,
+      "declaration": "BoringMilliken.Density.independent_pullback_expectation",
+      "blob": "b9cab9227ab7a7c30821fafc5ae0c7ba64b7d8ed",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/DensityLastLevel.lean",
+      "line": 40,
+      "declaration": "BoringMilliken.Density.forest_dense_pullback",
+      "blob": "23ffaeda30d90b3ef9c8bb27ba21410b0c0b0d05",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongTerminalFrontier.lean",
+      "line": 106,
+      "declaration": "BoringMilliken.terminalSelection_frontier_subset",
+      "blob": "4556590933dffa27c7d59e9b9e13028a523e4f84",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/IndependentStrongLift.lean",
+      "line": 78,
+      "declaration": "BoringMilliken.IndependentEdges.liftStrong",
+      "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/IndependentStrongLift.lean",
+      "line": 80,
+      "declaration": "BoringMilliken.IndependentEdges.liftStrong_good",
+      "blob": "2f36268665362d13f183bb879dcab2d1ba5f6f9e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OrderedIndependentDensity.lean",
+      "line": 61,
+      "declaration": "BoringMilliken.OrderedForest.independentStrongProduct_to_ordered",
+      "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/OrderedIndependentDensity.lean",
+      "line": 132,
+      "declaration": "BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_last_level",
+      "blob": "ecd7190e40fbd984e7bb4ba73ae0ad80b3c37230",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeDensityFinite.lean",
+      "line": 32,
+      "declaration": "BoringMilliken.OrderedForest.schemeDensityLift_finite",
+      "blob": "41994ec052b9ee8bd335c75e2d9c0f18e5e7080d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongStepRealization.lean",
+      "line": 127,
+      "declaration": "BoringMilliken.OrderedForest.strongStep_realize_endpoint",
+      "blob": "9c8cdf5dbc166a25ff56774432d47e8efb4d89ff",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/StrongApproximationDensity.lean",
+      "line": 36,
+      "declaration": "BoringMilliken.OrderedForest.strongStepApprox_mem_of_readout",
+      "blob": "3b5fce26522bf34dd660e1082ffa175365e1418d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/EmptyStrongApproximationDensity.lean",
+      "line": 20,
+      "declaration": "BoringMilliken.OrderedForest.strongRootApprox_mem_of_readout",
+      "blob": "169e30945acb8220664a39ca911b7ab672cdf903",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RelativeStrongEquivalence.lean",
+      "line": 111,
+      "declaration": "BoringMilliken.OrderedForest.composeBoringApproxEquivContained",
+      "blob": "2fd5aa93e223217e251b66138b2c9517e41a9380",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RelativeStrongApproximation.lean",
+      "line": 80,
+      "declaration": "BoringMilliken.OrderedForest.composeBoringApprox_subcarrier_iff",
+      "blob": "204d872b5440a27a5db7d95f6c892d78986d118e",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetUniversal.lean",
+      "line": 150,
+      "declaration": "BoringMilliken.PosetWords.universalEmbedding",
+      "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetWords.lean",
+      "line": 39,
+      "declaration": "BoringMilliken.PosetWords.prec_trans",
+      "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetWords.lean",
+      "line": 71,
+      "declaration": "BoringMilliken.PosetWords.preceq_antisymm",
+      "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetUniversal.lean",
+      "line": 88,
+      "declaration": "BoringMilliken.PosetWords.encode_prec_iff",
+      "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryModel.lean",
+      "line": 217,
+      "declaration": "BoringMilliken.PosetWords.concreteBoringSystem",
+      "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryModel.lean",
+      "line": 193,
+      "declaration": "BoringMilliken.PosetWords.concreteBinaryModel",
+      "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RegularWordTree.lean",
+      "line": 231,
+      "declaration": "BoringMilliken.WordNode.ambientTree",
+      "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/RegularWordTree.lean",
+      "line": 245,
+      "declaration": "BoringMilliken.WordNode.ambient_level",
+      "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryModel.lean",
+      "line": 80,
+      "declaration": "BoringMilliken.PosetWords.BinaryNode.lex_rank_lt",
+      "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetSafety.lean",
+      "line": 30,
+      "declaration": "BoringMilliken.MonotoneBits.insert_safe",
+      "blob": "f415b58286b0c82e3495d01df5ca8131e391431c",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinary.lean",
+      "line": 157,
+      "declaration": "BoringMilliken.PosetWords.BinaryNode.repeat_monotone",
+      "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinary.lean",
+      "line": 163,
+      "declaration": "BoringMilliken.PosetWords.BinaryNode.appendLetter_monotone",
+      "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryComposition.lean",
+      "line": 154,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.compose_image",
+      "blob": "fc0b23cff1d8647ea097b9ca0ac3132b5d8d0c0c",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryComposition.lean",
+      "line": 174,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.compose_sourceLevel_iff",
+      "blob": "fc0b23cff1d8647ea097b9ca0ac3132b5d8d0c0c",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryFactor.lean",
+      "line": 97,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_range_subset_iff_exists_compose",
+      "blob": "878d23268ecbc78cee7b514ee1df3ffc6d8eb3c7",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryFactor.lean",
+      "line": 115,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.compose_finiteEmbedding",
+      "blob": "878d23268ecbc78cee7b514ee1df3ffc6d8eb3c7",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryFactor.lean",
+      "line": 134,
+      "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_range_subset_iff_exists_compose",
+      "blob": "878d23268ecbc78cee7b514ee1df3ffc6d8eb3c7",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetInducedSafety.lean",
+      "line": 251,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedPrescriptionEquiv_boring_iff",
+      "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetInducedSafety.lean",
+      "line": 219,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.selectedIndexEquiv_target",
+      "blob": "0c6f8bdbe7114adf6b2917d057c02626ec44b70d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEndpointCriterion.lean",
+      "line": 58,
+      "declaration": "BoringMilliken.PosetWords.BinaryForestModel.endpointMap_boring_iff",
+      "blob": "78376afdc442dd6d592dc74294afa6fbc831f941",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryRealization.lean",
+      "line": 231,
+      "declaration": "BoringMilliken.PosetWords.BinaryStrongEmbedding.realize_node_word",
+      "blob": "b9efd6023cd7cc02fd6f590fdbe5a0a94f9b900b",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+      "line": 112,
+      "declaration": "BoringMilliken.PosetWords.strongProduct_embedding",
+      "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+      "line": 99,
+      "declaration": "BoringMilliken.PosetWords.intrinsicFinite_embedding",
+      "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetSchemeProjection.lean",
+      "line": 191,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_iff",
+      "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetSchemeProjection.lean",
+      "line": 338,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_eq_of_initialPart_eq",
+      "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+      "line": 159,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_prec_iff",
+      "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetBinaryScheme.lean",
+      "line": 73,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_star_iff",
+      "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+      "line": 122,
+      "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_split_prefix",
+      "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEnvelopeCover.lean",
+      "line": 99,
+      "declaration": "BoringMilliken.PosetWords.Envelope.boundedEnvelope",
+      "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEnvelope.lean",
+      "line": 48,
+      "declaration": "BoringMilliken.PosetWords.Envelope.marks_card",
+      "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEnvelopeSchedule.lean",
+      "line": 40,
+      "declaration": "BoringMilliken.PosetWords.Envelope.schedule_terminal",
+      "blob": "162ac8df5773b23e68fb777b283753a86468cb05",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEnvelopeCover.lean",
+      "line": 21,
+      "declaration": "BoringMilliken.PosetWords.Envelope.choices_route_step",
+      "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEnvelopeCover.lean",
+      "line": 88,
+      "declaration": "BoringMilliken.PosetWords.Envelope.compressed_endpoints_mem",
+      "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeCompression.lean",
+      "line": 148,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.compress_rangeSubscheme",
+      "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeCompression.lean",
+      "line": 169,
+      "declaration": "BoringMilliken.OrderedForest.FullScheme.compress_trace_mem",
+      "blob": "f27e105a5db8a955c4c49a8bbccfb21daab82dbe",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEnvelopeCover.lean",
+      "line": 175,
+      "declaration": "BoringMilliken.PosetWords.bigRamsey_universal",
+      "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEnvelopeCover.lean",
+      "line": 144,
+      "declaration": "BoringMilliken.PosetWords.bigRamsey_allAmalgamation",
+      "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEnvelopeCover.lean",
+      "line": 119,
+      "declaration": "BoringMilliken.PosetWords.bigRamsey_poset",
+      "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetEnvelopeCover.lean",
+      "line": 165,
+      "declaration": "BoringMilliken.PosetWords.allAmalgamation_countable",
+      "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetRamseyTransfer.lean",
+      "line": 31,
+      "declaration": "BoringMilliken.factorEmbedding_apply",
+      "blob": "a4b50b370a3e3d716c3fd0607d4e44268eb58093",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetRamseyTransfer.lean",
+      "line": 49,
+      "declaration": "BoringMilliken.finiteEmbeddings_card",
+      "blob": "a4b50b370a3e3d716c3fd0607d4e44268eb58093",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetCodingRamsey.lean",
+      "line": 188,
+      "declaration": "BoringMilliken.PosetWords.DenseCoding.finiteCodingTreeRamsey",
+      "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetCodingSelection.lean",
+      "line": 110,
+      "declaration": "BoringMilliken.PosetWords.DenseCoding.codingLift_coding",
+      "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetCodingSelection.lean",
+      "line": 116,
+      "declaration": "BoringMilliken.PosetWords.DenseCoding.selectedWords_unique",
+      "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetCodingCoherence.lean",
+      "line": 128,
+      "declaration": "BoringMilliken.PosetWords.DenseCoding.codingLift_prefix",
+      "blob": "6a82b74c22c0feee6c5a8775437169784a18045f",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetCodingPrefix.lean",
+      "line": 272,
+      "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_image_suffix",
+      "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetCodingIntervals.lean",
+      "line": 108,
+      "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalMap_val",
+      "blob": "c58d1b9ca8a7423014dfa4ee3fa9749c9045ba84",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetCodingFactor.lean",
+      "line": 124,
+      "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.exists_relativeLift",
+      "blob": "3a4147c80c19c0056ddebbd8bf42e59e50872bdc",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetCodingRamsey.lean",
+      "line": 120,
+      "declaration": "BoringMilliken.PosetWords.DenseCoding.finiteCodingLift_factor",
+      "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/PosetCodingRamsey.lean",
+      "line": 215,
+      "declaration": "BoringMilliken.PosetWords.DenseCoding.codingNodes_universal",
+      "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": ".lake/packages/ramsey-space-todorcevic/RamseySpace/AbstractEllentuck.lean",
+      "line": 50,
+      "declaration": "RamseySpace.abstractEllentuck_textbook",
+      "blob": "9fa36b417bf3dec6e959a25828ec6e52ccc4d912",
+      "status": "verified",
+      "audit": "CheckAbstractEllentuck"
+    },
+    {
+      "path": ".lake/packages/ramsey-space-todorcevic/RamseySpace/ApproximationProjection.lean",
+      "line": 78,
+      "declaration": "RamseySpace.NeighborhoodProjection.topologicalRamseySpace",
+      "blob": "b72aea31f3189f49f94e44b54fe68c2980194d49",
+      "status": "relative",
+      "audit": "CheckCore"
+    }
+  ]
+}
