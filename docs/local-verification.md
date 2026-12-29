@@ -1550,3 +1550,20 @@ The infinite density HL theorem and finite/infinite strong-correlation
 corollaries are proved. The remaining density tasks are the last-level
 corollary and independent boring and fat-density transfers. This is
 a reduced-import replay, not an ordinary Lake build.
+
+## Density on the prescribed last level (2026-12-29)
+
+The recovered pinned Lean replay checked 2152 reachable modules with
+zero failures or blocks. CheckCore has 2616 queries, including 15 new
+direct queries in `scripts/CheckDensityLastLevelAxioms.lean`.
+The corresponding report is `docs/local-density-last-level-axioms.txt`
+(SHA-256 `2ef19cebe124134da8d59acc05e7d03fbf06e188a49d583ad385d4cdf5a08991`).
+The exact-source manifest has 1943 directly audited entries;
+337 production Lean files are reachable. The module graph, root-only
+source hygiene, order-sensitivity and 13 checker regression tests passed.
+Only ordinary Lean axioms were recorded. Full dependency-checkout
+integrity cannot run without the regular pinned Git checkouts; this is
+a recovered reduced-import replay, not an ordinary full Lake build.
+
+The last-level corollary is proved at the exact finite density-HL
+threshold. Independent boring and fat-density transfers remain.

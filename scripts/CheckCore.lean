@@ -1,3 +1,6 @@
+import BoringMilliken.StrongTerminalFrontier
+import BoringMilliken.DensityPullback
+import BoringMilliken.DensityLastLevel
 import BoringMilliken.StrongFrontierLimit
 import BoringMilliken.DensityInfiniteState
 import BoringMilliken.DensityInfinite
@@ -2939,3 +2942,19 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.Density.correlationThreshold_pos
 #print axioms BoringMilliken.Density.forest_strong_correlation_finite
 #print axioms BoringMilliken.Density.forest_strong_correlation_infinite
+
+#print axioms BoringMilliken.terminalLevels
+#print axioms BoringMilliken.terminalLevels_strict
+#print axioms BoringMilliken.exists_nodeContinuation
+#print axioms BoringMilliken.terminalTarget
+#print axioms BoringMilliken.terminalTarget_root_exists
+#print axioms BoringMilliken.terminalTarget_next_exists
+#print axioms BoringMilliken.terminalSelection
+#print axioms BoringMilliken.terminalSelection_frontier_subset
+#print axioms BoringMilliken.Density.independent_pullback_expectation
+#print axioms BoringMilliken.Density.independent_dense_pullback
+#print axioms BoringMilliken.Density.forestPullback
+#print axioms BoringMilliken.Density.mem_forestPullback
+#print axioms BoringMilliken.Density.treeWeight_cone_mixture
+#print axioms BoringMilliken.Density.forest_dense_pullback
+#print axioms BoringMilliken.Density.finite_densityHL_last_level

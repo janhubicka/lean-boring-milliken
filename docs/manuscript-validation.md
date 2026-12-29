@@ -678,3 +678,21 @@ finite-height statement now has no unverified numerical hypothesis.
 
 Remaining: the last-level density corollary and the independent boring
 and fat-density transfers.
+
+## Density validation: prescribed terminal level
+
+- `independent_pullback_expectation` and `independent_dense_pullback`
+  prove the exact mixture identity and select a supported map whose
+  pullback has at least the terminal density.
+- `treeWeight_cone_mixture` and `forest_dense_pullback` specialize the
+  identity to actual uniform-successor walks, including the case j=n.
+- `terminalSelection` and `terminalSelection_frontier_subset` realize
+  earlier frontiers inside their original strong-tree frontiers and the
+  terminal one inside the image of the specified continuation. The
+  selected levels have the required order, even when the height is one.
+- `finite_densityHL_last_level` proves the prescribed-maximum-level
+  corollary at exactly the finite theorem's budget. No density
+  assumption on the earlier levels is used.
+
+The remaining density statements are the independent boring and
+one-level-extension (fat-density) transfers.

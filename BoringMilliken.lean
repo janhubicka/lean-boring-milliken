@@ -332,3 +332,6 @@ import BoringMilliken.DensityInfiniteState
 import BoringMilliken.DensityInfinite
 import BoringMilliken.DensityBlockCorrelation
 import BoringMilliken.DensityForestCorrelation
+import BoringMilliken.StrongTerminalFrontier
+import BoringMilliken.DensityPullback
+import BoringMilliken.DensityLastLevel

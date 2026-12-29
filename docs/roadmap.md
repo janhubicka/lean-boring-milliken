@@ -615,3 +615,8 @@ by conditioning on the fixed coordinate block, with one supported
 choice and simultaneous retained readout densities. Next finish
 the last-level density corollary, then the independent boring and
 fat-density transfers.
+
+**Update (density on the last level).**
+The independent pullback law and exact terminal-frontier continuation
+give the full last-level corollary at the same quantitative bound.
+Remaining: independent boring density and the fat-density transfers.

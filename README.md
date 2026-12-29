@@ -419,8 +419,13 @@ finite and infinite strong-correlation corollaries at the manuscript's
 exact threshold and finite level count, using actual conditional
 child-cone laws.
 
-Remaining: the last-level density corollary and independent boring and
-fat-density transfers. The finite threshold selection inequality is
+The last-level density corollary is proved at the same explicit bound.
+`DensityPullback` proves the supported independent-map expectation and
+selection lemma; `StrongTerminalFrontier` realizes a moved terminal
+frontier while retaining the earlier strong prefix; `DensityLastLevel`
+proves the exact last-level statement on actual forests.
+
+Remaining: independent boring and fat-density transfers. The finite threshold selection inequality is
 checked by the geometric alternative rather than the rank-integral proof.
 
 ## Poset applications

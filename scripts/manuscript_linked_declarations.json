@@ -13494,5 +13494,110 @@
     "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
     "status": "verified",
     "marker": "cor:density-correlation: full finite and infinite strong correlation on actual forests"
+  },
+  {
+    "path": "BoringMilliken/StrongTerminalFrontier.lean",
+    "declaration": "BoringMilliken.terminalLevels",
+    "blob": "4556590933dffa27c7d59e9b9e13028a523e4f84",
+    "status": "verified",
+    "marker": "cor:density-last-level: strong prefix terminal-frontier extension"
+  },
+  {
+    "path": "BoringMilliken/StrongTerminalFrontier.lean",
+    "declaration": "BoringMilliken.terminalLevels_strict",
+    "blob": "4556590933dffa27c7d59e9b9e13028a523e4f84",
+    "status": "verified",
+    "marker": "cor:density-last-level: strong prefix terminal-frontier extension"
+  },
+  {
+    "path": "BoringMilliken/StrongTerminalFrontier.lean",
+    "declaration": "BoringMilliken.exists_nodeContinuation",
+    "blob": "4556590933dffa27c7d59e9b9e13028a523e4f84",
+    "status": "verified",
+    "marker": "cor:density-last-level: strong prefix terminal-frontier extension"
+  },
+  {
+    "path": "BoringMilliken/StrongTerminalFrontier.lean",
+    "declaration": "BoringMilliken.terminalTarget",
+    "blob": "4556590933dffa27c7d59e9b9e13028a523e4f84",
+    "status": "verified",
+    "marker": "cor:density-last-level: strong prefix terminal-frontier extension"
+  },
+  {
+    "path": "BoringMilliken/StrongTerminalFrontier.lean",
+    "declaration": "BoringMilliken.terminalTarget_root_exists",
+    "blob": "4556590933dffa27c7d59e9b9e13028a523e4f84",
+    "status": "verified",
+    "marker": "cor:density-last-level: strong prefix terminal-frontier extension"
+  },
+  {
+    "path": "BoringMilliken/StrongTerminalFrontier.lean",
+    "declaration": "BoringMilliken.terminalTarget_next_exists",
+    "blob": "4556590933dffa27c7d59e9b9e13028a523e4f84",
+    "status": "verified",
+    "marker": "cor:density-last-level: strong prefix terminal-frontier extension"
+  },
+  {
+    "path": "BoringMilliken/StrongTerminalFrontier.lean",
+    "declaration": "BoringMilliken.terminalSelection",
+    "blob": "4556590933dffa27c7d59e9b9e13028a523e4f84",
+    "status": "verified",
+    "marker": "cor:density-last-level: strong prefix terminal-frontier extension"
+  },
+  {
+    "path": "BoringMilliken/StrongTerminalFrontier.lean",
+    "declaration": "BoringMilliken.terminalSelection_frontier_subset",
+    "blob": "4556590933dffa27c7d59e9b9e13028a523e4f84",
+    "status": "verified",
+    "marker": "cor:density-last-level: strong prefix terminal-frontier extension"
+  },
+  {
+    "path": "BoringMilliken/DensityPullback.lean",
+    "declaration": "BoringMilliken.Density.independent_pullback_expectation",
+    "blob": "b9cab9227ab7a7c30821fafc5ae0c7ba64b7d8ed",
+    "status": "verified",
+    "marker": "cor:density-last-level: supported pullback law"
+  },
+  {
+    "path": "BoringMilliken/DensityPullback.lean",
+    "declaration": "BoringMilliken.Density.independent_dense_pullback",
+    "blob": "b9cab9227ab7a7c30821fafc5ae0c7ba64b7d8ed",
+    "status": "verified",
+    "marker": "cor:density-last-level: supported pullback law"
+  },
+  {
+    "path": "BoringMilliken/DensityLastLevel.lean",
+    "declaration": "BoringMilliken.Density.forestPullback",
+    "blob": "23ffaeda30d90b3ef9c8bb27ba21410b0c0b0d05",
+    "status": "verified",
+    "marker": "cor:density-last-level: exact finite bound and prescribed last level"
+  },
+  {
+    "path": "BoringMilliken/DensityLastLevel.lean",
+    "declaration": "BoringMilliken.Density.mem_forestPullback",
+    "blob": "23ffaeda30d90b3ef9c8bb27ba21410b0c0b0d05",
+    "status": "verified",
+    "marker": "cor:density-last-level: exact finite bound and prescribed last level"
+  },
+  {
+    "path": "BoringMilliken/DensityLastLevel.lean",
+    "declaration": "BoringMilliken.Density.treeWeight_cone_mixture",
+    "blob": "23ffaeda30d90b3ef9c8bb27ba21410b0c0b0d05",
+    "status": "verified",
+    "marker": "cor:density-last-level: exact finite bound and prescribed last level"
+  },
+  {
+    "path": "BoringMilliken/DensityLastLevel.lean",
+    "declaration": "BoringMilliken.Density.forest_dense_pullback",
+    "blob": "23ffaeda30d90b3ef9c8bb27ba21410b0c0b0d05",
+    "status": "verified",
+    "marker": "cor:density-last-level: exact finite bound and prescribed last level"
+  },
+  {
+    "path": "BoringMilliken/DensityLastLevel.lean",
+    "declaration": "BoringMilliken.Density.finite_densityHL_last_level",
+    "blob": "23ffaeda30d90b3ef9c8bb27ba21410b0c0b0d05",
+    "status": "verified",
+    "marker": "cor:density-last-level: exact finite bound and prescribed last level"
   }
 ]
