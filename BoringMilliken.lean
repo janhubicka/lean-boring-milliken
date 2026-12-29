@@ -212,3 +212,9 @@ import BoringMilliken.ActualStabilizationSchedule
 import BoringMilliken.ActualFusionGeometry
 import BoringMilliken.FrozenStrongFusion
 import BoringMilliken.ActualFusionBoring
+import BoringMilliken.FrozenBoundary
+import BoringMilliken.FrozenPrefix
+import BoringMilliken.FrozenPrefixStability
+import BoringMilliken.FrozenDefaultPaths
+import BoringMilliken.ActualFusionStability
+import BoringMilliken.BoringHalpernLauchli

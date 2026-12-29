@@ -5500,5 +5500,299 @@
     "blob": "b1b78c893a91ac3d86307829274c0228c9d55519",
     "status": "partial",
     "marker": "actual stabilization and fusion: boring tuple bijection, stability, frozen geometric levels and boring root map"
+  },
+  {
+    "path": "BoringMilliken/FrozenBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.boundaryGraph",
+    "blob": "ec4ef3a9518a469c71e0c4b51fb96c7c0cc8ae5a",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundary_iff_source",
+    "blob": "ec4ef3a9518a469c71e0c4b51fb96c7c0cc8ae5a",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundaryMap_graph",
+    "blob": "ec4ef3a9518a469c71e0c4b51fb96c7c0cc8ae5a",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundaryMap_heq_of_sourceLevels",
+    "blob": "ec4ef3a9518a469c71e0c4b51fb96c7c0cc8ae5a",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenBoundary.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.boring_iff_of_heq",
+    "blob": "ec4ef3a9518a469c71e0c4b51fb96c7c0cc8ae5a",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenBoundary.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusion_boundary_boring",
+    "blob": "ec4ef3a9518a469c71e0c4b51fb96c7c0cc8ae5a",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenBoundary.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusionRefinement",
+    "blob": "ec4ef3a9518a469c71e0c4b51fb96c7c0cc8ae5a",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.OrderedForest.sourceNodes",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedNodes_eq_sourceNodes",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedNodes_heq_of_sourceLevel",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedWidth_eq_of_sourceLevel",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedSublevel_heq_of_sourceLevel",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.width_eq",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.index",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.index_heq",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.originalIndex_heq",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.originalNode_heq",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.roots_eq",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTupleEquiv",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTupleEquiv_val",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTuple_ambient_heq",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTuple_boring_iff",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefix.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv_val",
+    "blob": "d37a5470f45475bc2b6f04dc120ad49dc113f48b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefixStability.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.ambientTuple_val_eq_raw",
+    "blob": "ced6030fb965578b9bd3e4afc9b8281605a04c15",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefixStability.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv_ambient_heq",
+    "blob": "ced6030fb965578b9bd3e4afc9b8281605a04c15",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefixStability.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv_colour",
+    "blob": "ced6030fb965578b9bd3e4afc9b8281605a04c15",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefixStability.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.ancestor_iff",
+    "blob": "ced6030fb965578b9bd3e4afc9b8281605a04c15",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefixStability.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.extends_iff",
+    "blob": "ced6030fb965578b9bd3e4afc9b8281605a04c15",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenPrefixStability.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.first_eq",
+    "blob": "ced6030fb965578b9bd3e4afc9b8281605a04c15",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenDefaultPaths.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.selectedDefaultTarget_eq",
+    "blob": "5eb7b074dfe82a2f059bced799feb7cc3aa2eb8b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenDefaultPaths.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.selectedDefaultPath_eq",
+    "blob": "5eb7b074dfe82a2f059bced799feb7cc3aa2eb8b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenDefaultPaths.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.defaultPath_eq",
+    "blob": "5eb7b074dfe82a2f059bced799feb7cc3aa2eb8b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/FrozenDefaultPaths.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.PrefixAgreement.firstDefault_iff",
+    "blob": "5eb7b074dfe82a2f059bced799feb7cc3aa2eb8b",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionStability.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusion_prefixAgreement",
+    "blob": "4c02620349918f752efd5e39af91976e7dcb95fe",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionStability.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusion_stable",
+    "blob": "4c02620349918f752efd5e39af91976e7dcb95fe",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionStability.lean",
+    "declaration": "BoringMilliken.StabilizationState.actualFusion_selectedDefaultStable",
+    "blob": "4c02620349918f752efd5e39af91976e7dcb95fe",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/ActualFusionStability.lean",
+    "declaration": "BoringMilliken.productDefaultStabilization_of_vectorStrong",
+    "blob": "4c02620349918f752efd5e39af91976e7dcb95fe",
+    "status": "partial",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/BoringHalpernLauchli.lean",
+    "declaration": "BoringMilliken.productSomewhereDense_positive",
+    "blob": "8e046e6166cf500b65af4b0a0dc5d2d56a3959c5",
+    "status": "relative",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/BoringHalpernLauchli.lean",
+    "declaration": "BoringMilliken.productDense_positive",
+    "blob": "8e046e6166cf500b65af4b0a0dc5d2d56a3959c5",
+    "status": "relative",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
+  },
+  {
+    "path": "BoringMilliken/BoringHalpernLauchli.lean",
+    "declaration": "BoringMilliken.productStrong_positive",
+    "blob": "8e046e6166cf500b65af4b0a0dc5d2d56a3959c5",
+    "status": "relative",
+    "marker": "actual boring fusion, stability of the limit, and unconditional non-density Halpern–Läuchli induction"
   }
 ]

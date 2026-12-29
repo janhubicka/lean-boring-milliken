@@ -245,7 +245,11 @@ See `docs/local-verification.md` for the precise boundary.
   hereditary, locally refinable requirements at each stage, assuming fusion
   completeness. Upstream `Finitization.fusionComplete_of_isMetricallyClosed`
   supplies that assumption from finitization and closedness without using A.4.
-  The tree-specific local refinement and stabilization claim remain open.
+  The concrete ordered-forest stabilization is now proved separately in
+  `ActualFusionStability` using the lower-dimensional vector strong theorem.
+* `BoringHalpernLauchli`: the uniform finite-colour dimension induction
+  closes the SD, DS and SS statements in all positive finite dimensions
+  in the actual ordered-forest interface, with no stabilization assumption.
 * `Examples`: the at-most-one-right system is ordered-safe but not independent.
 * `MonotoneSafety`: the manuscript's monotone-label construction is ordered-safe
   for any finite level with a transitive relation refining its order and any
@@ -257,8 +261,11 @@ See `docs/local-verification.md` for the precise boundary.
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 
-Current work prioritizes boring Halpern–Läuchli and the Ellentuck application;
-the density argument is deferred while the manuscript is being developed.
+Boring Halpern–Läuchli is proved in the ordered-forest interface; current
+work prioritizes the manuscript correspondence audit and the concrete
+Ellentuck/Milliken application. The density argument is deferred while the
+manuscript is being developed. Local verification uses a reduced-import
+replay; a full standard Lake build remains outstanding.
 The approximation-system projection theorem is checked upstream and imported
 directly. The concrete neighbourhood lift for full boring schemes, the full
 infinite strong-subtree system, and induced cone systems are not yet formalized.

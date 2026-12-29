@@ -1057,3 +1057,26 @@ using the two frozen adjacent levels; then the induced system and its
 boring tuples, default paths, and stability must be compared with the
 appropriate stages. The final concrete boring HL and Ellentuck theorem
 applications are not yet checked. No density formalization was added.
+
+### Closed boring Halpern–Läuchli dimension induction
+
+The local recovered Lean 4.35.0-rc3 build of
+`SelectedForestInduction` succeeded (1121 checked dependencies, five
+additional modules). The six new modules `FrozenBoundary`,
+`FrozenPrefix`, `FrozenPrefixStability`, `FrozenDefaultPaths`,
+`ActualFusionStability` and `BoringHalpernLauchli` all compiled locally.
+Frozen adjacent levels determine the actual joint boundary maps. On
+a common prefix the canonical tuple equivalence preserves and reflects
+boringness, colour, extension and the selected first-root default
+condition, so stability transfers from the processed endpoint level to
+the actual fusion. The uniform induction over every finite colour type
+then discharges the lower-dimensional vector strong theorem and proves
+SD, DS and SS in every positive finite dimension.
+
+All 42 new direct transitive axiom audits pass the standard whitelist
+(`propext`, `Classical.choice`, `Quot.sound`); see
+`local-boring-hl-axioms.txt`. All 828 linked declarations have matching
+exact blobs and unique audit commands. The 220-module production graph,
+root-only source hygiene, 13 checker tests and order-sensitivity regression
+pass. This is a reduced-import local replay, not a standard Lake build
+or a fresh complete replay. No density formalization was added.

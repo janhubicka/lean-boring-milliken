@@ -91,3 +91,22 @@ contained in every stage. Its jointly boring root tuple is checked
 in `ActualFusionBoring`. The joint boundary maps and the final
 stability transfer to the limit remain partial; the last sentence of
 the fusion proof is not marked fully verified.
+
+### Boring Halpern–Läuchli in positive finite dimension
+
+The previous partial stabilization and dimension-induction marks are
+superseded. `FrozenBoundary` constructs the actual jointly boring
+fusion refinement. `FrozenPrefix`, `FrozenPrefixStability` and
+`FrozenDefaultPaths` prove the finite-prefix identification of all
+boring tuples, their colour, extension relation and actual selected
+default paths. `ActualFusionStability` proves stability in the limit
+and derives the stabilization hypothesis from the vector strong theorem.
+`BoringHalpernLauchli` closes the dimension induction uniformly over
+finite colour types; its three positive-dimensional theorems implement
+SD, DS and SS, including the conclusion of `thm:boring-hl`, in the
+ordered-forest product interface. No extra stabilization hypothesis
+is needed. The manuscript's exact hypotheses and the standard full
+Lake build still need an audit, so the marks distinguish the verified
+interface from a fully audited manuscript match. This does not yet
+prove the concrete topological Ramsey space of full extension schemes,
+or the resulting Milliken theorem.

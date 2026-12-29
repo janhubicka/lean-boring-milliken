@@ -355,3 +355,21 @@ the fusion root tuple. Next verify joint boringness of the boundary
 maps using the corresponding two frozen levels; transfer the inherited
 safety, all boring tuples and stability to the limit. The earlier
 obligation of constructing the geometric fusion itself is closed.
+
+**Update: boring Halpern–Läuchli is proved.** The joint boundary maps
+of the geometric fusion are boring by locality on two adjacent frozen
+levels. The common-prefix identification of boring tuples and actual
+default paths transfers stability to the fusion. The dimension induction
+now quantifies uniformly over all finite colour types, permitting the
+vector colourings used in stabilization. `BoringHalpernLauchli` proves
+`productSomewhereDense_positive`, `productDense_positive` and
+`productStrong_positive` in the concrete ordered-forest product
+interface without a separate stabilization assumption.
+
+Next audit the correspondence of the manuscript's hypotheses with
+this interface, and formalize the full extension schemes, their
+subscheme order, the concrete A.1–A.4 and closedness proofs (using
+the proved HL input for A.4), and the cone and neighbourhood
+projection identifications. Reuse the checked abstract Ellentuck and
+projection results upstream for the concrete Milliken conclusion.
+The full standard Lake replay remains outstanding. Density is deferred.

@@ -1,3 +1,9 @@
+import BoringMilliken.FrozenBoundary
+import BoringMilliken.FrozenPrefix
+import BoringMilliken.FrozenPrefixStability
+import BoringMilliken.FrozenDefaultPaths
+import BoringMilliken.ActualFusionStability
+import BoringMilliken.BoringHalpernLauchli
 import BoringMilliken.RefinementTupleComposition
 import BoringMilliken.RefinementStabilityComposition
 import BoringMilliken.ActualStabilization
@@ -1651,3 +1657,46 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.StabilizationState.actualFusionLevels
 #print axioms BoringMilliken.StabilizationState.actualFusion_rootProduct_eq
 #print axioms BoringMilliken.StabilizationState.actualFusion_root_boring
+
+#print axioms BoringMilliken.OrderedForest.boundaryGraph
+#print axioms BoringMilliken.OrderedForest.strongBoundary_iff_source
+#print axioms BoringMilliken.OrderedForest.strongBoundaryMap_graph
+#print axioms BoringMilliken.OrderedForest.strongBoundaryMap_heq_of_sourceLevels
+#print axioms BoringMilliken.OrderedForest.EndpointMap.boring_iff_of_heq
+#print axioms BoringMilliken.StabilizationState.actualFusion_boundary_boring
+#print axioms BoringMilliken.StabilizationState.actualFusionRefinement
+#print axioms BoringMilliken.OrderedForest.sourceNodes
+#print axioms BoringMilliken.OrderedForest.selectedNodes_eq_sourceNodes
+#print axioms BoringMilliken.OrderedForest.selectedNodes_heq_of_sourceLevel
+#print axioms BoringMilliken.OrderedForest.selectedWidth_eq_of_sourceLevel
+#print axioms BoringMilliken.OrderedForest.selectedSublevel_heq_of_sourceLevel
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.width_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.index
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.index_heq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.originalIndex_heq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.originalNode_heq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.roots_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTupleEquiv
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTupleEquiv_val
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTuple_ambient_heq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTuple_boring_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv_val
+#print axioms BoringMilliken.StabilizationState.Refinement.ambientTuple_val_eq_raw
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv_ambient_heq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv_colour
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.ancestor_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.extends_iff
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.first_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.selectedDefaultTarget_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.selectedDefaultPath_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.defaultPath_eq
+#print axioms BoringMilliken.StabilizationState.Refinement.PrefixAgreement.firstDefault_iff
+#print axioms BoringMilliken.StabilizationState.actualFusion_prefixAgreement
+#print axioms BoringMilliken.StabilizationState.actualFusion_stable
+#print axioms BoringMilliken.StabilizationState.actualFusion_selectedDefaultStable
+#print axioms BoringMilliken.productDefaultStabilization_of_vectorStrong
+#print axioms BoringMilliken.productSomewhereDense_positive
+#print axioms BoringMilliken.productDense_positive
+#print axioms BoringMilliken.productStrong_positive

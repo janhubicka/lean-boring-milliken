@@ -1,0 +1,102 @@
+'BoringMilliken.OrderedForest.boundaryGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongBoundary_iff_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongBoundaryMap_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongBoundaryMap_heq_of_sourceLevels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.EndpointMap.boring_iff_of_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.actualFusion_boundary_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualFusionRefinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.sourceNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedNodes_eq_sourceNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedNodes_heq_of_sourceLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedWidth_eq_of_sourceLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedSublevel_heq_of_sourceLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.width_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.index_heq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.originalIndex_heq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.originalNode_heq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.roots_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTupleEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTupleEquiv_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTuple_ambient_heq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.rawTuple_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.ambientTuple_val_eq_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv_ambient_heq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.tupleEquiv_colour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.ancestor_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.extends_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.first_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.selectedDefaultTarget_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.selectedDefaultPath_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.defaultPath_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.PrefixAgreement.firstDefault_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualFusion_prefixAgreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.actualFusion_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.actualFusion_selectedDefaultStable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.productDefaultStabilization_of_vectorStrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productSomewhereDense_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productDense_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.productStrong_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
