@@ -10652,5 +10652,299 @@
     "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
     "status": "verified",
     "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.asWord",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.asWord_length",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.asWord_append",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.asWord_cast",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.asWord_injective_with_tree",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.vectorMap_level",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_zero_word",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_append_word",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_mem",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_append_above",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_surjective",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_injective",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_iff",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_initialPart_iff",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage_range_iff",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_endpoints_mem",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.finiteOrderEmbedding",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_word_eq_of_sourceLevel_eq",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_word_eq_of_projection_eq",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_word_eq_of_initialPart_eq",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage_endpoints",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.word_eq_of_maps",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_eq_of_projection_eq",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_eq_of_initialPart_eq",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_range_iff",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_range_mono",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.node_endpoints_cover",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeProjection.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_range_subset_iff",
+    "blob": "f35779e3568ffd24a8409b6d5c98f324a813f84f",
+    "status": "verified",
+    "marker": "lem:poset-embedding: exact strong-product projection and range"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteWords",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme.fullExtension",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme.embedding",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_word",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_eq_of_carrier_eq",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_range_iff",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_range_subset",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.intrinsicFinite_embedding",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.strongProduct_embedding",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.finiteWordsFintype",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "verified",
+    "marker": "lem:poset-embedding: finite and infinite strong product embeddings"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.bigRamsey_of_schemeCover",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "relative",
+    "marker": "thm:poset-brd: transfer conditional only on geometric envelope cover"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.HasGeometricEnvelopeCover",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: exact remaining geometric obligation"
+  },
+  {
+    "path": "BoringMilliken/PosetFiniteEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.bigRamsey_of_geometricCover",
+    "blob": "c6f0e6abcaa4b78cdbd8b5dca1d6a41e6c891745",
+    "status": "relative",
+    "marker": "thm:poset-brd: transfer conditional only on geometric envelope cover"
   }
 ]

@@ -293,3 +293,5 @@ import BoringMilliken.PosetWordEmbedding
 import BoringMilliken.PosetBinaryPaths
 import BoringMilliken.PosetBinaryScheme
 import BoringMilliken.PosetSchemeEmbedding
+import BoringMilliken.PosetSchemeProjection
+import BoringMilliken.PosetFiniteEmbedding

@@ -559,9 +559,13 @@ column marks, abstract finite-envelope colour transfer, and dense
 coding block cover are now checked. The actual regular two-tree model
 satisfying `BinaryForestModel` is constructed, and each concrete full
 scheme induces an order embedding including unequal-length words.
-Next identify the scheme word map with the actual projection carrier
-and finite-prefix maps, prove induced-system correspondence, realize
-the marked envelopes geometrically and instantiate `bigRamsey_of_envelopes`.
+The actual projection and finite-prefix maps are now identified,
+including independence of full completions and exact range containment.
+The infinite and intrinsic finite poset order embeddings are proved.
+`bigRamsey_of_geometricCover` provides the full relative lifting and
+colour-vector transfer conditional only on `HasGeometricEnvelopeCover`.
+Next realize the marked envelopes geometrically to discharge that
+hypothesis at height `1+k+4^k`, and prove induced-system correspondence.
 For coding trees, construct the lifted schemes on the original forest,
 prove their composition/factorization through the compressed levels,
 and apply the existing extension-scheme Milliken theorem.

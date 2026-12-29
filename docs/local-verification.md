@@ -1388,3 +1388,25 @@ hypothesis. Unequal-length words are included. Explicit correspondence
 with the selected strong-product projection, its finite versions and
 induced systems, the envelope cover, coding-scheme assembly and the
 final application theorems remain open.
+
+## Poset application, exact projections and finite transfer (2026-12-29)
+
+Two additional exported project modules compile in the recovered
+pinned-source local environment. Aggregate replay checked 2085 modules
+(zero failed or blocked); CheckCore contains 2237 axiom queries and the
+42 new declarations are also audited directly in
+`docs/local-poset-projection-axioms.txt`. Axiom report checks, exact source
+linkage for 1564 declarations, project source hygiene for 297 Lean files,
+module graph, order-sensitivity and the 13 checker tests all pass.
+Complete report SHA256:
+`f3aa579ef6cc763864fbf5bf47cfe353dfdcee3c0e2b3f4b741e7e6813dfbaf0`.
+
+This remains a recovered reduced-import replay, not an ordinary full
+Lake build. The actual projection and finite-prefix representations are
+now identified, including independence from ambient completions and
+exact containment of ternary-word ranges. Arbitrary boring strong
+products and intrinsic finite boring products induce order embeddings.
+The final big Ramsey transfer uses the existing scheme Milliken theorem
+and relative finite realization; its only remaining application-specific
+hypothesis is the intrinsic bounded geometric envelope cover. Induced
+system correspondence and the coding-tree theorem remain open.

@@ -506,9 +506,15 @@ further elaboration work. No new mathematical error was identified.
   the actual full extension scheme into an order embedding of the
   entire ternary-word poset, with no supplied-model hypothesis.
   `image_prec_iff` also handles unequal word lengths.
-  The explicit identification with the projection carrier, the finite
-  version, and induced-system correspondence remain pending; hence
-  `lem:poset-embedding` retains a partial marker.
+  `PosetWords.BinaryScheme.nodeImage_iff` identifies the map exactly
+  with the selected source levels, with unique preimage;
+  `image_eq_of_initialPart_eq` proves that its finite restriction is
+  independent of completions. `PosetWords.strongProduct_embedding`
+  and `PosetWords.intrinsicFinite_embedding` prove the infinite and
+  finite forms of `lem:poset-embedding`. The word-range containment
+  equivalence is checked by `image_range_subset_iff`. The stronger
+  induced-system correspondence in the preceding paragraph still
+  needs the compressed scheme transport and composition argument.
 - `PosetWords.Envelope` proves precisely the marked-level bound
   `1+k+4^k` and that each skipped column repeats a strictly earlier
   marked column, including the absent-letter symbol. Geometric realization
@@ -516,9 +522,12 @@ further elaboration work. No new mathematical error was identified.
 - `bigRamsey_of_envelopes` proves the abstract
   reduction in `thm:poset-brd`, including range factoring, composition,
   finiteness of the set of genuine embedding patterns, and the palette
-  bound `|V|^|A|`. The hypotheses are the envelope Ramsey statement and
-  geometric cover, not the desired BRD conclusion. One may index the
-  colour vector directly by embeddings, avoiding the extra symbol.
+  bound `|V|^|A|`. `PosetWords.bigRamsey_of_geometricCover` now
+  instantiates the checked scheme Milliken theorem and relative finite
+  lifting, so the sole remaining application-specific hypothesis is
+  `HasGeometricEnvelopeCover`: realization of the bounded intrinsic
+  finite envelope inside the containing strong product. One may index
+  the colour vector directly by embeddings, avoiding the extra symbol.
 - `PosetWords.DenseCoding.block_cover` proves the initial
   block-cover construction in `thm:poset-coding` with strictly
   increasing boundaries. Boring scheme transport and the factorization

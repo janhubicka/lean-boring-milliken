@@ -1,0 +1,66 @@
+'BoringMilliken.PosetWords.BinaryNode.asWord' does not depend on any axioms
+'BoringMilliken.PosetWords.BinaryNode.asWord_length' depends on axioms: [propext]
+'BoringMilliken.PosetWords.BinaryNode.asWord_append' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.asWord_cast' does not depend on any axioms
+'BoringMilliken.PosetWords.BinaryNode.asWord_injective_with_tree' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.vectorMap_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_zero_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_append_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_append_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_initialPart_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage_range_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_endpoints_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.finiteOrderEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_word_eq_of_sourceLevel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_word_eq_of_projection_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_word_eq_of_initialPart_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.word_eq_of_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_eq_of_projection_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_eq_of_initialPart_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_range_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_range_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.node_endpoints_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_range_subset_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.FiniteWords' does not depend on any axioms
+'BoringMilliken.PosetWords.FiniteBinaryScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.FiniteBinaryScheme.fullExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.FiniteBinaryScheme.embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_eq_of_carrier_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_range_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_range_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.intrinsicFinite_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.strongProduct_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.finiteWordsFintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.bigRamsey_of_schemeCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.HasGeometricEnvelopeCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.bigRamsey_of_geometricCover' depends on axioms: [propext, Classical.choice, Quot.sound]

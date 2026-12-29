@@ -1,3 +1,5 @@
+import BoringMilliken.PosetSchemeProjection
+import BoringMilliken.PosetFiniteEmbedding
 import BoringMilliken.RegularWordTree
 import BoringMilliken.PosetBinaryModel
 import BoringMilliken.PosetWordEmbedding
@@ -2478,3 +2480,47 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.PosetWords.BinaryScheme.boringWordMap
 #print axioms BoringMilliken.PosetWords.BinaryScheme.orderEmbedding
 #print axioms BoringMilliken.PosetWords.BinaryScheme.image_prec_iff
+
+-- Poset projection and finite envelope transfer
+#print axioms BoringMilliken.PosetWords.BinaryNode.asWord
+#print axioms BoringMilliken.PosetWords.BinaryNode.asWord_length
+#print axioms BoringMilliken.PosetWords.BinaryNode.asWord_append
+#print axioms BoringMilliken.PosetWords.BinaryNode.asWord_cast
+#print axioms BoringMilliken.PosetWords.BinaryNode.asWord_injective_with_tree
+#print axioms BoringMilliken.PosetWords.BinaryScheme.vectorMap_level
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_zero_word
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_append_word
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_mem
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_append_above
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_surjective
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_injective
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_initialPart_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage_range_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_endpoints_mem
+#print axioms BoringMilliken.PosetWords.BinaryScheme.finiteOrderEmbedding
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_word_eq_of_sourceLevel_eq
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_word_eq_of_projection_eq
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_word_eq_of_initialPart_eq
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage_endpoints
+#print axioms BoringMilliken.PosetWords.BinaryScheme.word_eq_of_maps
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_eq_of_projection_eq
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_eq_of_initialPart_eq
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_range_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_range_mono
+#print axioms BoringMilliken.PosetWords.BinaryScheme.node_endpoints_cover
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_range_subset_iff
+#print axioms BoringMilliken.PosetWords.FiniteWords
+#print axioms BoringMilliken.PosetWords.FiniteBinaryScheme
+#print axioms BoringMilliken.PosetWords.FiniteBinaryScheme.fullExtension
+#print axioms BoringMilliken.PosetWords.FiniteBinaryScheme.embedding
+#print axioms BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_word
+#print axioms BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_eq_of_carrier_eq
+#print axioms BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_range_iff
+#print axioms BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_range_subset
+#print axioms BoringMilliken.PosetWords.intrinsicFinite_embedding
+#print axioms BoringMilliken.PosetWords.strongProduct_embedding
+#print axioms BoringMilliken.PosetWords.finiteWordsFintype
+#print axioms BoringMilliken.PosetWords.bigRamsey_of_schemeCover
+#print axioms BoringMilliken.PosetWords.HasGeometricEnvelopeCover
+#print axioms BoringMilliken.PosetWords.bigRamsey_of_geometricCover

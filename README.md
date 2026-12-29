@@ -408,8 +408,13 @@ binary model. `PosetBinaryScheme` and `PosetSchemeEmbedding` construct
 the order embedding associated with every full extension scheme
 (including unequal-length words); `PosetWordEmbedding` factors out the
 global comparison criterion.
-`PosetEnvelope`, `PosetCodingBlocks`, and `PosetRamseyTransfer` check
-bounded column marks, dense coding block cover and abstract finite-envelope
-big Ramsey degree transfer. The explicit identification with the
-projected strong subtree, finite-prefix and induced-system transport,
-geometric envelope cover and coding-scheme assembly remain to be completed.
+`PosetSchemeProjection` identifies the recursive binary word map exactly
+with the selected strong subtree (also for finite initial parts), proves
+independence from off-carrier completions, and equates word-range
+containment with strong-product containment. `PosetFiniteEmbedding`
+gives the order embeddings for arbitrary boring strong products and
+intrinsic finite boring products, and checks the final big Ramsey degree
+transfer conditional only on `HasGeometricEnvelopeCover`.
+`PosetEnvelope` checks the bounded column marks; their geometric
+realization is that remaining hypothesis. The induced-system
+correspondence and the dense coding-scheme assembly remain open.
