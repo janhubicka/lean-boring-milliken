@@ -11590,5 +11590,698 @@
     "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
     "status": "verified",
     "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.compressedOrdered",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.compressedBoring",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.CompressedScheme",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.retained",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.split",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.split_bounds",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.split_strict",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.source",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.before",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preMap",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.blockMap",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.lift",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_levels",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_source",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.blockMap_image",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.source_eq_of_prefix",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.before_heq_of_prefix",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingLift.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preMap_heq_of_prefix",
+    "blob": "2920c33311cb79614d1e2f4e4aa4b708df1ab2aa",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.inputAt",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_at_block",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.inputAt_heq_of_prefix",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_at_absolute",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.inputAt_absolute_heq",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.prePrefix",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_block",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_last",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_levels",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_prefix",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_block_eq",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_prefix_eq",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_image_eq",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_node_suffix",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPrefix.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_image_suffix",
+    "blob": "ec8667ff479c0d728f830599948b1696d6b34eb6",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.CodingTree",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.defaultWords",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.update",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.update_self",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.update_other",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.nextWord",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.nextWord_length",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.nextWord_eq_of_prefix",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.coding_iff_nextWord",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.stages",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.stages_step",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.stages_stable_step",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.stages_stable",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.selectedWords",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.selectedWords_next",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.codingLift",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.codingLift_coding",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingSelection.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.selectedWords_unique",
+    "blob": "bbb56e409deac1b6b34c8d2bed10c9e51b74cab4",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingCoherence.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.before_heq_of_local",
+    "blob": "6a82b74c22c0feee6c5a8775437169784a18045f",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingCoherence.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.source_eq_of_local",
+    "blob": "6a82b74c22c0feee6c5a8775437169784a18045f",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingCoherence.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preMap_heq_of_local",
+    "blob": "6a82b74c22c0feee6c5a8775437169784a18045f",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingCoherence.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_block_eq_of_local",
+    "blob": "6a82b74c22c0feee6c5a8775437169784a18045f",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingCoherence.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_prefix_of_local",
+    "blob": "6a82b74c22c0feee6c5a8775437169784a18045f",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingCoherence.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.nextWord_eq_of_local",
+    "blob": "6a82b74c22c0feee6c5a8775437169784a18045f",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingCoherence.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.selectedWords_prefix",
+    "blob": "6a82b74c22c0feee6c5a8775437169784a18045f",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingCoherence.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.codingLift_prefix",
+    "blob": "6a82b74c22c0feee6c5a8775437169784a18045f",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/SchemeIntervalAssembly.lean",
+    "declaration": "BoringMilliken.OrderedForest.castLevel_val",
+    "blob": "697a31bd0dea5c9eec7cb843578f122120294692",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/SchemeIntervalAssembly.lean",
+    "declaration": "BoringMilliken.OrderedForest.index_val_of_heq",
+    "blob": "697a31bd0dea5c9eec7cb843578f122120294692",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/SchemeIntervalAssembly.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.intervalScheme",
+    "blob": "697a31bd0dea5c9eec7cb843578f122120294692",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/SchemeIntervalAssembly.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.intervalScheme_levels",
+    "blob": "697a31bd0dea5c9eec7cb843578f122120294692",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/SchemeIntervalAssembly.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.intervalScheme_source",
+    "blob": "697a31bd0dea5c9eec7cb843578f122120294692",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/SchemeIntervalAssembly.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.intervalScheme_refines",
+    "blob": "697a31bd0dea5c9eec7cb843578f122120294692",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/SchemeIntervalAssembly.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.IntervalComposition.intervalMap_val",
+    "blob": "697a31bd0dea5c9eec7cb843578f122120294692",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingIntervals.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.splitChoice",
+    "blob": "c58d1b9ca8a7423014dfa4ee3fa9749c9045ba84",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingIntervals.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.splitChoice_val",
+    "blob": "c58d1b9ca8a7423014dfa4ee3fa9749c9045ba84",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingIntervals.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.sampleChoice",
+    "blob": "c58d1b9ca8a7423014dfa4ee3fa9749c9045ba84",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingIntervals.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.sampleChoice_image",
+    "blob": "c58d1b9ca8a7423014dfa4ee3fa9749c9045ba84",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingIntervals.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_block_val",
+    "blob": "c58d1b9ca8a7423014dfa4ee3fa9749c9045ba84",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingIntervals.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.before_succ_val",
+    "blob": "c58d1b9ca8a7423014dfa4ee3fa9749c9045ba84",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingIntervals.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.runInterval_val",
+    "blob": "c58d1b9ca8a7423014dfa4ee3fa9749c9045ba84",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingIntervals.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalMap_val",
+    "blob": "c58d1b9ca8a7423014dfa4ee3fa9749c9045ba84",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingFactor.lean",
+    "declaration": "BoringMilliken.OrderedForest.ExtensionBlock.ext_image_val",
+    "blob": "3a4147c80c19c0056ddebbd8bf42e59e50872bdc",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingFactor.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalCompressed",
+    "blob": "3a4147c80c19c0056ddebbd8bf42e59e50872bdc",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingFactor.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalWords",
+    "blob": "3a4147c80c19c0056ddebbd8bf42e59e50872bdc",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingFactor.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalWords_source",
+    "blob": "3a4147c80c19c0056ddebbd8bf42e59e50872bdc",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingFactor.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalWords_before_val",
+    "blob": "3a4147c80c19c0056ddebbd8bf42e59e50872bdc",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingFactor.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalWords_block_val",
+    "blob": "3a4147c80c19c0056ddebbd8bf42e59e50872bdc",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingFactor.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.BlockWords.exists_relativeLift",
+    "blob": "3a4147c80c19c0056ddebbd8bf42e59e50872bdc",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme.carrier_subset_of_embedding_range",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.FiniteBinaryScheme.exists_relative_with_embedding",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.embedding_approx_word",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.asCodingTree",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.CodingEmbedding",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.finiteCodingLift",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.selection_prefix_unique",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.finiteCodingLift_factor",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.codingTreeRamsey",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.FiniteCodingTree",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.FiniteCodingTree.extend",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.FiniteCodingTree.extend_agrees",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.finiteCodingTreeRamsey",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.universalSource",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.universalSource_agrees",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingRamsey.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.codingNodes_universal",
+    "blob": "7bdc2c09df8756e90be4558f2e116f2eb4bd9d04",
+    "status": "verified",
+    "marker": "thm:poset-coding: recursive lift, finite-prefix coherence, interval factorization and Ramsey theorem"
   }
 ]

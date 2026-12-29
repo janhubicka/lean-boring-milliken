@@ -566,9 +566,8 @@ The marked envelopes are realized by the checked general scheme
 compression operation at height `1+k+4^k`. The finite big Ramsey
 degree theorem for countably infinite universal partial orders follows
 without any geometric cover hypothesis. Next prove the stronger
-induced-system correspondence. For coding trees, the exact full-map
-equivalence on retained levels, coding-node selection, common suffix
-maps and the compressed basic choice are checked. Assemble the lifted
-schemes recursively, prove global factorization using the checked block
-identity and interval composition, and apply the existing
-extension-scheme Milliken theorem.
+induced-system correspondence. The coding-tree Ramsey theorem
+and its concluding universality claim are now proved: exact full-map
+transport, common suffix and padding maps, unique recursive lift,
+finite-prefix coherence, and the exact relative factorization are all
+checked. The concrete density drift and cone induction remain open.

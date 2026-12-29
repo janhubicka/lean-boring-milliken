@@ -1454,3 +1454,26 @@ endpoint indices; the coding block maps and their compressed basic
 composition are proved. The recursive lifted scheme, its global
 factorization, the coding-tree Ramsey theorem, and the stronger
 induced-system correspondence remain pending.
+
+
+## Poset coding-tree Ramsey theorem (2026-12-29)
+
+The recovered pinned Lean environment compiled 2100 modules with zero
+failures or blocks. CheckCore has 2428 queries, including 99 new direct
+queries in `scripts/CheckPosetCodingRamseyAxioms.lean`. The latter
+report is `docs/local-poset-coding-ramsey-axioms.txt` (SHA-256
+`3d7143d0f15739c691de31920730774a1920ae179eaf1e698737b235016dd5b0`).
+The exact-source manifest has 1755 directly audited entries and 312
+project Lean modules. Only ordinary Lean axioms are recorded.
+The source-integrity, module-graph, order-sensitivity and report-checker
+regressions are checked locally.
+
+This is still a recovered reduced-import replay, not an ordinary full
+Lake build. The coding-tree Ramsey theorem is unconditional in the
+concrete ordered binary forest, for colors of maps induced by finite
+boring strong products, not their scheme presentations. The proof
+includes the recursive unique lift, finite-prefix coherence, interval
+regrouping, relative projection from range containment, exact
+factorization, and universality of dense coding nodes. Full
+identification of the transported boring extension systems and the
+concrete density induction are separately pending.

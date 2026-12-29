@@ -1,0 +1,209 @@
+'BoringMilliken.PosetWords.DenseCoding.compressedOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.compressedBoring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.CompressedScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.split_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.split_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.blockMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.blockMap_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.source_eq_of_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.before_heq_of_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preMap_heq_of_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.inputAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_at_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.inputAt_heq_of_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_at_absolute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.inputAt_absolute_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.prePrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_block_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_prefix_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_image_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_node_suffix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_image_suffix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.CodingTree' does not depend on any axioms
+'BoringMilliken.PosetWords.DenseCoding.defaultWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.update_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.update_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.nextWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.nextWord_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.nextWord_eq_of_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.coding_iff_nextWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.stages_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.stages_stable_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.stages_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.selectedWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.selectedWords_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.codingLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.codingLift_coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.selectedWords_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.before_heq_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.source_eq_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preMap_heq_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_block_eq_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.preScheme_prefix_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.nextWord_eq_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.selectedWords_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.codingLift_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.castLevel_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.index_val_of_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.intervalScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.intervalScheme_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.intervalScheme_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.intervalScheme_refines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.IntervalComposition.intervalMap_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.splitChoice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.splitChoice_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.sampleChoice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.sampleChoice_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.lift_block_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.before_succ_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.runInterval_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalMap_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.ExtensionBlock.ext_image_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalCompressed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalWords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalWords_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalWords_before_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.intervalWords_block_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.BlockWords.exists_relativeLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.FiniteBinaryScheme.carrier_subset_of_embedding_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.FiniteBinaryScheme.exists_relative_with_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.embedding_approx_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.asCodingTree' does not depend on any axioms
+'BoringMilliken.PosetWords.DenseCoding.CodingEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.finiteCodingLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.selection_prefix_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.finiteCodingLift_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.codingTreeRamsey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.FiniteCodingTree' does not depend on any axioms
+'BoringMilliken.PosetWords.DenseCoding.FiniteCodingTree.extend' depends on axioms: [propext]
+'BoringMilliken.PosetWords.DenseCoding.FiniteCodingTree.extend_agrees' depends on axioms: [propext]
+'BoringMilliken.PosetWords.DenseCoding.finiteCodingTreeRamsey' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.universalSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.universalSource_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.codingNodes_universal' depends on axioms: [propext, Classical.choice, Quot.sound]

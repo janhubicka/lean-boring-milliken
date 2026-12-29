@@ -421,12 +421,20 @@ marks by compressing the actual containing scheme, including the
 common height `1+k+4^k`. `PosetWords.bigRamsey_universal` proves finite
 big Ramsey degrees of every countably infinite universal partial order,
 with no geometric envelope hypothesis. The stronger induced-system
-correspondence and the full dense coding-tree Ramsey theorem remain open.
+correspondence between the transported boring systems remains a separate open formalization task.
 `GapPathSampling` and `CompressedMapTransport` prove the exact equivalence
 of full boring maps on arbitrary retained levels and their original
 endpoints, including transport back to a compressed basic choice.
 `PosetCodingPadding` implements the maps reaching the chosen coding node
 and padding after its split, and verifies the exact compressed basic
 choice obtained by composing them with a completed boring split.
-The recursive lifted scheme and its global factorization remain to be
-assembled.
+`PosetCodingLift`, `PosetCodingPrefix`, `PosetCodingSelection`, and
+`PosetCodingCoherence` prove the recursive unique coding lift and its
+finite-prefix independence. `SchemeIntervalAssembly` is reusable interval
+composition with arbitrary first retained index;
+`PosetCodingIntervals` and `PosetCodingFactor` prove exact full-map
+regrouping and relative lift factorization. `PosetCodingRamsey` proves
+`DenseCoding.finiteCodingTreeRamsey` for actual finite coding-preserving
+word embeddings colored as maps, and `DenseCoding.codingNodes_universal`
+for every countably infinite partial order. No assumed coding-lift,
+coverage or factorization hypothesis remains.

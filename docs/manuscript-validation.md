@@ -542,9 +542,26 @@ further elaboration work. No new mathematical error was identified.
   their exact endpoint words. `exists_compressedBasicChoice` proves
   that composing those maps with a full boring split gives a genuine
   compressed basic choice with the required endpoint equality.
-  Recursive scheme assembly, the global factorization and the final
-  Ramsey application still require proof.
+- `DenseCoding.BlockWords.lift_image_suffix`,
+  `DenseCoding.selectedWords_unique` and `DenseCoding.codingLift_prefix`
+  prove the temporary prefix construction, unique choice of coding
+  words and independence of finite extensions.
+- `FullScheme.intervalScheme_refines`,
+  `DenseCoding.BlockWords.intervalMap_val` and
+  `DenseCoding.BlockWords.exists_relativeLift` justify the exact
+  regrouping of omitted maps, on every source node.
+- `FiniteBinaryScheme.exists_relative_with_embedding` turns containment
+  of finite poset word ranges into a relative scheme realizing the same
+  word map. `DenseCoding.finiteCodingLift_factor` and
+  `DenseCoding.finiteCodingTreeRamsey` prove the full coding-tree theorem,
+  coloring the actual maps, not their presentations. The finite source
+  coding tree is extended arbitrarily past its height; prefix coherence
+  proves that the choice is immaterial.
+- `DenseCoding.codingNodes_universal` proves the concluding claim
+  that dense coding nodes contain every countably infinite partial order.
 
-The poset big Ramsey degree theorem is now proved. The separate
-coding-tree Ramsey theorem and the stronger induced-system
-correspondence in the preceding discussion are still pending.
+Both poset Ramsey theorems are now proved. The stronger induced-system
+correspondence (that transport by the binary embeddings identifies the
+boring systems in both directions, on all maps) is still a separate
+pending statement; it is not required by the formalized coding Ramsey
+proof, which uses range containment and exact relative projection.
