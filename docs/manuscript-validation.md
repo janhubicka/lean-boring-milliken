@@ -155,3 +155,28 @@ simultaneous intervening boring basic maps and whole composition.
 Accordingly marks on the manuscript's composition, tail equivalence,
 and A.1--A.3 argument remain partial. Relative strong-product
 projection, A.4, and the final two concrete Ellentuck theorems remain open.
+
+### Omitted-map order correspondence
+
+The remaining order correspondence in the preceding entries is now
+proved for boring full schemes, including the empty finite prefix.
+`RawIntervalComposition` represents the exact consecutive composition
+with unrestricted basic choices on the preceding ranges (parametrized
+by the injective full maps' sources). The start, step, and finish
+equations are ancestry at equal absolute levels; `ancestor_iff_index_eq`
+identifies these with literal index equality after transport.
+`FullScheme.rangeSubscheme_iff_rawComposition` and
+`FiniteScheme.rangeSubscheme_iff_rawComposition` establish the
+manuscript order; their boring-choice variants produce simultaneous
+safe choices on all skipped boundaries, restrictable to the ranges.
+The A.1--A.3, depth, and closedness proofs therefore apply to the
+composition order, not merely an unchecked alternative definition.
+
+`EndpointMap.exists_basicChoice_preserving_endpoints` proves that
+a partial boring map admits one common full boring basic choice at
+each intermediate level that preserves every prescribed endpoint route.
+`FullExtensionMap.compose` and `BasicChoice.toFullMap` give actual
+typed full boring composition. The remaining relative completeness
+construction must alternate containing full maps with these choices;
+the relative strong-product projection, tail forest reindexing,
+A.4 and final concrete Ellentuck theorems are not proved yet.

@@ -1,0 +1,43 @@
+import BoringMilliken.SchemeBasicChoices
+import BoringMilliken.SchemeCompositionOrder
+import BoringMilliken.FiniteSchemeComposition
+import BoringMilliken.SchemeFullComposition
+
+#print axioms BoringMilliken.OrderedForest.BasicChoice
+#print axioms BoringMilliken.OrderedForest.BasicChoice.image
+#print axioms BoringMilliken.OrderedForest.BasicChoice.image_ancestor
+#print axioms BoringMilliken.OrderedForest.shiftedPath_ancestor
+#print axioms BoringMilliken.OrderedForest.EndpointMap.exists_basicChoice_at_offset
+#print axioms BoringMilliken.OrderedForest.EndpointMap.exists_basicChoice_preserving_endpoints
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.pathAt_start
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.pathAt_finish
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.pathAt_offset
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.exists_basicChoice
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.ancestor_iff_index_eq
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.pathAt_equal_level
+#print axioms BoringMilliken.OrderedForest.FullScheme.IntervalComposition
+#print axioms BoringMilliken.OrderedForest.FullScheme.RawIntervalComposition
+#print axioms BoringMilliken.OrderedForest.FullScheme.IntervalComposition.toRaw
+#print axioms BoringMilliken.OrderedForest.FullScheme.RawIntervalComposition.respects
+#print axioms BoringMilliken.OrderedForest.FullScheme.IntervalComposition.respects
+#print axioms BoringMilliken.OrderedForest.FullScheme.intervalComposition_of_respects
+#print axioms BoringMilliken.OrderedForest.FullScheme.firstIndex
+#print axioms BoringMilliken.OrderedForest.FullScheme.CompositionSubscheme
+#print axioms BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_iff_composition
+#print axioms BoringMilliken.OrderedForest.FullScheme.RawCompositionSubscheme
+#print axioms BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_iff_rawComposition
+#print axioms BoringMilliken.OrderedForest.FullScheme.rawComposition_iff_composition
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.RawCompositionSubscheme
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.CompositionSubscheme
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_iff_composition
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_iff_rawComposition
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.compose
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.compose_image
+#print axioms BoringMilliken.OrderedForest.BasicChoice.endpointMap
+#print axioms BoringMilliken.OrderedForest.BasicChoice.endpointMap_boring
+#print axioms BoringMilliken.OrderedForest.BasicChoice.toFullMap
+#print axioms BoringMilliken.OrderedForest.BasicChoice.toFullMap_image
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.imageRangeEquiv
+#print axioms BoringMilliken.OrderedForest.BasicChoice.rangePrescription
+#print axioms BoringMilliken.OrderedForest.BasicChoice.rangePrescription_boring
+#print axioms BoringMilliken.OrderedForest.BasicChoice.rangePrescription_agrees

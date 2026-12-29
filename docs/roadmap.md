@@ -407,3 +407,14 @@ equation along each endpoint's ancestor route. What remains of the
 composition equivalence is the simultaneous basic maps at skipped
 boundaries and the global composition statement. Next use the
 relative projection onto a tail forest and boring HL to prove A.4.
+
+**Update (composition order):** both the finite and infinite
+omitted-map composition equivalences are proved, with arbitrary basic
+maps on the preceding ranges in one direction and simultaneous safe
+boring choices in the other. The A.1--A.3 and closedness results now
+apply to the manuscript order. There is also a shared basic-choice
+lemma for partially prescribed endpoints and actual full-map
+composition with the exact image equation. Next alternate ambient
+blocks with these choices to produce relative full map completion,
+then lift strong products relatively, including in rebased tails.
+Use the checked boring HL theorem to close A.4. Density remains deferred.

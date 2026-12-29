@@ -1135,3 +1135,24 @@ in `local-scheme-amalgamation-axioms.txt`; only standard axioms occur.
 All 954 exact linked blobs and unique audit commands match. The
 232-module production graph, root-only source hygiene, 13 checker
 tests and order-sensitivity regression pass. Density is unchanged.
+
+### Omitted-map composition order and safe basic choices
+
+The new production modules prove the equivalence of the finite and
+infinite range order with the raw omitted-map composition witnesses
+and with common boring intermediate choices. Equal-level ancestry
+is literal equality; the raw maps are indexed by the injective
+preceding full maps. All previously checked A.1--A.3, depth,
+relative finite-prefix realization, and closedness statements
+therefore apply to the composition comparison. The partial endpoint
+preserving basic-choice lemma, actual full boring map composition,
+and one-step basic-map conversion are reusable for relative lifting.
+Relative strong-product projection, tail reindexing and A.4 remain.
+
+All 38 new declarations pass direct transitive axiom audits
+(`local-scheme-composition-axioms.txt`); the exact 992 linked blobs
+and unique audit commands match. The local reduced-import closure
+for the new modules together with amalgamation contains 1055 compiled
+modules. All 236 production modules are reachable, root-only source
+hygiene, 13 checker tests and the order-sensitivity regression pass.
+A full standard Lake build is still outstanding. Density is unchanged.

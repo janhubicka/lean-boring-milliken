@@ -230,3 +230,7 @@ import BoringMilliken.SchemeSplice
 import BoringMilliken.SchemeDepth
 import BoringMilliken.SchemeAmalgamation
 import BoringMilliken.SchemeBlockPaths
+import BoringMilliken.SchemeBasicChoices
+import BoringMilliken.SchemeCompositionOrder
+import BoringMilliken.FiniteSchemeComposition
+import BoringMilliken.SchemeFullComposition
