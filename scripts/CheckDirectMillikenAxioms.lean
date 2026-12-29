@@ -1,0 +1,28 @@
+import BoringMilliken.IntrinsicFiniteStrong
+import BoringMilliken.FiniteSchemeTail
+import BoringMilliken.DirectSchemeMilliken
+
+#print axioms BoringMilliken.extendFiniteLevels
+#print axioms BoringMilliken.extendFiniteLevels_agrees
+#print axioms BoringMilliken.extendFiniteLevels_strict
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.allLevels
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.allLevels_strict
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.selectedTree
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.selectedTree_frontier
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.realize
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.realize_sourceLevel
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.realize_initialPart
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.boring_realized
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.boring_relative_realized
+#print axioms BoringMilliken.IntrinsicFiniteStrongProduct.boring_approx
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_prefix
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_tail
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_rangeSubscheme_iff
+#print axioms BoringMilliken.oneStep_finiteColour
+#print axioms BoringMilliken.fixedHeightDepth_finite
+#print axioms BoringMilliken.oneStepColourPlan
+#print axioms BoringMilliken.oneStep_colour_stabilizes
+#print axioms BoringMilliken.directFiniteColourApproximation
+#print axioms BoringMilliken.OrderedForest.schemeMilliken_direct

@@ -7915,5 +7915,173 @@
     "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
     "status": "relative",
     "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.extendFiniteLevels",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.extendFiniteLevels_agrees",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.extendFiniteLevels_strict",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.allLevels",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.allLevels_strict",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.selectedTree",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.selectedTree_frontier",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.realize",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.realize_sourceLevel",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.realize_initialPart",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.boring_realized",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.boring_relative_realized",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteStrong.lean",
+    "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.boring_approx",
+    "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/FiniteSchemeTail.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones",
+    "blob": "7b55cb55b780d6a92fed55d424a9c2c858eec336",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/FiniteSchemeTail.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_prefix",
+    "blob": "7b55cb55b780d6a92fed55d424a9c2c858eec336",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/FiniteSchemeTail.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_tail",
+    "blob": "7b55cb55b780d6a92fed55d424a9c2c858eec336",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/FiniteSchemeTail.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_rangeSubscheme_iff",
+    "blob": "7b55cb55b780d6a92fed55d424a9c2c858eec336",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/DirectSchemeMilliken.lean",
+    "declaration": "BoringMilliken.oneStep_finiteColour",
+    "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/DirectSchemeMilliken.lean",
+    "declaration": "BoringMilliken.fixedHeightDepth_finite",
+    "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/DirectSchemeMilliken.lean",
+    "declaration": "BoringMilliken.oneStepColourPlan",
+    "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/DirectSchemeMilliken.lean",
+    "declaration": "BoringMilliken.oneStep_colour_stabilizes",
+    "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/DirectSchemeMilliken.lean",
+    "declaration": "BoringMilliken.directFiniteColourApproximation",
+    "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/DirectSchemeMilliken.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeMilliken_direct",
+    "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
+    "status": "relative",
+    "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
   }
 ]

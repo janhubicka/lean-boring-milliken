@@ -251,3 +251,6 @@ import BoringMilliken.SchemeNeighborhoodLift
 import BoringMilliken.StrongApproximationProjection
 import BoringMilliken.IntrinsicFiniteBoring
 import BoringMilliken.SchemeMilliken
+import BoringMilliken.IntrinsicFiniteStrong
+import BoringMilliken.FiniteSchemeTail
+import BoringMilliken.DirectSchemeMilliken

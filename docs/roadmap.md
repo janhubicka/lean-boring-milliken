@@ -476,3 +476,15 @@ direct fusion proof). The intrinsic ordinary finite strong-product
 representation, the general finite-height tail equivalence, the
 independent direct fusion proof, and the final topological imports
 and applications remain. Density is unchanged.
+
+
+**Update (intrinsic finite products and direct Milliken):**
+IntrinsicFiniteStrong realizes the finite frontiers exactly in an ordinary
+infinite vector, then completes boring boundaries, including relative to
+a containing scheme. FiniteSchemeTail proves the general finite graft
+equivalence. DirectSchemeMilliken proves finite-colour Milliken directly
+by induction on height using A.4, finite depth requirements and protected
+fusion; it is independent of the topology application. The remaining
+non-density assembly obligation is the abstract Ellentuck application
+and its strong-product transfer, plus the final manuscript correspondence
+audit. Density remains deferred.

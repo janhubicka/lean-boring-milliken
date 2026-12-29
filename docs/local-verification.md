@@ -1227,3 +1227,15 @@ source hygiene, 13 checker tests and order-sensitivity regression
 pass. The finite-colour theorem and the concrete geometric
 projection conditions are checked; a full standard Lake build and
 the final topology applications remain. Density is unchanged.
+
+
+### Intrinsic finite products and direct Milliken
+
+IntrinsicFiniteStrong, FiniteSchemeTail and DirectSchemeMilliken
+compile locally. All 24 new public declarations pass the exact axiom
+audit in local-direct-milliken-axioms.txt. All 1155 linked blobs and
+unique CheckCore commands match. The 256-module reachable production
+graph, root-only source hygiene, 13 checker tests and order-sensitivity
+regression pass. This remains a reduced-import replay, not a standard
+Lake build. The topology import closure is still being recovered.
+Density is unchanged.

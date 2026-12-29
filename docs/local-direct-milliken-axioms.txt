@@ -1,0 +1,40 @@
+'BoringMilliken.extendFiniteLevels' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.extendFiniteLevels_agrees' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.extendFiniteLevels_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct' does not depend on any axioms
+'BoringMilliken.IntrinsicFiniteStrongProduct.allLevels' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct.allLevels_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct.selectedTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct.selectedTree_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct.realize_sourceLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct.realize_initialPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct.boring_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct.boring_relative_realized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.IntrinsicFiniteStrongProduct.boring_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_rangeSubscheme_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.oneStep_finiteColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.fixedHeightDepth_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.oneStepColourPlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.oneStep_colour_stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.directFiniteColourApproximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeMilliken_direct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -308,3 +308,19 @@ finite boring strong products, including products not supplied with
 a relative infinite continuation. This is an alternate abstract
 proof, not a line-by-line validation of the direct induction in
 the manuscript. Density is deferred.
+
+
+### Intrinsic finite realization, finite tails and direct induction
+
+`IntrinsicFiniteStrongProduct.realize_initialPart` retains exactly the
+intrinsic frontiers in an ordinary synchronized strong vector.
+`boring_realized`, `boring_relative_realized` and `boring_approx` convert
+finite boring data to the existing approximation interface without
+assuming an infinite boring realization. `graftFiniteCones_rangeSubscheme_iff`
+establishes the exact finite tail comparison, including the empty tail.
+`oneStep_finiteColour`, `oneStep_colour_stabilizes`,
+`directFiniteColourApproximation` and `schemeMilliken_direct` replay the
+direct proof by repeated binary A.4 and the general protected-fusion
+interface. These are checked in addition to the earlier abstract
+combinatorial proof. The final topology instantiations require the
+remaining upstream import closure. Density is deferred.

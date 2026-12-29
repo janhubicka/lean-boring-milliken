@@ -289,8 +289,7 @@ See `docs/local-verification.md` for the precise boundary.
   independent of the chosen extension, is compatible with prefixes,
   and is monotone. Both directions of relative projection are proved
   in positive dimension, including finite boring strong products
-  represented as realized finite prefixes. The separate intrinsic
-  finite-product representation bridge remains.
+  represented as realized finite prefixes. The intrinsic finite-product representation is now checked separately.
 * `TailMapTransport`, `TailBlockTransport`, `SchemeTailRebase` and
   `SchemeOneStep`: transport full boring maps and the range order to
   the induced all-level cone forest, rebase actual tails and graft
@@ -311,6 +310,12 @@ See `docs/local-verification.md` for the precise boundary.
 * `IntrinsicFiniteBoring`: a finite boring prefix of an ordinary
   strong vector has a boring infinite continuation, without
   assuming its given ordinary continuation is boring.
+* `IntrinsicFiniteStrong`: intrinsic finite strong frontiers admit an ordinary
+  infinite realization; boring finite boundaries yield absolute and relative
+  boring realizations.
+* `FiniteSchemeTail`: exact relative finite-height graft/tail equivalence.
+* `DirectSchemeMilliken`: the direct finite-colour induction using repeated
+  A.4 and abstract depth fusion.
 * `SchemeMilliken`: finite-colour Milliken for full schemes (including
   the literal local-colouring formulation) and for all contained
   realized finite boring strong-vector approximations, using the
@@ -326,10 +331,9 @@ replay; a full standard Lake build remains outstanding.
 The approximation-system projection theorem is checked upstream and imported
 directly. The induced cone systems, concrete scheme axioms, exact strong-product
 neighbourhood lift and both finite-colour conclusions are formalized.
-The final topological instantiations need the locally unrecovered
-topology import closure; the intrinsic ordinary finite strong-tree
-realization bridge remains separate from the checked finite boring
-continuation result.
+The intrinsic finite realization, finite-height tail equivalence and direct
+Milliken induction are also checked. The final topological instantiations
+need the locally unrecovered topology import closure.
 
 For `O : OrderedForest T`, `B : O.BoringSystem`, and an endpoint map
 `F : O.EndpointMap s h`, the proposition `F.Boring B` checks the basic maps
