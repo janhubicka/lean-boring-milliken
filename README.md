@@ -361,3 +361,13 @@ average, and quantitative tail extraction. The full density
 Halpern–Läuchli theorem is not yet formalized: actual tree measures,
 random-grid prescription hypotheses, cone induction, and the boring
 transfer still require proofs.
+
+The subsequent walk layer (`DensityWalk`, `DensityForestWalk`,
+`DensityWalkPairs`, `DensityWalkDrift`, `DensityWalkAverage`) constructs
+the actual finite tree random-walk law, including independent product
+weights, ancestor fibres, conditional cone probabilities and the
+branch-pair and conservation identities. The numerical finite root
+average now needs only grid loss. `DensityPrescriptions` provides the
+uniform joint marginal of surjective prescriptions by relabelling and
+the monotonic factorial fraction. The actual grid comparison/count and
+the strong-subtree induction still remain.

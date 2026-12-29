@@ -1285,3 +1285,17 @@ Complete CheckCore report SHA256:
 `10e195243a2c4c402f97eb55a32aebebaf2f314f2d16942143ce9dd92b067f25`.
 No GitHub runner was used. This is still a local recovered
 reduced-import replay, not an ordinary full Lake build.
+
+## Actual density walks and prescription symmetry (2026-12-29)
+
+The next six modules compile in the recovered pinned-source local
+environment. The aggregate replay checked 2054 modules (zero failed
+or blocked). The complete CheckCore audit now contains 1903 axiom
+queries, including all 54 new declarations; the direct report is
+`docs/local-density-walk-axioms.txt`. The axiom report checker, exact
+source linkage for 1230 declarations, source hygiene for 267 Lean
+files, module graph, order-sensitivity and the 13 checker tests all
+pass. Complete report SHA256:
+`283903084e2141322852375737e62a9267285d3bff4e1a4d9f9af27ed641a48b`.
+This is the recovered reduced-import replay, not an ordinary full Lake
+build. The remaining grid assumptions are explicit, not admitted proofs.

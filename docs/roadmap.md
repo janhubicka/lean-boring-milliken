@@ -508,3 +508,13 @@ Next build the actual finite tree random-walk measures and couple the
 terminal path/grid distributions to these lemmas. Then formalize the
 surjection estimate, the cone induction (finite and infinite),
 and the independent boring and one-level density transfers.
+
+**Update (concrete density distributions):** the positive normalized
+random walks on the actual finite tree levels, independent product
+weights, order-theoretic ancestor and conditional cone weights are now
+checked. The pair-moment estimate and potential conservation are derived,
+and the finite root average needs only grid loss. Uniform conditional
+surjective-prescription readouts and factorial-fraction monotonicity are
+also checked. The next priority is the finite independent-list/grid event,
+the mixed-grid AM–GM and lower surjection count, before the cone induction
+and boring transfers.

@@ -368,3 +368,40 @@ These are reusable finite weighted inequalities, not yet a theorem
 for actual tree grids. The concrete random-walk distributions,
 prescription AM–GM/count/marginal hypotheses, cone-step induction,
 and independent-boring/fat-density transfers remain outstanding.
+
+## Density validation: actual forest walks and uniform prescription marginals
+
+The numerical interfaces above are now instantiated on finite uniform-successor
+walks and actual ambient trees:
+
+- `DensityWalk` constructs positive walk weights from a normalized positive
+  initial law; proves the child-fibre conservation, all earlier-level
+  marginals, and normalized cone continuation probabilities.
+- `DensityForestWalk` constructs finite levels and actual order-theoretic
+  parent fibres for Milliken/Mathlib rooted trees. The product parent has
+  Cartesian child fibres; its weight is exactly the product of the
+  coordinate walks. The ancestor fibre is precisely the product of actual
+  ambient cones, and the conditional density is the sum of products of
+  coordinate weight ratios (`forest_coneProbability_eq_sum`).
+- `DensityWalkPairs.walk_pair_moment` and
+  `DensityForestWalk.forest_walk_pair_moment` prove the pair estimate on
+  these actual distributions. No marginal or joint-mass hypothesis is
+  supplied by the caller.
+- `DensityWalkDrift.walkWeight_childAverage` and
+  `walk_grid_amplification` prove conservation and telescope on dependent
+  finite levels. Local grid drift remains a hypothesis.
+- `DensityWalkAverage.walk_dense_extension_average` assembles the actual
+  walk and pair estimate with the numerical root-average theorem; only
+  the grid-loss bound remains as a hypothesis.
+- `DensityPrescriptions.prescription_uniform_average` proves the uniform
+  joint readout of arbitrary selected list positions conditional on
+  surjectivity, by the coordinatewise swap bijections.
+  `factorial_fraction_antitone` proves the claimed monotonicity of
+  the permutation fraction.
+
+Next: define the actual independent random lists and goodness event;
+prove the Jensen iteration and pointwise mixed-grid AM–GM comparison
+for them, the lower surjective fraction bound, and the good-grid
+restriction to one entry per successor. Then close finite and infinite
+cone induction and the density transfers. No full density theorem is
+claimed yet.

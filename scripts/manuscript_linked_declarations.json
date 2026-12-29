@@ -8230,5 +8230,383 @@
     "blob": "5797985ea5bc8f731c67e8a8185b40ebdfea8afa",
     "status": "relative",
     "marker": "Density: DensityThreshold"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.children",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.children_card_pos",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.walkWeight",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.walkWeight_pos",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.walkWeight_children",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.walkWeight_step",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.ancestor",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.ancestor_self",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.ancestor_step",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.ancestor_trans",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.walkWeight_marginal",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.walkWeight_total",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.coneProbability",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.walkWeight_ancestor_fiber",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.coneProbability_bounds",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalk.lean",
+    "declaration": "BoringMilliken.Density.coneProbability_joint",
+    "blob": "733ca120b058370db6d95c6c1b27aca30aceae93",
+    "status": "relative",
+    "marker": "Density: DensityWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkPairs.lean",
+    "declaration": "BoringMilliken.Density.walkDensity",
+    "blob": "286f8d71da48616b67a0c0caa42092cd4e3d1e29",
+    "status": "relative",
+    "marker": "Density: DensityWalkPairs"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkPairs.lean",
+    "declaration": "BoringMilliken.Density.levelHit",
+    "blob": "286f8d71da48616b67a0c0caa42092cd4e3d1e29",
+    "status": "relative",
+    "marker": "Density: DensityWalkPairs"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkPairs.lean",
+    "declaration": "BoringMilliken.Density.levelHit_average",
+    "blob": "286f8d71da48616b67a0c0caa42092cd4e3d1e29",
+    "status": "relative",
+    "marker": "Density: DensityWalkPairs"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkPairs.lean",
+    "declaration": "BoringMilliken.Density.levelHit_pair_average",
+    "blob": "286f8d71da48616b67a0c0caa42092cd4e3d1e29",
+    "status": "relative",
+    "marker": "Density: DensityWalkPairs"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkPairs.lean",
+    "declaration": "BoringMilliken.Density.walk_pair_moment",
+    "blob": "286f8d71da48616b67a0c0caa42092cd4e3d1e29",
+    "status": "relative",
+    "marker": "Density: DensityWalkPairs"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.NodeLevel",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.rootUnique",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.treeParent",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.treeParent_covBy",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.treeChildEquiv",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.treeParent_surjective",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.nodeLevelFintype",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.productLevelFintype",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.productRootUnique",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.productParent",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.productParent_surjective",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.productChildEquiv",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.product_children_card",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.treeWeight",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.product_walkWeight_eq_prod",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.product_walkWeight_total",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.tree_ancestor_le",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.tree_ancestor_iff",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.product_ancestor_apply",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.product_ancestor_iff",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.forest_coneProbability_eq_sum",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityForestWalk.lean",
+    "declaration": "BoringMilliken.Density.forest_walk_pair_moment",
+    "blob": "c99bab304cfd2a0eea83b7abd81fc9d208f7eff6",
+    "status": "relative",
+    "marker": "Density: DensityForestWalk"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkDrift.lean",
+    "declaration": "BoringMilliken.Density.childAverage",
+    "blob": "40b57529a152ddcf790334c40325f7e95d6ac271",
+    "status": "relative",
+    "marker": "Density: DensityWalkDrift"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkDrift.lean",
+    "declaration": "BoringMilliken.Density.walkWeight_childAverage",
+    "blob": "40b57529a152ddcf790334c40325f7e95d6ac271",
+    "status": "relative",
+    "marker": "Density: DensityWalkDrift"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkDrift.lean",
+    "declaration": "BoringMilliken.Density.walk_grid_amplification",
+    "blob": "40b57529a152ddcf790334c40325f7e95d6ac271",
+    "status": "relative",
+    "marker": "Density: DensityWalkDrift"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkAverage.lean",
+    "declaration": "BoringMilliken.Density.laterProbability",
+    "blob": "500ecf6051464619c791ddf6b996a520f6d38785",
+    "status": "relative",
+    "marker": "Density: DensityWalkAverage"
+  },
+  {
+    "path": "BoringMilliken/DensityWalkAverage.lean",
+    "declaration": "BoringMilliken.Density.walk_dense_extension_average",
+    "blob": "500ecf6051464619c791ddf6b996a520f6d38785",
+    "status": "relative",
+    "marker": "Density: DensityWalkAverage"
+  },
+  {
+    "path": "BoringMilliken/DensityPrescriptions.lean",
+    "declaration": "BoringMilliken.Density.OntoPrescription",
+    "blob": "9d0d2b7cb91e0529f24fcbbb52940a059fa98a9f",
+    "status": "relative",
+    "marker": "Density: DensityPrescriptions"
+  },
+  {
+    "path": "BoringMilliken/DensityPrescriptions.lean",
+    "declaration": "BoringMilliken.Density.prescriptionRead",
+    "blob": "9d0d2b7cb91e0529f24fcbbb52940a059fa98a9f",
+    "status": "relative",
+    "marker": "Density: DensityPrescriptions"
+  },
+  {
+    "path": "BoringMilliken/DensityPrescriptions.lean",
+    "declaration": "BoringMilliken.Density.prescriptionFiberEquiv",
+    "blob": "9d0d2b7cb91e0529f24fcbbb52940a059fa98a9f",
+    "status": "relative",
+    "marker": "Density: DensityPrescriptions"
+  },
+  {
+    "path": "BoringMilliken/DensityPrescriptions.lean",
+    "declaration": "BoringMilliken.Density.prescription_uniform_fiber",
+    "blob": "9d0d2b7cb91e0529f24fcbbb52940a059fa98a9f",
+    "status": "relative",
+    "marker": "Density: DensityPrescriptions"
+  },
+  {
+    "path": "BoringMilliken/DensityPrescriptions.lean",
+    "declaration": "BoringMilliken.Density.prescription_uniform_average",
+    "blob": "9d0d2b7cb91e0529f24fcbbb52940a059fa98a9f",
+    "status": "relative",
+    "marker": "Density: DensityPrescriptions"
+  },
+  {
+    "path": "BoringMilliken/DensityPrescriptions.lean",
+    "declaration": "BoringMilliken.Density.factorial_fraction_antitone",
+    "blob": "9d0d2b7cb91e0529f24fcbbb52940a059fa98a9f",
+    "status": "relative",
+    "marker": "Density: DensityPrescriptions"
   }
 ]

@@ -259,3 +259,9 @@ import BoringMilliken.DensityAveraging
 import BoringMilliken.DensityPathPairs
 import BoringMilliken.DensityGridDrift
 import BoringMilliken.DensityThreshold
+import BoringMilliken.DensityWalk
+import BoringMilliken.DensityWalkPairs
+import BoringMilliken.DensityForestWalk
+import BoringMilliken.DensityWalkDrift
+import BoringMilliken.DensityWalkAverage
+import BoringMilliken.DensityPrescriptions
