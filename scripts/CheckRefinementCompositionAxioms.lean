@@ -1,0 +1,16 @@
+import BoringMilliken.StrongBoundaryComposition
+import BoringMilliken.StrongCompositionBoundaryGeometry
+import BoringMilliken.RefinementComposition
+
+#print axioms BoringMilliken.OrderedForest.strongBoundaryMap_boring_of_fullPaths
+#print axioms BoringMilliken.OrderedForest.strongGap_compose
+#print axioms BoringMilliken.OrderedForest.strongEvolution_fullLift_composedGap
+#print axioms BoringMilliken.OrderedForest.strongBoundaryMap_boring_of_composed_paths
+#print axioms BoringMilliken.OrderedForest.composeStrong_mem_iff
+#print axioms BoringMilliken.OrderedForest.selectedStrongUnlabelPaths
+#print axioms BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_node
+#print axioms BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_boring
+#print axioms BoringMilliken.OrderedForest.composeStrong_boundary_boring
+#print axioms BoringMilliken.StabilizationState.Refinement.composeTrees_boundary_boring
+#print axioms BoringMilliken.StabilizationState.Refinement.compose
+#print axioms BoringMilliken.StabilizationState.Refinement.compose_carrier_subset

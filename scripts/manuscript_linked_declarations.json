@@ -4849,5 +4849,89 @@
     "blob": "33517908b3b25c4f7aac402c0ddc3ce813ae54ea",
     "status": "partial",
     "marker": "nested strong-product safety: ordered sublevel and child relabelling composition"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundaryComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundaryMap_boring_of_fullPaths",
+    "blob": "812711843ffc977baf4250200aa75ab8a219410c",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundaryComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongGap_compose",
+    "blob": "812711843ffc977baf4250200aa75ab8a219410c",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundaryComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEvolution_fullLift_composedGap",
+    "blob": "812711843ffc977baf4250200aa75ab8a219410c",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/StrongBoundaryComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundaryMap_boring_of_composed_paths",
+    "blob": "812711843ffc977baf4250200aa75ab8a219410c",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/StrongCompositionBoundaryGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeStrong_mem_iff",
+    "blob": "a21311b31434b4ff63c01fd0f440d706f1183e78",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/StrongCompositionBoundaryGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedStrongUnlabelPaths",
+    "blob": "a21311b31434b4ff63c01fd0f440d706f1183e78",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/StrongCompositionBoundaryGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_node",
+    "blob": "a21311b31434b4ff63c01fd0f440d706f1183e78",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/StrongCompositionBoundaryGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_boring",
+    "blob": "a21311b31434b4ff63c01fd0f440d706f1183e78",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/StrongCompositionBoundaryGeometry.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeStrong_boundary_boring",
+    "blob": "a21311b31434b4ff63c01fd0f440d706f1183e78",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/RefinementComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.composeTrees_boundary_boring",
+    "blob": "aef915a318e3bb2d49df8795ed4a7a9d93d4cc6a",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/RefinementComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compose",
+    "blob": "aef915a318e3bb2d49df8795ed4a7a9d93d4cc6a",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
+  },
+  {
+    "path": "BoringMilliken/RefinementComposition.lean",
+    "declaration": "BoringMilliken.StabilizationState.Refinement.compose_carrier_subset",
+    "blob": "aef915a318e3bb2d49df8795ed4a7a9d93d4cc6a",
+    "status": "partial",
+    "marker": "finite stabilization: geometric composition of jointly boring boundaries"
   }
 ]

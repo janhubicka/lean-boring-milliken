@@ -1,0 +1,26 @@
+'BoringMilliken.OrderedForest.strongBoundaryMap_boring_of_fullPaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongGap_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongEvolution_fullLift_composedGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongBoundaryMap_boring_of_composed_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.composeStrong_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongUnlabelPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedStrongUnlabelPaths_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.composeStrong_boundary_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.composeTrees_boundary_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.StabilizationState.Refinement.compose_carrier_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

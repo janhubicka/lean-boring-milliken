@@ -196,3 +196,6 @@ import BoringMilliken.FiniteStabilizationGeometry
 import BoringMilliken.RefinementTupleGeometry
 import BoringMilliken.SublevelComposition
 import BoringMilliken.SublevelTransport
+import BoringMilliken.StrongBoundaryComposition
+import BoringMilliken.StrongCompositionBoundaryGeometry
+import BoringMilliken.RefinementComposition

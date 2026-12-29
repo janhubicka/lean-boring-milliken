@@ -319,3 +319,15 @@ include the specified safe choice on every prescription, not just
 boringness or the default. Proving that the actual geometric composite
 child equivalences agree with these algebraic composites and that each
 composed boundary is jointly boring remains open.
+
+**Update:** joint boringness of the composed boundary maps is now
+proved in `StrongCompositionBoundaryGeometry.composeStrong_boundary_boring`
+(the declaration is in namespace `BoringMilliken.OrderedForest`).
+`StabilizationState.Refinement.compose` packages the actual boring
+composite, using the previously checked root theorem and the new
+boundary theorem. The remaining composition obligations are the
+geometric child/safety equivalences and default paths, and compatibility
+of the induced tuple/colour maps. Use these to compose actual finite
+chains of refinements and then freeze their levels in the infinite
+fusion; the abstract finite stabilization schedule alone does not
+establish this last step.

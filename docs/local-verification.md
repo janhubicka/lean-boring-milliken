@@ -967,3 +967,34 @@ audit status, not a new whole-project replay. The 198-module graph,
 root-only source hygiene, 13 checker tests and order-sensitivity
 regression pass. The extended dependency reconstruction and full standard
 Lake build are not yet complete.
+
+### Joint boringness of composed refinements
+
+The reduced-import replay now completes the entire 1176-module dependency
+closure of `RefinementTupleGeometry` using Lean 4.35.0-rc3. In addition
+to the previously recorded Mathlib import facades, the local recovery
+copies of `RamseySpace.Finitization` import the pinned
+`Mathlib.Data.Set.Finite.Lattice` and `Mathlib.Data.Nat.Find`, and
+`Milliken.GeneralTree.LowerFinite` imports the pinned
+`Mathlib.Basic.Finite.Sigma`. Only imports were added to these two
+recovery copies; their proof bodies were unchanged. This is not a
+standard Lake build.
+
+The three new production modules `StrongBoundaryComposition`,
+`StrongCompositionBoundaryGeometry`, and `RefinementComposition`
+were compiled locally. They prove the full-path boundary criterion,
+the exact composed gap, preservation of selected endpoints and
+boringness under child relabelling, and joint boringness of the
+actual geometric composite. The resulting `Refinement.compose` is an
+actual `X.Refinement` with geometric trees and the composed level map.
+All 12 new declarations pass direct transitive axiom audits (only
+`propext`, `Classical.choice`, and `Quot.sound`); see
+`local-refinement-composition-axioms.txt`. All 705 manuscript-linked
+source blobs and unique audit queries match. The 201-module graph,
+root-only hygiene, 13 checker tests, and order-sensitivity regression pass.
+
+Remaining: equality of the geometrically induced safety and default
+paths with the iterated restriction/transport, exact compatibility of
+the composed tuple and colour maps, and the actual infinite nested
+fusion. No density proof or final boring HL/Ellentuck claim is marked
+complete.

@@ -49,3 +49,16 @@ After reversal, no single choice at the second node works for both singleton
 prescriptions `1` and `2` at the first node. The exhaustive check in
 `scripts/check_order_sensitivity.py` verifies this finite example; this is a
 finite computation, not a Lean formalization of the example.
+
+### Composing actual boring refinements
+
+`StrongBoundaryComposition.lean` proves that one full boring path
+family reaching the chosen carrier verifies the entire boundary map.
+`StrongCompositionBoundaryGeometry.lean` identifies exact projected
+membership and relabelled path nodes, and proves joint boringness of
+every composite boundary. Together with the previously verified root
+tuple, `RefinementComposition.lean` proves that two successive
+geometric refinements compose to an actual boring strong refinement.
+This advances the finite-stabilization passage; it does not yet verify
+the identification of its induced safety, default paths, and
+tuple/colour transport with iteration, or the infinite fusion.
