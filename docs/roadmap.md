@@ -418,3 +418,16 @@ composition with the exact image equation. Next alternate ambient
 blocks with these choices to produce relative full map completion,
 then lift strong products relatively, including in rebased tails.
 Use the checked boring HL theorem to close A.4. Density remains deferred.
+
+**Update (relative surjectivity):** actual relative full-map
+completion is proved over every ambient interval, and compatible
+partial endpoint maps can be completed while respecting all crossed
+ambient ranges. Projected nodes lie in their corresponding block
+ranges. Consequently every contained infinite boring strong product
+lifts to a full boring subscheme of its given containing scheme
+in positive dimension. The absolute projection proof is factored
+through the same general agreement criterion without changing its
+public interface. Next prove monotonicity of the projection, the
+finite-height variant and the reindexing into the tail forest;
+use relative lifting and the boring HL theorem to obtain A.4,
+then apply abstract Ellentuck and the projection transfer.

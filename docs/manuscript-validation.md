@@ -180,3 +180,29 @@ typed full boring composition. The remaining relative completeness
 construction must alternate containing full maps with these choices;
 the relative strong-product projection, tail forest reindexing,
 A.4 and final concrete Ellentuck theorems are not proved yet.
+
+### Relative completion and relative surjectivity
+
+`FullScheme.relativeCompletion` gives a full boring map on an
+arbitrary nonempty interval of a containing scheme, extending any
+compatible boring partial endpoint map. It preserves prescribed
+endpoints, and every new endpoint descends from the range of every
+crossed ambient block. The construction alternates the actual
+ambient full maps with simultaneous safely completed basic choices.
+`AbsoluteFullMap` is a reusable wrapper with typed composition at
+absolute levels; existing gap-indexed map APIs are unchanged.
+
+`FullScheme.projection_node_in_range` proves every selected
+projected node lies in its full map's range, and
+`endpointMap_respectsBlock_of_projection` proves compatibility at
+all earlier crossed blocks. The generic
+`ofMaps_projection_of_agrees` criterion now serves both absolute
+and relative completion; existing absolute lift theorem signatures
+are retained. In positive dimension
+`FullScheme.relativeProjection_surjective` proves the converse of
+Observation es-str for infinite schemes: every contained boring
+strong product is exactly the projection of a boring full
+subscheme of the given containing scheme. Level inclusion follows
+from carrier inclusion. The forward projection-monotonicity
+direction, finite-height case, tail-forest reindexing, A.4,
+and final Ellentuck applications remain unproved.

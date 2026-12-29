@@ -1,0 +1,57 @@
+import BoringMilliken.FullSchemeProjection
+import BoringMilliken.AbsoluteFullMap
+import BoringMilliken.SchemeRelativeCompletion
+import BoringMilliken.SchemeProjectionRanges
+import BoringMilliken.SchemeRelativeProjection
+
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.asMap_heq
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_rootMap_heq
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_boundaryMap_heq
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_eq_of_maps
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_projection
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftRoot
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftBoundary
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftStrong
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftStrong_levels
+#print axioms BoringMilliken.OrderedForest.FullScheme.boundary_next_mem_of_agrees
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftBoundary_next_mem
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_projection_of_agrees
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftStrong_projection
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_surjective
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.image
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.image_ancestor
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.compose
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.compose_image
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.ofMap
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.ofMap_image
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.ofBlock
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.ofBlock_image
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.ofBasic
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.ofBasic_image
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.reindexSource
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.reindexSource_image
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.reindexTarget
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.reindexTarget_image
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.toBlock
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.toBlock_source
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.toBlock_finish
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.Respects
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.respects_toBlock
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.respects_compose
+#print axioms BoringMilliken.OrderedForest.EndpointMap.RespectsBlock
+#print axioms BoringMilliken.OrderedForest.EndpointMap.respectsBlock_traverse
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.asMap
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.asMap_image
+#print axioms BoringMilliken.OrderedForest.AbsoluteFullMap.asMap_respects
+#print axioms BoringMilliken.OrderedForest.FullScheme.relativeCompletion
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.asMap_image_toRange
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.rootProduct_image_enum
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_node_in_range
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_ancestor_in_range
+#print axioms BoringMilliken.OrderedForest.FullScheme.endpointMap_respectsBlock_of_projection
+#print axioms BoringMilliken.OrderedForest.FullScheme.relativeCompletionAt
+#print axioms BoringMilliken.OrderedForest.FullScheme.liftRoot_respects
+#print axioms BoringMilliken.OrderedForest.FullScheme.exists_relativeBoundary
+#print axioms BoringMilliken.OrderedForest.FullScheme.relativeProjection_surjective_of_levels
+#print axioms BoringMilliken.OrderedForest.FullScheme.relativeProjection_surjective

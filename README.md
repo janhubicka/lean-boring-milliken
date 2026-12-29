@@ -269,8 +269,7 @@ See `docs/local-verification.md` for the precise boundary.
   `SchemeBlockPaths`: exact depth, relative extension of finite schemes,
   both A.3 clauses (including neighbourhood equality), metric closedness
   and fusion completeness for the range order, and blockwise traversal
-  of ambient maps along unique ancestor routes. A.4 and relative
-  strong-product projection remain open.
+  of ambient maps along unique ancestor routes. A.4 remains open.
 * `SchemeBasicChoices`, `SchemeCompositionOrder`,
   `FiniteSchemeComposition` and `SchemeFullComposition`: the
   finite and infinite range order is equivalent to omitted-level
@@ -278,6 +277,13 @@ See `docs/local-verification.md` for the precise boundary.
   and simultaneous boring choices. Full boring maps compose,
   and partial endpoint maps admit safe basic choices at any
   skipped level preserving all prescribed endpoints.
+* `AbsoluteFullMap`, `SchemeRelativeCompletion`, `SchemeProjectionRanges`
+  and `SchemeRelativeProjection`: relative completion inside any
+  nonempty interval of a given scheme and relative surjectivity of
+  the infinite projection in positive dimension. Every contained
+  boring strong product lifts to a full boring subscheme of that
+  containing scheme. Projection monotonicity, the finite-height
+  variant, tail rebasing, A.4 and the final applications remain.
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 

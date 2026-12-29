@@ -92,15 +92,19 @@ theorem liftStrong_levels : (liftStrong S L hs hl hS).levels = L :=
 
 /-- Each child of a selected source node is in the domain of the partial
 boundary map, hence its completed continuation is on the given subtree. -/
-theorem liftBoundary_next_mem (i : Fin d) (n : Nat)
+theorem boundary_next_mem_of_agrees (n : Nat)
+    (Q : O.FullExtensionMap B (L n+1) (strongGap L n))
+    (hQ : ∀ a z, (O.strongBoundaryMap B S L hs n (strongGap L n)
+      (strongGap_eq L hl n)).endpoint a = some z → Q.image a = z)
+    (i : Fin d)
     (x : T i) (hx : x ∈ (S i).sourceLevel n) (y : T i) (hxy : x ⋖ y) :
     O.forestPathNode B (L n + 1) (strongGap L n)
-      ((liftBoundary S L hs hl hS n).map.paths B) i y
+      (Q.map.paths B) i y
       (((T i).level_covBy hxy).trans (congrArg (· + 1) (hx.2.trans (congrFun (hs i) n))))
       ∈ (S i).sourceLevel (n+1) := by
   let gap := strongGap L n
   let F := O.strongBoundaryMap B S L hs n gap (strongGap_eq L hl n)
-  let P := (liftBoundary S L hs hl hS n).map.paths B
+  let P := Q.map.paths B
   have hxlevel : (T i).level x = L n := hx.2.trans (congrFun (hs i) n)
   have hylevel : (T i).level y = L n + 1 :=
     ((T i).level_covBy hxy).trans (congrArg (· + 1) hxlevel)
@@ -139,13 +143,23 @@ theorem liftBoundary_next_mem (i : Fin d) (n : Nat)
     cases he : F.endpoint b with
     | none => exact False.elim (hactive he)
     | some z => exact ⟨z, rfl⟩
-  have hP : P.node b gap = z := FullExtensionMap.ofPartial_agrees F (hS.boundary_boring n) b z hz
+  have hP : P.node b gap = z := hQ b z hz
   have hselected := O.strongBoundaryMap_selected B S L hs n gap (strongGap_eq L hl n) b z hz
   obtain ⟨ht, _, hnode⟩ := O.forestPathNode_spec B (L n+1) gap P i y hylevel
   change O.enum _ (P.node b gap) = _ at hnode
   rw [hP] at hnode
   rw [hnode] at hselected
   exact ⟨hselected, ht.trans ((strongGap_eq L hl n).trans (congrFun (hs i) (n+1)).symm)⟩
+
+theorem liftBoundary_next_mem (i : Fin d) (n : Nat)
+    (x : T i) (hx : x ∈ (S i).sourceLevel n) (y : T i) (hxy : x ⋖ y) :
+    O.forestPathNode B (L n + 1) (strongGap L n)
+      ((liftBoundary S L hs hl hS n).map.paths B) i y
+      (((T i).level_covBy hxy).trans (congrArg (· + 1) (hx.2.trans (congrFun (hs i) n))))
+      ∈ (S i).sourceLevel (n+1) :=
+  boundary_next_mem_of_agrees S L hs hl n (liftBoundary S L hs hl hS n)
+    (fun a z hz => FullExtensionMap.ofPartial_agrees _ (hS.boundary_boring n) a z hz)
+    i x hx y hxy
 
 /-- The immediate child on the ambient path between two distinct nodes. -/
 private theorem child_below (U : Milliken.AmbientTree) {x z : U} (hxz : x < z) :
@@ -162,15 +176,16 @@ decreasing_by exact U.level_lt hc.lt
 
 /-- The safely completed scheme projects to exactly the given strong
 product, including all of its nodes on every selected level. -/
-theorem liftStrong_projection : (liftStrong S L hs hl hS).projection = S := by
-  let r := liftRoot S L hs hl hS
-  let p := liftBoundary S L hs hl hS
+theorem ofMaps_projection_of_agrees
+    (r : O.FullExtensionMap B 0 (L 0))
+    (p : ∀ n, O.FullExtensionMap B (L n+1) (strongGap L n))
+    (hr : r.rootProduct.1 = strongRootProduct S L hs)
+    (hagree : ∀ n a z, (O.strongBoundaryMap B S L hs n (strongGap L n)
+      (strongGap_eq L hl n)).endpoint a = some z → (p n).image a = z) :
+    (ofMaps L hl r p).projection = S := by
   let P := fun n => (p n).map.paths B
   let W := O.selectedForestPaths B L hl r.rootProduct P
-  have hp : (liftStrong S L hs hl hS).projection = W := ofMaps_projection L hl r p
-  have hr : r.rootProduct.1 = strongRootProduct S L hs :=
-    congrArg Subtype.val (FullExtensionMap.rootProduct_ofRootProduct
-      ⟨strongRootProduct S L hs, (O.product_boring_iff_endpoint B _).2 hS.root_boring⟩)
+  have hp : (ofMaps L hl r p).projection = W := ofMaps_projection L hl r p
   rw [hp]
   funext i
   have hWL : (W i).levels = L := rfl
@@ -186,7 +201,7 @@ theorem liftStrong_projection : (liftStrong S L hs hl hS).projection = S := by
         refine ⟨q, ?_, ?_, ?_⟩
         · exact O.selectedForestPaths_next_mem B L hl r.rootProduct P i n x hx y hxy
         · have hx' : x ∈ (S i).sourceLevel n := ih ▸ hx
-          exact liftBoundary_next_mem S L hs hl hS i n x hx' y hxy
+          exact boundary_next_mem_of_agrees S L hs hl n (p n) (hagree n) i x hx' y hxy
         · exact (O.forestPathNode_spec B (L n+1) (strongGap L n) (P n) i y hy).choose_spec.1
       ext z
       constructor
@@ -220,6 +235,15 @@ theorem liftStrong_projection : (liftStrong S L hs hl hS).projection = S := by
   congr 1
   funext n
   exact hlevels n
+
+/-- The absolute safe completion is a special case of the agreement
+criterion, which also applies to relative safe completions. -/
+theorem liftStrong_projection : (liftStrong S L hs hl hS).projection = S := by
+  apply ofMaps_projection_of_agrees S L hs hl
+  · exact congrArg Subtype.val (FullExtensionMap.rootProduct_ofRootProduct
+      ⟨strongRootProduct S L hs, (O.product_boring_iff_endpoint B _).2 hS.root_boring⟩)
+  · intro n a z hz
+    exact FullExtensionMap.ofPartial_agrees _ (hS.boundary_boring n) a z hz
 
 include hs hl hS in
 /-- Every boring strong product has a full boring extension scheme above it. -/

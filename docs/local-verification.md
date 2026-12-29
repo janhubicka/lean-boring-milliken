@@ -1156,3 +1156,26 @@ for the new modules together with amalgamation contains 1055 compiled
 modules. All 236 production modules are reachable, root-only source
 hygiene, 13 checker tests and the order-sensitivity regression pass.
 A full standard Lake build is still outstanding. Density is unchanged.
+
+### Relative completion and projection lifting
+
+The 4 new modules and the refactored `FullSchemeProjection` compile
+locally. An absolute-level full-map wrapper avoids repeated gap
+transports, and relative completion is established for every
+nonempty ambient interval. Any compatible partial boring endpoint
+map is extended by a full boring map with exactly those prescribed
+endpoints and range-ancestor comparison to every crossed block.
+All nodes of the projected product are in the corresponding block
+range, and relative surjectivity of the infinite projection in
+positive dimension is checked. Existing public absolute projection
+statements are retained, using a generic agreement criterion.
+
+All 51 direct axiom audits (39 new declarations and 12 previously
+linked declarations from the refactored module) pass the standard
+axiom whitelist, see `local-relative-projection-axioms.txt`.
+All 1031 exact linked blobs and unique audit commands match.
+The 240-module production graph, root-only source hygiene, 13
+checker tests and order-sensitivity regression pass. As before,
+this is local reduced-import replay, not a standard Lake build.
+Projection monotonicity, finite-height relative surjectivity,
+tail rebasing and A.4 are outstanding. Density is unchanged.

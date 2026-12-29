@@ -234,3 +234,7 @@ import BoringMilliken.SchemeBasicChoices
 import BoringMilliken.SchemeCompositionOrder
 import BoringMilliken.FiniteSchemeComposition
 import BoringMilliken.SchemeFullComposition
+import BoringMilliken.AbsoluteFullMap
+import BoringMilliken.SchemeRelativeCompletion
+import BoringMilliken.SchemeProjectionRanges
+import BoringMilliken.SchemeRelativeProjection

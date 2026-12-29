@@ -6036,84 +6036,84 @@
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.ExtensionBlock.asMap_heq",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.ofMaps_rootMap_heq",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.ofMaps_boundaryMap_heq",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_eq_of_maps",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.ofMaps_projection",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.liftRoot",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.liftBoundary",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.liftStrong",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.liftStrong_levels",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.liftBoundary_next_mem",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.liftStrong_projection",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
   {
     "path": "BoringMilliken/FullSchemeProjection.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_surjective",
-    "blob": "b0ed54234535714c3e04084d8f3e8ca905358bb2",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
   },
@@ -6942,5 +6942,278 @@
     "blob": "a919b220fbe6fef512c6eebf38ddfdb7d18bb1de",
     "status": "relative",
     "marker": "composition order and boring range restrictions"
+  },
+  {
+    "path": "BoringMilliken/FullSchemeProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.boundary_next_mem_of_agrees",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/FullSchemeProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.ofMaps_projection_of_agrees",
+    "blob": "3137f121c9fc2f6e101f379ac86d7fad7f764f0e",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.image",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.image_ancestor",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.compose",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.compose_image",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.ofMap",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.ofMap_image",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.ofBlock",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.ofBlock_image",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.ofBasic",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.ofBasic_image",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.reindexSource",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.reindexSource_image",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.reindexTarget",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.reindexTarget_image",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.toBlock",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.toBlock_source",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.toBlock_finish",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.Respects",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.respects_toBlock",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/AbsoluteFullMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.respects_compose",
+    "blob": "fa5af0f2f88bd4ac001ef773620de104e4ccb32d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.RespectsBlock",
+    "blob": "78bb115c1f80d8e587de91a6bc781b16e1d72f77",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.EndpointMap.respectsBlock_traverse",
+    "blob": "78bb115c1f80d8e587de91a6bc781b16e1d72f77",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.asMap",
+    "blob": "78bb115c1f80d8e587de91a6bc781b16e1d72f77",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.asMap_image",
+    "blob": "78bb115c1f80d8e587de91a6bc781b16e1d72f77",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.AbsoluteFullMap.asMap_respects",
+    "blob": "78bb115c1f80d8e587de91a6bc781b16e1d72f77",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeCompletion.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.relativeCompletion",
+    "blob": "78bb115c1f80d8e587de91a6bc781b16e1d72f77",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeProjectionRanges.lean",
+    "declaration": "BoringMilliken.OrderedForest.ExtensionBlock.asMap_image_toRange",
+    "blob": "e2d0f94c907c48c1a26c9bbcaaa27e35c7ab2703",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeProjectionRanges.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullExtensionMap.rootProduct_image_enum",
+    "blob": "e2d0f94c907c48c1a26c9bbcaaa27e35c7ab2703",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeProjectionRanges.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_node_in_range",
+    "blob": "e2d0f94c907c48c1a26c9bbcaaa27e35c7ab2703",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeProjectionRanges.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_ancestor_in_range",
+    "blob": "e2d0f94c907c48c1a26c9bbcaaa27e35c7ab2703",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeProjectionRanges.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.endpointMap_respectsBlock_of_projection",
+    "blob": "e2d0f94c907c48c1a26c9bbcaaa27e35c7ab2703",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.relativeCompletionAt",
+    "blob": "6b8e428a6d88ab183093d5672fd5f795e20c652d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.liftRoot_respects",
+    "blob": "6b8e428a6d88ab183093d5672fd5f795e20c652d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.exists_relativeBoundary",
+    "blob": "6b8e428a6d88ab183093d5672fd5f795e20c652d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.relativeProjection_surjective_of_levels",
+    "blob": "6b8e428a6d88ab183093d5672fd5f795e20c652d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
+  },
+  {
+    "path": "BoringMilliken/SchemeRelativeProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.relativeProjection_surjective",
+    "blob": "6b8e428a6d88ab183093d5672fd5f795e20c652d",
+    "status": "relative",
+    "marker": "relative completion and projection onto contained boring strong products"
   }
 ]
