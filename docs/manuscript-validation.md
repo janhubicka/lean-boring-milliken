@@ -266,3 +266,45 @@ compiled locally. The finite-height general tail equivalence,
 intrinsic finite-product realization beyond height one, and exact
 nonempty strong-product neighbourhood lift remain distinct proof
 obligations. No density statement is covered by this update.
+
+### Exact projection of basic neighbourhoods and Milliken conclusions
+
+`FullScheme.projection_eq_of_matching_projected_prefix_tail` is a
+replacement lemma: equal finite projected carriers and equal blocks
+after the fixed prefix imply equal infinite projections. For a target
+product in a nonempty projected basic neighbourhood, first lift it
+relatively with arbitrary full prefix, then replace that prefix with
+the specified full scheme. Equality of the projected prefixes forces
+the last selected absolute level (hence the cut) to agree, by the
+upstream maximal-level and coherence results. The graft preserves
+ambient subscheme comparison and the projected product. This proves
+`relativeProjection_surjective_with_prefix` and
+`projection_neighborhood_iff`; it simplifies the manuscript's
+cone-by-cone nonempty-prefix completion.
+
+`BoringStrongPoint` and `BoringStrongApprox` are subtypes of the
+upstream synchronized strong vector and finite vector approximations.
+`strongApproximationSystem` proves A.1;
+`strongProjection_commutes`, `strongProjection_image_eq` and
+`strongProjection_cover` are precisely the three concrete hypotheses
+of the upstream projection structure. The final topological
+instantiations require compilation of the remaining topology imports.
+
+`finitePrefixBoring_realized` shows that finite boringness of the
+root and all finite boundaries suffices for a boring infinite
+realization of a prefix of an ordinary synchronized strong vector;
+the ordinary continuation may be nonboring. This is stronger than
+assuming a boring realization, but the independent bridge from the
+intrinsic finite ordinary definition to an ordinary realization
+is still needed.
+
+`cylinder_isAbstractBaire` and `finiteColourApproximation` derive
+the finite-colour approximation theorem in the abstract interface
+from the already checked combinatorial Baire theorem. The concrete
+`schemeMilliken_relative` proves the literal finite-colouring
+statement for full schemes; `strongMilliken_finite` and
+`strongMilliken_global` prove the finite-colour claims for realized
+finite boring strong products, including products not supplied with
+a relative infinite continuation. This is an alternate abstract
+proof, not a line-by-line validation of the direct induction in
+the manuscript. Density is deferred.

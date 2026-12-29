@@ -302,6 +302,19 @@ See `docs/local-verification.md` for the precise boundary.
   `AbstractRamseySpace` instance (A.1–A.4) for full schemes in
   positive dimension. Metric closedness is proved separately in
   `SchemeAmalgamation`.
+* `SchemeNeighborhoodLift` and `StrongApproximationProjection`:
+  exact projection of every nonempty basic scheme neighbourhood
+  with its prescribed full prefix, plus lifting every nonempty
+  target neighbourhood. The target A.1 interface reuses the
+  Milliken library's synchronized vector-tree and finite-vector
+  types, restricted to boring products.
+* `IntrinsicFiniteBoring`: a finite boring prefix of an ordinary
+  strong vector has a boring infinite continuation, without
+  assuming its given ordinary continuation is boring.
+* `SchemeMilliken`: finite-colour Milliken for full schemes (including
+  the literal local-colouring formulation) and for all contained
+  realized finite boring strong-vector approximations, using the
+  abstract combinatorial Baire theorem without topology imports.
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 
@@ -311,9 +324,12 @@ Ellentuck/Milliken application. The density argument is deferred while the
 manuscript is being developed. Local verification uses a reduced-import
 replay; a full standard Lake build remains outstanding.
 The approximation-system projection theorem is checked upstream and imported
-directly. The induced cone systems and concrete scheme axioms are now formalized.
-The concluding abstract Ellentuck instantiation and the strong-product
-neighbourhood transfer at a prescribed nonempty prefix remain.
+directly. The induced cone systems, concrete scheme axioms, exact strong-product
+neighbourhood lift and both finite-colour conclusions are formalized.
+The final topological instantiations need the locally unrecovered
+topology import closure; the intrinsic ordinary finite strong-tree
+realization bridge remains separate from the checked finite boring
+continuation result.
 
 For `O : OrderedForest T`, `B : O.BoringSystem`, and an endpoint map
 `F : O.EndpointMap s h`, the proposition `F.Boring B` checks the basic maps

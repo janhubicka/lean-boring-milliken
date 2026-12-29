@@ -1,0 +1,34 @@
+import BoringMilliken.SchemeNeighborhoodLift
+import BoringMilliken.StrongApproximationProjection
+import BoringMilliken.IntrinsicFiniteBoring
+import BoringMilliken.SchemeMilliken
+
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_sourceLevel_eq_of_initialPart_eq
+#print axioms BoringMilliken.OrderedForest.FullScheme.levels_eq_of_projection_initialPart_eq
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_subset_of_matching_projected_prefix_tail
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_eq_of_matching_projected_prefix_tail
+#print axioms BoringMilliken.OrderedForest.FullScheme.relativeProjection_surjective_with_prefix
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_neighborhood_iff
+#print axioms BoringMilliken.OrderedForest.BoringStrongPoint
+#print axioms BoringMilliken.OrderedForest.BoringStrongApprox
+#print axioms BoringMilliken.OrderedForest.BoringStrongPoint.approx
+#print axioms BoringMilliken.OrderedForest.BoringStrongPoint.approx_eq_iff
+#print axioms BoringMilliken.OrderedForest.strongProjectionPoint
+#print axioms BoringMilliken.OrderedForest.strongProjectionApprox
+#print axioms BoringMilliken.OrderedForest.strongApproximationSystem
+#print axioms BoringMilliken.OrderedForest.strongProjection_commutes
+#print axioms BoringMilliken.OrderedForest.strongProjectionPoint_surjective
+#print axioms BoringMilliken.OrderedForest.strongProjection_image_eq
+#print axioms BoringMilliken.OrderedForest.strongProjection_cover
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_sourceLevel_of_prefix_agrees
+#print axioms BoringMilliken.OrderedForest.FullScheme.ofMaps_initialPart_of_prefix_agrees
+#print axioms BoringMilliken.OrderedForest.FinitePrefixBoring
+#print axioms BoringMilliken.OrderedForest.finitePrefixBoring_realized
+#print axioms BoringMilliken.OrderedForest.finitePrefixBoring_approx
+#print axioms BoringMilliken.cylinder_isAbstractBaire
+#print axioms BoringMilliken.finiteColourApproximation
+#print axioms BoringMilliken.OrderedForest.schemeMilliken
+#print axioms BoringMilliken.OrderedForest.schemeMilliken_relative
+#print axioms BoringMilliken.OrderedForest.strongMilliken
+#print axioms BoringMilliken.OrderedForest.strongMilliken_finite
+#print axioms BoringMilliken.OrderedForest.strongMilliken_global

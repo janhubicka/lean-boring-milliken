@@ -7712,5 +7712,208 @@
     "blob": "4f4a49260daadc31cfd00d963eb96cf4323b2d90",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
+  },
+  {
+    "path": "BoringMilliken/SchemeNeighborhoodLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_sourceLevel_eq_of_initialPart_eq",
+    "blob": "d6b6ccb921885c43eac947aa633ffe087ec6e8fd",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeNeighborhoodLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.levels_eq_of_projection_initialPart_eq",
+    "blob": "d6b6ccb921885c43eac947aa633ffe087ec6e8fd",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeNeighborhoodLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_subset_of_matching_projected_prefix_tail",
+    "blob": "d6b6ccb921885c43eac947aa633ffe087ec6e8fd",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeNeighborhoodLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_eq_of_matching_projected_prefix_tail",
+    "blob": "d6b6ccb921885c43eac947aa633ffe087ec6e8fd",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeNeighborhoodLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.relativeProjection_surjective_with_prefix",
+    "blob": "d6b6ccb921885c43eac947aa633ffe087ec6e8fd",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeNeighborhoodLift.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_neighborhood_iff",
+    "blob": "d6b6ccb921885c43eac947aa633ffe087ec6e8fd",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.BoringStrongPoint",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.BoringStrongApprox",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.BoringStrongPoint.approx",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.BoringStrongPoint.approx_eq_iff",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongProjectionPoint",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongProjectionApprox",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongApproximationSystem",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongProjection_commutes",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongProjectionPoint_surjective",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongProjection_image_eq",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/StrongApproximationProjection.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongProjection_cover",
+    "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.ofMaps_sourceLevel_of_prefix_agrees",
+    "blob": "12bd6bd3fe0c89a1124adcab78cad6001950efae",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.ofMaps_initialPart_of_prefix_agrees",
+    "blob": "12bd6bd3fe0c89a1124adcab78cad6001950efae",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.FinitePrefixBoring",
+    "blob": "12bd6bd3fe0c89a1124adcab78cad6001950efae",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.finitePrefixBoring_realized",
+    "blob": "12bd6bd3fe0c89a1124adcab78cad6001950efae",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicFiniteBoring.lean",
+    "declaration": "BoringMilliken.OrderedForest.finitePrefixBoring_approx",
+    "blob": "12bd6bd3fe0c89a1124adcab78cad6001950efae",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeMilliken.lean",
+    "declaration": "BoringMilliken.cylinder_isAbstractBaire",
+    "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeMilliken.lean",
+    "declaration": "BoringMilliken.finiteColourApproximation",
+    "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeMilliken.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeMilliken",
+    "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeMilliken.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeMilliken_relative",
+    "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeMilliken.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongMilliken",
+    "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeMilliken.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongMilliken_finite",
+    "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
+  },
+  {
+    "path": "BoringMilliken/SchemeMilliken.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongMilliken_global",
+    "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
+    "status": "relative",
+    "marker": "Exact neighbourhood projection and finite-colour Milliken"
   }
 ]

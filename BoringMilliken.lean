@@ -247,3 +247,7 @@ import BoringMilliken.SchemeTailRebase
 import BoringMilliken.SchemeOneStep
 import BoringMilliken.RelativeBoringHL
 import BoringMilliken.SchemePigeonhole
+import BoringMilliken.SchemeNeighborhoodLift
+import BoringMilliken.StrongApproximationProjection
+import BoringMilliken.IntrinsicFiniteBoring
+import BoringMilliken.SchemeMilliken

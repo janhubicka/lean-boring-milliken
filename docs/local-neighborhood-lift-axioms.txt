@@ -1,0 +1,49 @@
+'BoringMilliken.OrderedForest.FullScheme.projection_sourceLevel_eq_of_initialPart_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.levels_eq_of_projection_initialPart_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_subset_of_matching_projected_prefix_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_eq_of_matching_projected_prefix_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.relativeProjection_surjective_with_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.projection_neighborhood_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.BoringStrongPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.BoringStrongApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.BoringStrongPoint.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.BoringStrongPoint.approx_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongProjectionPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongProjectionApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongApproximationSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongProjection_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongProjectionPoint_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongProjection_image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongProjection_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ofMaps_sourceLevel_of_prefix_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.ofMaps_initialPart_of_prefix_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FinitePrefixBoring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.finitePrefixBoring_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.finitePrefixBoring_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.cylinder_isAbstractBaire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.finiteColourApproximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeMilliken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeMilliken_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongMilliken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongMilliken_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongMilliken_global' depends on axioms: [propext, Classical.choice, Quot.sound]

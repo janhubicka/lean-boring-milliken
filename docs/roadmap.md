@@ -459,3 +459,20 @@ derive concrete scheme Milliken and verify the manuscript's direct
 fusion proof, establish the intrinsic finite strong-product bridge
 beyond height one, and complete the strong-product neighbourhood
 lift and final transfer. Density remains deferred.
+
+**Update (neighbourhood projection and finite-colour conclusions):**
+the exact nonempty-prefix lift is proved by replacing the prefix of a
+relative lift. Equal projected prefixes and the same subsequent full
+maps imply equal projections, by the ancestor-range criterion. The
+boring vector approximation system reuses the upstream Milliken
+vector types; its projection commutes with approximations, sends
+every nonempty scheme basic neighbourhood onto the corresponding
+strong-product one, and lifts every nonempty target neighbourhood.
+A finite prefix of an ordinary strong vector with boring root and
+finite boundaries admits a boring infinite continuation. The two
+finite-colour Milliken conclusions are checked via the abstract
+combinatorial Baire theorem (rather than a replay of the manuscript's
+direct fusion proof). The intrinsic ordinary finite strong-product
+representation, the general finite-height tail equivalence, the
+independent direct fusion proof, and the final topological imports
+and applications remain. Density is unchanged.

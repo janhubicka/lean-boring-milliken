@@ -1213,3 +1213,17 @@ and schemeAbstractRamseySpace compile. These use reduced-import
 local replay, not an ordinary full Lake build; the final abstract
 Ellentuck application and nonempty strong neighbourhood lift are
 not yet compiled. Density is unchanged.
+
+### Exact basic-neighbourhood projection and finite-colour conclusions
+
+SchemeNeighborhoodLift, StrongApproximationProjection,
+IntrinsicFiniteBoring and SchemeMilliken compile in the same local
+replay, including the exact pinned upstream combinatorial Baire and
+Standard modules and their dependencies. All 29 new public
+declarations pass the transitive axiom audit in
+local-neighborhood-lift-axioms.txt. All 1131 exact linked blobs and
+unique CheckCore commands match. The 253-module graph, root-only
+source hygiene, 13 checker tests and order-sensitivity regression
+pass. The finite-colour theorem and the concrete geometric
+projection conditions are checked; a full standard Lake build and
+the final topology applications remain. Density is unchanged.
