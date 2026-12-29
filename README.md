@@ -2,8 +2,8 @@
 
 Reusable Lean 4 library for Milliken's theorem with boring extensions.
 This is the first **locally checked proof layer**, not yet a formalization
-of the entire manuscript. No GitHub Actions workflow is installed while
-runner budget is unavailable.
+of the entire manuscript. GitHub Actions runs the same strict verification gate
+as the local audit now that the repository is public.
 
 ## Build and verification
 
@@ -11,7 +11,6 @@ The project pins Lean 4.35.0-rc3, Mathlib, `lean-milliken`, and a newer `lean-ra
 The full Milliken library has not yet been rebuilt against this newer revision. To reproduce:
 
 ```sh
-lake update
 lake exe cache get
 bash scripts/audit_all_axioms_local.sh
 ```
