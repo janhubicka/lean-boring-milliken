@@ -349,3 +349,15 @@ the dependence on the original earlier paths.
 
 See [the manuscript crosswalk](docs/manuscript-validation.md) and
 [the roadmap](docs/roadmap.md) for precise verification boundaries.
+
+### Density progress
+
+The density proof now has reusable finite weighted components in
+`DensityAveraging`, `DensityPathPairs`, `DensityGridDrift`, and
+`DensityThreshold`. These cover pair counting on a terminal
+probability space, integer-power Jensen, the numerical mixed-grid
+drift and telescope under explicit hypotheses, the finite root
+average, and quantitative tail extraction. The full density
+Halpern–Läuchli theorem is not yet formalized: actual tree measures,
+random-grid prescription hypotheses, cone induction, and the boring
+transfer still require proofs.

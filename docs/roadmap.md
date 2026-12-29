@@ -499,3 +499,12 @@ work is the final manuscript correspondence audit, checking the precise
 interface assumptions and the standard complete Lake build, rather than
 a missing main combinatorial or topological theorem. Density remains
 deferred.
+
+**Update (density started):** the weighted path pair count, finite
+power Jensen, mixed-grid drift from explicit prescription hypotheses,
+its telescoping sum, finite dense-extension average, quantitative
+threshold extraction, and correlation counting are locally checked.
+Next build the actual finite tree random-walk measures and couple the
+terminal path/grid distributions to these lemmas. Then formalize the
+surjection estimate, the cone induction (finite and infinite),
+and the independent boring and one-level density transfers.

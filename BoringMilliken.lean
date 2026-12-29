@@ -255,3 +255,7 @@ import BoringMilliken.IntrinsicFiniteStrong
 import BoringMilliken.FiniteSchemeTail
 import BoringMilliken.DirectSchemeMilliken
 import BoringMilliken.ConcreteEllentuck
+import BoringMilliken.DensityAveraging
+import BoringMilliken.DensityPathPairs
+import BoringMilliken.DensityGridDrift
+import BoringMilliken.DensityThreshold

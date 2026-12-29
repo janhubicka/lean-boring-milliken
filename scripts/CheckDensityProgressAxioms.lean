@@ -1,0 +1,21 @@
+import BoringMilliken.DensityAveraging
+import BoringMilliken.DensityPathPairs
+import BoringMilliken.DensityGridDrift
+import BoringMilliken.DensityThreshold
+
+#print axioms BoringMilliken.Density.pow_tangent
+#print axioms BoringMilliken.Density.weighted_pow_tangent
+#print axioms BoringMilliken.Density.power_slope_le_one
+#print axioms BoringMilliken.Density.weighted_pair_moment
+#print axioms BoringMilliken.Density.dense_extension_average
+#print axioms BoringMilliken.Density.ordered_hit_pairs
+#print axioms BoringMilliken.Density.path_pair_average
+#print axioms BoringMilliken.Density.weighted_power_jensen
+#print axioms BoringMilliken.Density.mixed_grid_drift
+#print axioms BoringMilliken.Density.grid_amplification_of_local_drift
+#print axioms BoringMilliken.Density.geometric_layer_cake
+#print axioms BoringMilliken.Density.geometric_third_sum
+#print axioms BoringMilliken.Density.geometric_threshold_exists
+#print axioms BoringMilliken.Density.finite_height_threshold_budget
+#print axioms BoringMilliken.Density.finite_height_threshold
+#print axioms BoringMilliken.Density.many_large_of_average

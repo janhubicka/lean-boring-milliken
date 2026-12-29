@@ -339,3 +339,32 @@ meagre/Ramsey-null equivalences, not only the forward implications.
 The topological applications compile in the recovered pinned-source
 local replay. This does not yet certify every textual detail of the
 manuscript or an ordinary Lake build.
+
+## Density validation: first numerical and probability interfaces
+
+The 2026-12-29 manuscript (`main(20261229-141435).tex`) has the
+following new partial correspondences:
+
+- `DensityPathPairs.ordered_hit_pairs` and `path_pair_average` prove
+  the finite-path pair count and the weighted terminal-space estimate.
+  The identity with the actual tree cone probabilities is still needed.
+- `DensityGridDrift.weighted_power_jensen` proves finite weighted
+  Jensen for integer powers. `mixed_grid_drift` gives both drift
+  inequalities from the pointwise AM–GM comparison, the surjective
+  prescription mass and the conditional marginal assumptions.
+  `grid_amplification_of_local_drift` telescopes the actual numerical
+  loss with the level conservation identity supplied explicitly.
+- `DensityAveraging.dense_extension_average` gives exactly the finite
+  root-selection conclusion, given the pair moment and grid
+  amplification inequalities. The supporting-line proof dispenses
+  with the small-level-count case and Bernoulli's inequality.
+- `DensityThreshold.finite_height_threshold` gives the quantitative
+  tail-selection conclusion with the original budget and constant
+  7/8; initializing the threshold at half alpha avoids real roots
+  and infinite sums. `many_large_of_average` proves the finite
+  correlation counting step.
+
+These are reusable finite weighted inequalities, not yet a theorem
+for actual tree grids. The concrete random-walk distributions,
+prescription AM–GM/count/marginal hypotheses, cone-step induction,
+and independent-boring/fat-density transfers remain outstanding.

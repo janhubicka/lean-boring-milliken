@@ -1269,3 +1269,19 @@ new concrete Ellentuck applications; the distinction from a normal
 Lake build is the local reduced-import setup described above.
 
 Complete CheckCore report SHA256: `63cc2b6eb62f76db36bcf83aa5d3fa8a3537e46182b457214174327858208ff2`.
+
+## Density progress (2026-12-29)
+
+The four new density modules compile against the same recovered
+pinned-source dependency closure. The aggregate replay checked 2048
+modules (zero failed or blocked); the complete CheckCore audit now
+contains 1849 axiom queries and passes, including all 16 new density
+declarations. The direct density audit is archived as
+`docs/local-density-progress-axioms.txt`: only the standard axioms
+propext, Classical.choice and Quot.sound occur. The exact-source
+manuscript linkage checker passes for 1176 declarations, as do the
+module-graph and order-sensitivity checks and 13 checker tests.
+Complete CheckCore report SHA256:
+`10e195243a2c4c402f97eb55a32aebebaf2f314f2d16942143ce9dd92b067f25`.
+No GitHub runner was used. This is still a local recovered
+reduced-import replay, not an ordinary full Lake build.

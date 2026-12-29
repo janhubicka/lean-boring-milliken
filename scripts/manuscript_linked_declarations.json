@@ -8118,5 +8118,117 @@
     "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
     "status": "relative",
     "marker": "Concrete Ellentuck theorems and full characterizations"
+  },
+  {
+    "path": "BoringMilliken/DensityAveraging.lean",
+    "declaration": "BoringMilliken.Density.pow_tangent",
+    "blob": "316f0f3825de418616cde1a1535e8e9ca4812d94",
+    "status": "relative",
+    "marker": "Density: DensityAveraging"
+  },
+  {
+    "path": "BoringMilliken/DensityAveraging.lean",
+    "declaration": "BoringMilliken.Density.weighted_pow_tangent",
+    "blob": "316f0f3825de418616cde1a1535e8e9ca4812d94",
+    "status": "relative",
+    "marker": "Density: DensityAveraging"
+  },
+  {
+    "path": "BoringMilliken/DensityAveraging.lean",
+    "declaration": "BoringMilliken.Density.power_slope_le_one",
+    "blob": "316f0f3825de418616cde1a1535e8e9ca4812d94",
+    "status": "relative",
+    "marker": "Density: DensityAveraging"
+  },
+  {
+    "path": "BoringMilliken/DensityAveraging.lean",
+    "declaration": "BoringMilliken.Density.weighted_pair_moment",
+    "blob": "316f0f3825de418616cde1a1535e8e9ca4812d94",
+    "status": "relative",
+    "marker": "Density: DensityAveraging"
+  },
+  {
+    "path": "BoringMilliken/DensityAveraging.lean",
+    "declaration": "BoringMilliken.Density.dense_extension_average",
+    "blob": "316f0f3825de418616cde1a1535e8e9ca4812d94",
+    "status": "relative",
+    "marker": "Density: DensityAveraging"
+  },
+  {
+    "path": "BoringMilliken/DensityPathPairs.lean",
+    "declaration": "BoringMilliken.Density.ordered_hit_pairs",
+    "blob": "f8b24fad04aeab244c9b8dcff9203562fde369cf",
+    "status": "relative",
+    "marker": "Density: DensityPathPairs"
+  },
+  {
+    "path": "BoringMilliken/DensityPathPairs.lean",
+    "declaration": "BoringMilliken.Density.path_pair_average",
+    "blob": "f8b24fad04aeab244c9b8dcff9203562fde369cf",
+    "status": "relative",
+    "marker": "Density: DensityPathPairs"
+  },
+  {
+    "path": "BoringMilliken/DensityGridDrift.lean",
+    "declaration": "BoringMilliken.Density.weighted_power_jensen",
+    "blob": "de0bd5438affdc7cccf2bc32476bcffe34ea382e",
+    "status": "relative",
+    "marker": "Density: DensityGridDrift"
+  },
+  {
+    "path": "BoringMilliken/DensityGridDrift.lean",
+    "declaration": "BoringMilliken.Density.mixed_grid_drift",
+    "blob": "de0bd5438affdc7cccf2bc32476bcffe34ea382e",
+    "status": "relative",
+    "marker": "Density: DensityGridDrift"
+  },
+  {
+    "path": "BoringMilliken/DensityGridDrift.lean",
+    "declaration": "BoringMilliken.Density.grid_amplification_of_local_drift",
+    "blob": "de0bd5438affdc7cccf2bc32476bcffe34ea382e",
+    "status": "relative",
+    "marker": "Density: DensityGridDrift"
+  },
+  {
+    "path": "BoringMilliken/DensityThreshold.lean",
+    "declaration": "BoringMilliken.Density.geometric_layer_cake",
+    "blob": "5797985ea5bc8f731c67e8a8185b40ebdfea8afa",
+    "status": "relative",
+    "marker": "Density: DensityThreshold"
+  },
+  {
+    "path": "BoringMilliken/DensityThreshold.lean",
+    "declaration": "BoringMilliken.Density.geometric_third_sum",
+    "blob": "5797985ea5bc8f731c67e8a8185b40ebdfea8afa",
+    "status": "relative",
+    "marker": "Density: DensityThreshold"
+  },
+  {
+    "path": "BoringMilliken/DensityThreshold.lean",
+    "declaration": "BoringMilliken.Density.geometric_threshold_exists",
+    "blob": "5797985ea5bc8f731c67e8a8185b40ebdfea8afa",
+    "status": "relative",
+    "marker": "Density: DensityThreshold"
+  },
+  {
+    "path": "BoringMilliken/DensityThreshold.lean",
+    "declaration": "BoringMilliken.Density.finite_height_threshold_budget",
+    "blob": "5797985ea5bc8f731c67e8a8185b40ebdfea8afa",
+    "status": "relative",
+    "marker": "Density: DensityThreshold"
+  },
+  {
+    "path": "BoringMilliken/DensityThreshold.lean",
+    "declaration": "BoringMilliken.Density.finite_height_threshold",
+    "blob": "5797985ea5bc8f731c67e8a8185b40ebdfea8afa",
+    "status": "relative",
+    "marker": "Density: DensityThreshold"
+  },
+  {
+    "path": "BoringMilliken/DensityThreshold.lean",
+    "declaration": "BoringMilliken.Density.many_large_of_average",
+    "blob": "5797985ea5bc8f731c67e8a8185b40ebdfea8afa",
+    "status": "relative",
+    "marker": "Density: DensityThreshold"
   }
 ]
