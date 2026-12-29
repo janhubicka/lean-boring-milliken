@@ -19,11 +19,13 @@ every line of the manuscript is individually formalized.
 | Poset applications | `PosetWords.DenseCoding.finiteCodingTreeRamsey`, `PosetWords.bigRamsey_universal` | Actual finite coding-preserving embeddings; bounded envelope, word-map factorization, and finite degrees for a countably infinite universal partial order. |
 
 The abstract Ellentuck theorem used in the paper explicitly employs
-non-strict initial segments, as does the implementation. The upstream
-library now formally bridges the stronger proper-prefix A.2(3) convention
-of the book and exposes the full two-sorted theorem with Tychonoff
-closedness. No manuscript statement needs its hypotheses strengthened
-on that account.
+non-strict initial segments, matching both the implementation and the
+printed book (Todorčević, pp. 93–94). The stronger proper-prefix variant
+is an optional sufficient criterion, not a requirement of the book.
+The upstream library also exposes the full two-sorted theorem with
+Tychonoff closedness; its weaker finitization omits the reflexivity and
+transitivity assumptions that the book actually makes (pp. 70–71).
+No manuscript statement needs its hypotheses strengthened on that account.
 
 ## Machine-checked evidence
 

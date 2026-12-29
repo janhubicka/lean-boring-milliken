@@ -15,7 +15,7 @@ rev = "8bd32d6d607590319e5710cc0206c76ed8079b0d"
 [[require]]
 name = "ramsey-space-todorcevic"
 git = "https://github.com/janhubicka/lean-ramsey-space-todorcevic"
-rev = "2f6bbbd7fee7dab5c503d9a2b90e2886dcc83a27"
+rev = "cbe9de967d2b7e404fa9b1e37c5b6d0b941e4474"
 
 [[lean_lib]]
 name = "BoringMilliken"
