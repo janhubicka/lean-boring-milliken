@@ -393,3 +393,17 @@ mixed potential, which have separate proved lemmas. Normalization
 and the Jensen inequality for the uniform mixtures are also checked.
 Specializing these results to the integer branching bounds and the
 actual forest child averages is still pending.
+
+## Poset applications
+
+`PosetWords` and `PosetUniversal` prove the universal partial order on
+ternary words and its explicit order embedding of any bijectively
+enumerated partial order. `PosetSafety` gives the reusable ordered-safe
+monotone binary prescription system, and `PosetBinary` transports it
+to an actual forest when supplied the binary level/edge model.
+`PosetWordSteps`, `PosetEnvelope`, `PosetCodingBlocks`, and
+`PosetRamseyTransfer` check the local comparison identities, bounded
+column marks, dense coding block cover and abstract finite-envelope
+big Ramsey degree transfer. The concrete binary model construction,
+global strong-subtree embedding/cover and coding-scheme assembly are
+still to be completed.

@@ -9259,5 +9259,733 @@
     "blob": "24e4d0df133fe06791887be878dfb5b4ef92cae8",
     "status": "relative",
     "marker": "uniform mixtures and quantitative drift"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.Letter",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.Bit",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.Word",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.L",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.X",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.R",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.letter",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.Prec",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.Upper",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.prec_irrefl",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.prec_trans",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.Preceq",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.preceq_refl",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.preceq_antisymm",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.preceq_trans",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.AllAmalgamation",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.lower",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.upper",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.endpoint_order",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.endpoints_injective",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.letter_le_iff",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.cross_le_iff",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetWords.lean",
+    "declaration": "BoringMilliken.PosetWords.upper_prec_iff",
+    "blob": "80aaa2e7b8893284776f87f5c2cd1c765229c9e8",
+    "status": "verified",
+    "marker": "regular all-amalgamation order and interval identities"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.lowerCut",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.upperCut",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.lowerCut_mono",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.upperCut_mono",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.lowerCut_witness",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.upperCut_witness",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.encode",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.encode_length",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.encode_letter",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.encode_prec_iff",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.encode_injective",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.encode_preceq_iff",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetUniversal.lean",
+    "declaration": "BoringMilliken.PosetWords.universalEmbedding",
+    "blob": "c47d30747c22b42dd67bb4e07b4cda8e11935632",
+    "status": "verified",
+    "marker": "prop:poset-universal"
+  },
+  {
+    "path": "BoringMilliken/PosetSafety.lean",
+    "declaration": "BoringMilliken.MonotoneBits.Boring",
+    "blob": "f415b58286b0c82e3495d01df5ca8131e391431c",
+    "status": "relative",
+    "marker": "obs:poset-safe: monotone partial prescription construction"
+  },
+  {
+    "path": "BoringMilliken/PosetSafety.lean",
+    "declaration": "BoringMilliken.MonotoneBits.safe",
+    "blob": "f415b58286b0c82e3495d01df5ca8131e391431c",
+    "status": "relative",
+    "marker": "obs:poset-safe: monotone partial prescription construction"
+  },
+  {
+    "path": "BoringMilliken/PosetSafety.lean",
+    "declaration": "BoringMilliken.MonotoneBits.insert_safe",
+    "blob": "f415b58286b0c82e3495d01df5ca8131e391431c",
+    "status": "relative",
+    "marker": "obs:poset-safe: monotone partial prescription construction"
+  },
+  {
+    "path": "BoringMilliken/PosetSafety.lean",
+    "declaration": "BoringMilliken.MonotoneBits.system",
+    "blob": "f415b58286b0c82e3495d01df5ca8131e391431c",
+    "status": "relative",
+    "marker": "obs:poset-safe: monotone partial prescription construction"
+  },
+  {
+    "path": "BoringMilliken/PosetSafety.lean",
+    "declaration": "BoringMilliken.MonotoneBits.full_boring_iff",
+    "blob": "f415b58286b0c82e3495d01df5ca8131e391431c",
+    "status": "relative",
+    "marker": "obs:poset-safe: monotone partial prescription construction"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.StarLE",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.star_refl",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.star_trans",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.star_antisymm",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.LexLess",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.star_implies_lex",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.append",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.append_star_iff",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.lowerNode",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.upperNode",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.word_valid",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.word_upper_iff",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.word_cross_iff",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.decode_endpoints",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.decode_word",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.repeat_monotone",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.appendLetterBit",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.appendLetter_monotone",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.orderedSystem",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.boringSystem",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.boringSystem_iff",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinary.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.preserves_reflects",
+    "blob": "d99a04ff5699f73bef61cdc6597fb4c5b464ed4d",
+    "status": "relative",
+    "marker": "obs:poset-safe: binary-level model and conditional ambient forest transport"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.snoc",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.snoc_length",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.letter_snoc_old",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.letter_snoc_last",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.prec_snoc_iff",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.upper_snoc_iff",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.NoCross",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.upper_noCross_iff",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.boring_snoc",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetWordSteps.lean",
+    "declaration": "BoringMilliken.PosetWords.free_split",
+    "blob": "f9ad799a38a2e0b068274aa192dea7fd1104f829",
+    "status": "partial",
+    "marker": "lem:poset-embedding: local word steps"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.Column",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.column",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.first",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.marks",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.zero_marked",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.terminal_marked",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.first_marked",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.marks_card",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.skipped_column",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetEnvelope.lean",
+    "declaration": "BoringMilliken.PosetWords.Envelope.skipped_letter",
+    "blob": "c2410d318fe29876054a4297a7fda4eb941f356f",
+    "status": "partial",
+    "marker": "lem:poset-envelopes: finite marked-column certificate"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.target",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.target_prefix",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.target_ge_length",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.next",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.next_gt",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.target_lt_next",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.boundary",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.boundary_zero",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.boundary_step",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.boundary_strictMono",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingBlocks.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.block_cover",
+    "blob": "1c570e0aeaa0219ca784e45f358206bce9bed724",
+    "status": "partial",
+    "marker": "thm:poset-coding: dense block selection"
+  },
+  {
+    "path": "BoringMilliken/EnvelopeColour.lean",
+    "declaration": "BoringMilliken.envelope_colour_bound",
+    "blob": "21b25c385c4c437f5fa7c054c11d0d7239480104",
+    "status": "relative",
+    "marker": "thm:poset-brd: finite vector-colour bound"
+  },
+  {
+    "path": "BoringMilliken/PosetRamseyTransfer.lean",
+    "declaration": "BoringMilliken.factorEmbedding",
+    "blob": "a4b50b370a3e3d716c3fd0607d4e44268eb58093",
+    "status": "relative",
+    "marker": "thm:poset-brd: conditional envelope-to-BRD transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetRamseyTransfer.lean",
+    "declaration": "BoringMilliken.factorEmbedding_apply",
+    "blob": "a4b50b370a3e3d716c3fd0607d4e44268eb58093",
+    "status": "relative",
+    "marker": "thm:poset-brd: conditional envelope-to-BRD transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetRamseyTransfer.lean",
+    "declaration": "BoringMilliken.BigRamseyDegreeLE",
+    "blob": "a4b50b370a3e3d716c3fd0607d4e44268eb58093",
+    "status": "relative",
+    "marker": "thm:poset-brd: conditional envelope-to-BRD transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetRamseyTransfer.lean",
+    "declaration": "BoringMilliken.finiteEmbeddings",
+    "blob": "a4b50b370a3e3d716c3fd0607d4e44268eb58093",
+    "status": "relative",
+    "marker": "thm:poset-brd: conditional envelope-to-BRD transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetRamseyTransfer.lean",
+    "declaration": "BoringMilliken.finiteEmbeddings_card",
+    "blob": "a4b50b370a3e3d716c3fd0607d4e44268eb58093",
+    "status": "relative",
+    "marker": "thm:poset-brd: conditional envelope-to-BRD transfer"
+  },
+  {
+    "path": "BoringMilliken/PosetRamseyTransfer.lean",
+    "declaration": "BoringMilliken.bigRamsey_of_envelopes",
+    "blob": "a4b50b370a3e3d716c3fd0607d4e44268eb58093",
+    "status": "relative",
+    "marker": "thm:poset-brd: conditional envelope-to-BRD transfer"
   }
 ]

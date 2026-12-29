@@ -550,3 +550,16 @@ claimed yet. Continue by making the matching Fintype instances and
 the prescription fraction and Jensen hypotheses explicit, then
 identify the forest child averages and telescope before the density
 cone induction and boring transfers.
+
+## Poset applications
+
+The universal all-amalgamation order and embedding, the monotone binary
+ordered-safety construction, local comparison preservation, finite
+column marks, abstract finite-envelope colour transfer, and dense
+coding block cover are now checked. Next construct the actual regular
+two-tree model satisfying `BinaryForestModel`; assemble `PosetWordSteps`
+through strong subtree gaps and unequal-length words; realize the marked
+envelopes geometrically and instantiate `bigRamsey_of_envelopes`.
+For coding trees, construct the lifted schemes on the original forest,
+prove their composition/factorization through the compressed levels,
+and apply the existing extension-scheme Milliken theorem.

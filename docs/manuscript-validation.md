@@ -480,3 +480,42 @@ The generic drift remains an interface, not a proof of
 `lem:grid-amplification` on ambient forest levels. The final specialization
 to integer branching bounds and actual forest child averages needs
 further elaboration work. No new mathematical error was identified.
+
+## Poset applications: first checked layer
+
+- `PosetWords` proves that the reflexive closure of the written L,R
+  witness relation is a partial order, and proves the finite alphabet
+  endpoint identities.
+- `PosetWords.universalEmbedding` proves the exact two-coordinate
+  construction in Proposition `prop:poset-universal` for every
+  bijectively enumerated partial order. No homogeneity assumption is
+  required. It reuses Mathlib's `OrderEmbedding`.
+- `MonotoneBits.system` is a reusable ordered-safe system on
+  finite enumerated partial orders. The safe choice sees only the earlier
+  prescribed bits. `PosetBinary` checks that the binary endpoint model
+  has the required order, its strict comparisons respect lex order, only
+  valid intervals decode, and the repeat-bit and constant-letter maps
+  are monotone. `BinaryForestModel.boringSystem` transports to the
+  actual forest API given a model with the stated level and child
+  equivalences; `preserves_reflects` is the actual one-edge equivalence
+  under those hypotheses. The model's existence is not proved yet.
+- `PosetWordSteps` proves the local boring and free-split comparison
+  identities from the proof of `lem:poset-embedding`. The complete
+  assembly through a strong subtree and unequal word lengths is pending.
+- `PosetWords.Envelope` proves precisely the marked-level bound
+  `1+k+4^k` and that each skipped column repeats a strictly earlier
+  marked column, including the absent-letter symbol. Geometric realization
+  of the marks by a strong subtree is still pending.
+- `bigRamsey_of_envelopes` proves the abstract
+  reduction in `thm:poset-brd`, including range factoring, composition,
+  finiteness of the set of genuine embedding patterns, and the palette
+  bound `|V|^|A|`. The hypotheses are the envelope Ramsey statement and
+  geometric cover, not the desired BRD conclusion. One may index the
+  colour vector directly by embeddings, avoiding the extra symbol.
+- `PosetWords.DenseCoding.block_cover` proves the initial
+  block-cover construction in `thm:poset-coding` with strictly
+  increasing boundaries. Boring scheme transport and the factorization
+  through a selected scheme still require proof.
+
+These additions do not assert the final poset big Ramsey degree or
+coding-tree Ramsey theorems unconditionally.

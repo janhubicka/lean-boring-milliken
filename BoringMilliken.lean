@@ -278,3 +278,12 @@ import BoringMilliken.DensityConeGrid
 import BoringMilliken.DensityGridMixture
 import BoringMilliken.DensityMixedGrid
 import BoringMilliken.DensityUniformGridDrift
+import BoringMilliken.PosetWords
+import BoringMilliken.PosetUniversal
+import BoringMilliken.PosetSafety
+import BoringMilliken.PosetBinary
+import BoringMilliken.PosetWordSteps
+import BoringMilliken.PosetEnvelope
+import BoringMilliken.PosetCodingBlocks
+import BoringMilliken.EnvelopeColour
+import BoringMilliken.PosetRamseyTransfer

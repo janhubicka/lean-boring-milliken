@@ -1,0 +1,114 @@
+import BoringMilliken.PosetWords
+import BoringMilliken.PosetUniversal
+import BoringMilliken.PosetSafety
+import BoringMilliken.PosetBinary
+import BoringMilliken.PosetWordSteps
+import BoringMilliken.PosetEnvelope
+import BoringMilliken.PosetCodingBlocks
+import BoringMilliken.EnvelopeColour
+import BoringMilliken.PosetRamseyTransfer
+
+#print axioms BoringMilliken.PosetWords.Letter
+#print axioms BoringMilliken.PosetWords.Bit
+#print axioms BoringMilliken.PosetWords.Word
+#print axioms BoringMilliken.PosetWords.L
+#print axioms BoringMilliken.PosetWords.X
+#print axioms BoringMilliken.PosetWords.R
+#print axioms BoringMilliken.PosetWords.letter
+#print axioms BoringMilliken.PosetWords.Prec
+#print axioms BoringMilliken.PosetWords.Upper
+#print axioms BoringMilliken.PosetWords.prec_irrefl
+#print axioms BoringMilliken.PosetWords.prec_trans
+#print axioms BoringMilliken.PosetWords.Preceq
+#print axioms BoringMilliken.PosetWords.preceq_refl
+#print axioms BoringMilliken.PosetWords.preceq_antisymm
+#print axioms BoringMilliken.PosetWords.preceq_trans
+#print axioms BoringMilliken.PosetWords.AllAmalgamation
+#print axioms BoringMilliken.PosetWords.lower
+#print axioms BoringMilliken.PosetWords.upper
+#print axioms BoringMilliken.PosetWords.endpoint_order
+#print axioms BoringMilliken.PosetWords.endpoints_injective
+#print axioms BoringMilliken.PosetWords.letter_le_iff
+#print axioms BoringMilliken.PosetWords.cross_le_iff
+#print axioms BoringMilliken.PosetWords.upper_prec_iff
+#print axioms BoringMilliken.PosetWords.lowerCut
+#print axioms BoringMilliken.PosetWords.upperCut
+#print axioms BoringMilliken.PosetWords.lowerCut_mono
+#print axioms BoringMilliken.PosetWords.upperCut_mono
+#print axioms BoringMilliken.PosetWords.lowerCut_witness
+#print axioms BoringMilliken.PosetWords.upperCut_witness
+#print axioms BoringMilliken.PosetWords.encode
+#print axioms BoringMilliken.PosetWords.encode_length
+#print axioms BoringMilliken.PosetWords.encode_letter
+#print axioms BoringMilliken.PosetWords.encode_prec_iff
+#print axioms BoringMilliken.PosetWords.encode_injective
+#print axioms BoringMilliken.PosetWords.encode_preceq_iff
+#print axioms BoringMilliken.PosetWords.universalEmbedding
+#print axioms BoringMilliken.MonotoneBits.Boring
+#print axioms BoringMilliken.MonotoneBits.safe
+#print axioms BoringMilliken.MonotoneBits.insert_safe
+#print axioms BoringMilliken.MonotoneBits.system
+#print axioms BoringMilliken.MonotoneBits.full_boring_iff
+#print axioms BoringMilliken.PosetWords.BinaryNode
+#print axioms BoringMilliken.PosetWords.BinaryNode.StarLE
+#print axioms BoringMilliken.PosetWords.BinaryNode.star_refl
+#print axioms BoringMilliken.PosetWords.BinaryNode.star_trans
+#print axioms BoringMilliken.PosetWords.BinaryNode.star_antisymm
+#print axioms BoringMilliken.PosetWords.BinaryNode.LexLess
+#print axioms BoringMilliken.PosetWords.BinaryNode.star_implies_lex
+#print axioms BoringMilliken.PosetWords.BinaryNode.append
+#print axioms BoringMilliken.PosetWords.BinaryNode.append_star_iff
+#print axioms BoringMilliken.PosetWords.BinaryNode.lowerNode
+#print axioms BoringMilliken.PosetWords.BinaryNode.upperNode
+#print axioms BoringMilliken.PosetWords.BinaryNode.word_valid
+#print axioms BoringMilliken.PosetWords.BinaryNode.word_upper_iff
+#print axioms BoringMilliken.PosetWords.BinaryNode.word_cross_iff
+#print axioms BoringMilliken.PosetWords.BinaryNode.decode_endpoints
+#print axioms BoringMilliken.PosetWords.BinaryNode.decode_word
+#print axioms BoringMilliken.PosetWords.BinaryNode.repeat_monotone
+#print axioms BoringMilliken.PosetWords.BinaryNode.appendLetterBit
+#print axioms BoringMilliken.PosetWords.BinaryNode.appendLetter_monotone
+#print axioms BoringMilliken.PosetWords.BinaryNode.orderedSystem
+#print axioms BoringMilliken.PosetWords.BinaryForestModel
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.boringSystem
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.boringSystem_iff
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.preserves_reflects
+#print axioms BoringMilliken.PosetWords.snoc
+#print axioms BoringMilliken.PosetWords.snoc_length
+#print axioms BoringMilliken.PosetWords.letter_snoc_old
+#print axioms BoringMilliken.PosetWords.letter_snoc_last
+#print axioms BoringMilliken.PosetWords.prec_snoc_iff
+#print axioms BoringMilliken.PosetWords.upper_snoc_iff
+#print axioms BoringMilliken.PosetWords.NoCross
+#print axioms BoringMilliken.PosetWords.upper_noCross_iff
+#print axioms BoringMilliken.PosetWords.boring_snoc
+#print axioms BoringMilliken.PosetWords.free_split
+#print axioms BoringMilliken.PosetWords.Envelope.Column
+#print axioms BoringMilliken.PosetWords.Envelope.column
+#print axioms BoringMilliken.PosetWords.Envelope.first
+#print axioms BoringMilliken.PosetWords.Envelope.marks
+#print axioms BoringMilliken.PosetWords.Envelope.zero_marked
+#print axioms BoringMilliken.PosetWords.Envelope.terminal_marked
+#print axioms BoringMilliken.PosetWords.Envelope.first_marked
+#print axioms BoringMilliken.PosetWords.Envelope.marks_card
+#print axioms BoringMilliken.PosetWords.Envelope.skipped_column
+#print axioms BoringMilliken.PosetWords.Envelope.skipped_letter
+#print axioms BoringMilliken.PosetWords.DenseCoding
+#print axioms BoringMilliken.PosetWords.DenseCoding.target
+#print axioms BoringMilliken.PosetWords.DenseCoding.target_prefix
+#print axioms BoringMilliken.PosetWords.DenseCoding.target_ge_length
+#print axioms BoringMilliken.PosetWords.DenseCoding.next
+#print axioms BoringMilliken.PosetWords.DenseCoding.next_gt
+#print axioms BoringMilliken.PosetWords.DenseCoding.target_lt_next
+#print axioms BoringMilliken.PosetWords.DenseCoding.boundary
+#print axioms BoringMilliken.PosetWords.DenseCoding.boundary_zero
+#print axioms BoringMilliken.PosetWords.DenseCoding.boundary_step
+#print axioms BoringMilliken.PosetWords.DenseCoding.boundary_strictMono
+#print axioms BoringMilliken.PosetWords.DenseCoding.block_cover
+#print axioms BoringMilliken.envelope_colour_bound
+#print axioms BoringMilliken.factorEmbedding
+#print axioms BoringMilliken.factorEmbedding_apply
+#print axioms BoringMilliken.BigRamseyDegreeLE
+#print axioms BoringMilliken.finiteEmbeddings
+#print axioms BoringMilliken.finiteEmbeddings_card
+#print axioms BoringMilliken.bigRamsey_of_envelopes

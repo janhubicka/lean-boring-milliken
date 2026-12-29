@@ -1347,3 +1347,24 @@ This remains the recovered reduced-import replay, not an ordinary full
 Lake build. The generic drift and uniform-mixture probability estimates
 are checked. Elaboration of the final specialization to the actual
 forest levels remains incomplete; no unfinished proof is included.
+
+## Poset application, first checked layer (2026-12-29)
+
+Nine new exported project modules compile in the recovered pinned-source
+local environment. The aggregate replay checked 2077 modules (zero
+failed or blocked). The complete CheckCore audit contains 2100 axiom
+queries, including all 104 new named declarations, constructors not
+counted separately; the direct report is
+`docs/local-poset-application-axioms.txt`. The axiom report checker,
+exact source linkage for 1427 declarations, project source hygiene for
+289 Lean files, module graph, order-sensitivity and the 13 checker tests
+all pass. Complete report SHA256:
+`c6825a1ddc9ee1f1d4c15e82aa4c9dd13465493ad47c6b2fcaa704830e4fe454`.
+
+This is the recovered reduced-import replay, not an ordinary full Lake
+build. The actual universal-poset encoding is proved. The concrete
+binary-level safety and word identities, local preservation, finite
+envelope certificate, dense block covering and conditional big Ramsey
+transfer are checked. The realization of the binary forest model, the
+global strong-subtree embedding and envelope geometry, and the coding
+scheme lift/factorization and final theorems remain open.
