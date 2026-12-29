@@ -7,6 +7,8 @@ import BoringMilliken.OrderedIndependentDensity
 import BoringMilliken.SchemeDensityFinite
 import BoringMilliken.StrongApproximationDensity
 import BoringMilliken.EmptyStrongApproximationDensity
+import BoringMilliken.SchemeDensityContext
+import BoringMilliken.StrongDensityContext
 
 /-! # Density theorems
 

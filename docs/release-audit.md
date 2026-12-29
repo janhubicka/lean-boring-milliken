@@ -14,7 +14,7 @@ every line of the manuscript is individually formalized.
 | Ellentuck | `OrderedForest.schemeEllentuck_characterization`, `strongEllentuck_characterization` | Both Ramsey/Baire and Ramsey-null/meagre directions. The scheme axioms and closedness are constructed, and the strong-space result uses the exact neighbourhood projection. |
 | Weighted density | `Density.finite_densityHL_explicit`, `infinite_densityHL` | Pruned variable branching, heterogeneous bounds, normalized random-walk density and selected levels in the dense level set. The all-unary case is handled separately. |
 | Independent density | `OrderedForest.finite_ordered_independent_densityHL`, `infinite_ordered_independent_densityHL` | Branching bounded on the good forest, not necessarily on the entire ambient forest. |
-| One-step density | `schemeDensity_finite`, `schemeDensity_infinite`, `strongApproximationDensity_finite`, `strongApproximationDensity_infinite` | Independence, positive density, appropriate finite or infinite dense level sets and protected prefix. Scheme density uses the event pulled back along the actual selected good product. Strong density uses the explicit finite approximation bijection; the empty prefix has its own endpoints. |
+| One-step density | `SchemeDensityContext.finite`, `SchemeDensityContext.infinite`, `strongApproximationDensity_finite`, `strongApproximationDensity_infinite` | Independence, positive density, appropriate finite or infinite dense level sets and protected prefix. Both scheme and strong density use the explicit bijections with actual one-step approximations; the empty prefix has its own endpoints. |
 | Dependent density obstruction | `Examples.right_density_counterexample` | Actual binary forest, half random-walk mass, no all-red second frontier; not merely a finite abstract safety example. |
 | Poset applications | `PosetWords.DenseCoding.finiteCodingTreeRamsey`, `PosetWords.bigRamsey_universal` | Actual finite coding-preserving embeddings; bounded envelope, word-map factorization, and finite degrees for a countably infinite universal partial order. |
 
@@ -65,20 +65,42 @@ successor-indexed dimension. The old incremental README and validation
 narrative have been archived rather than deleted. The manifest now pins
 the upstream Ramsey-space release-audit revision.
 
+### Final API pass
+
+The protected scheme-density context packages the ambient scheme, compatible
+finite prefix and common cut. `readoutEquiv` identifies the disjoint union
+of selected good level products with the actual one-step extension space;
+`readout_level` identifies its exact last level. Consequently
+`eventDensity` measures an event of actual approximations without a
+user-supplied tuple event or readout premise. The finite quantitative,
+finite on infinite levels and infinite conclusions retain their original
+bounds and protected-prefix guarantees. The strong density API already
+uses finite approximation events; named strong-prefix and empty-prefix
+branching bounds avoid spelling out the cone forest.
+
+The local recovered build now checks 2,198 modules (383 production modules
+in this library), 2,936 named core axiom queries and the three abstract
+Ellentuck queries. The environment audit checks 10,464 BoringMilliken,
+389 RamseySpace and 641 Milliken declarations, with no unexpected axioms
+or unsafe declarations. The current upstream RamseySpace clean workflow
+at `cbe9de967d2b7e404fa9b1e37c5b6d0b941e4474` passed. The locally
+recovered dependencies do not constitute a clean Git/Lake checkout and
+cannot pass the dependency-HEAD check; independent clean CI remains the
+release gate.
+
 Remaining release checks:
 
 1. Verify both clean, pinned Lake CI workflows at the final immutable
    revisions and replay downstream integrations with the chosen dependency
    pins. Do not tag until these are green.
-2. Finish independent adversarial statement-by-statement review of
-   relative markers, especially the scheme-density pullback interface
-   and the finite-to-infinite coding-tree envelopes. A named axiom report
-   is not a proof of correspondence to prose.
-3. Improve the application ergonomics of long protected-density signatures:
-   expose a reusable context carrying the selected good forest and its
-   readout, rather than asking users to spell out the construction.
-   The current facade and smoke tests are the first nonbreaking API pass.
-4. Confirm the software citation author list (collective contributor credit
+2. Retain the relative markers for representation transports, in particular
+   the relative strong approximation space. The finite coding-tree theorem
+   quantifies over actual coding-preserving finite word embeddings; the
+   envelope theorem gives the stated height bound with a genuine
+   finite subscheme of the original scheme. The scheme-density readout
+   correspondence is now an explicit equivalence. A named axiom report
+   alone does not establish correspondence to prose.
+3. Confirm the software citation author list (collective contributor credit
    in CITATION.cff pending approval), select stable release tags, and update
    manuscript URLs only after the release revisions are fixed.
 

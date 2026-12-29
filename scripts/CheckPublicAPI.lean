@@ -31,3 +31,13 @@ example (k d b : Nat) (ε : ℝ) (hb : 0 < b) (hε : 0 < ε) (hε' : ε ≤ 1) :
 #check BoringMilliken.OrderedForest.strongApproximationDensity_infinite
 #check BoringMilliken.Density.finite_densityHL_explicit
 #check BoringMilliken.PosetWords.bigRamsey_universal
+
+-- The scheme API takes a set of actual one-step approximations, not a
+-- separate tuple event family nor a proof that its readout lies in the set.
+#check OrderedForest.SchemeDensityContext.readoutEquiv
+#check OrderedForest.SchemeDensityContext.eventDensity
+#check OrderedForest.SchemeDensityContext.finite
+#check OrderedForest.SchemeDensityContext.finite_infinite_levels
+#check OrderedForest.SchemeDensityContext.infinite
+#check OrderedForest.StrongStepBranchingBound
+#check OrderedForest.StrongRootBranchingBound

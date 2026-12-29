@@ -1,3 +1,5 @@
+import BoringMilliken.SchemeDensityContext
+import BoringMilliken.StrongDensityContext
 import BoringMilliken.DefaultStrongUniqueness
 import BoringMilliken.OneRightCounterexample
 import BoringMilliken.PosetEndpointCriterion
@@ -3303,3 +3305,28 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.Examples.right_density_counterexample
 
 #print axioms BoringMilliken.OrderedForest
+
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.forest
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.BranchingBound
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.tailLevel
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.tupleEquiv
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.ambientTuple
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.readout
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.readout_mem
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.readout_surjective
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.readout_block
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.readout_injective
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.readout_level
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.readoutEquiv
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.pullback
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.eventDensity
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.finite
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.finite_infinite_levels
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.infinite
+#print axioms BoringMilliken.OrderedForest.strongStepArity
+#print axioms BoringMilliken.OrderedForest.strongStepGoodForest
+#print axioms BoringMilliken.OrderedForest.StrongStepBranchingBound
+#print axioms BoringMilliken.OrderedForest.strongRootGoodForest
+#print axioms BoringMilliken.OrderedForest.StrongRootBranchingBound
+#print axioms BoringMilliken.OrderedForest.SchemeDensityContext.mem_pullback

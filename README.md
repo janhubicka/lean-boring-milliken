@@ -49,7 +49,7 @@ the main application-facing declarations are:
 | Milliken for boring strong products | `OrderedForest.strongMilliken_finite`, `strongMilliken_global` |
 | Ellentuck characterization | `OrderedForest.schemeEllentuck_characterization`, `strongEllentuck_characterization` |
 | General random-walk density HL | `Density.finite_densityHL_explicit`, `Density.infinite_densityHL` |
-| Quantitative one-step scheme density | `OrderedForest.schemeDensity_finite`, `schemeDensity_infinite` |
+| Quantitative one-step scheme density | `OrderedForest.SchemeDensityContext.finite`, `infinite` |
 | Quantitative one-step strong density | `OrderedForest.strongApproximationDensity_finite`, `strongApproximationDensity_infinite` |
 | Finite coding-tree Ramsey | `PosetWords.DenseCoding.finiteCodingTreeRamsey` |
 | Finite big Ramsey degrees | `PosetWords.bigRamsey_universal`, `bigRamsey_allAmalgamation` |
@@ -60,6 +60,15 @@ dimensional ordered forest with an arbitrary boring system can use
 arbitrary dependent boring systems; the one-level density theorems
 explicitly assume independence and bounded branching of the relevant
 cone forests.
+
+For one-step scheme density, construct an `O.SchemeDensityContext B n m`
+from a compatible finite prefix, ambient scheme, common cut, independence
+and positive dimension. Its `eventDensity V j` is the density of an
+actual scheme event at selected tail level `j`. The finite and infinite
+theorems require only this density and the context's `BranchingBound`.
+The corresponding strong-subtree bounds are named
+`StrongStepBranchingBound` and `StrongRootBranchingBound`.
+Older, lower-level tuple interfaces remain available.
 
 See [the public API smoke tests](scripts/CheckPublicAPI.lean) for concrete
 Lean signatures and [the manuscript correspondence](docs/manuscript-validation.md)
