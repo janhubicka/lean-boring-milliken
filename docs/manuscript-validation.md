@@ -749,3 +749,25 @@ Remaining manuscript correspondence: assemble the full intrinsic
 one-step approximation / selected-cone equivalence and the full
 root-extension tuple comparison for arbitrary root sets; the stronger
 poset induced-system identification remains open.
+
+
+## Intrinsic strong one-step density and arbitrary-root refinements
+
+- RootSetRefinement proves the actual boring root-extension bijection,
+  including preservation and reflection of boring tuples.
+- RootSetEndpointTuples and RootSetTupleMap give both directions between
+  boring cone tuples and boring endpoint maps on exactly the chosen root
+  set, with exact endpoint images.
+- StrongOneStepDensity reads the entire next source level of an actual
+  boring strong product. IntrinsicStrongDensity proves containment of
+  every such extension in the dense family for finite and infinite
+  heights, including finite height on infinitely many dense levels.
+  No density assumption is made on any infinite continuation.
+- EmptyStrongDensity gives the same readout for the empty prefix.
+  StrongStepApproximation proves that the unchanged prefix and the
+  entire next level determine the finite approximation.
+
+Remaining representation work: realize every good cone tuple as an
+intrinsic one-step approximation over the fixed prefix and explicitly
+assemble the original-forest finite-carrier crosswalk; the stronger
+poset induced-system identification remains separate.

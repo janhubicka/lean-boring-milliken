@@ -53,7 +53,7 @@ theorem graftFiniteCones_rangeSubscheme_iff {k m l s : Nat} {f : O.FullScheme B}
     f.rebaseTail_levels m s hf j
   have hjm (j : Nat) (hj : s≤f.levels j) : m≤j := by
     by_contra hn
-    have hbad := f.finish_lt_source (show j<m by omega)
+    have hbad := f.finish_lt_source (show j < m by omega)
     rw [← hf] at hbad
     omega
   constructor
@@ -70,7 +70,7 @@ theorem graftFiniteCones_rangeSubscheme_iff {k m l s : Nat} {f : O.FullScheme B}
       rw [show m+(j-m)=j by omega] at hh
       omega
     · intro i j hlo hhi
-      have hmj : m+j<m+l := by have := j.isLt; omega
+      have hmj : m+j < m+l := by have := j.isLt; omega
       have h := h.respects ⟨n+i,by omega⟩ ⟨m+j,hmj⟩
       change (c.block ⟨n+i,by omega⟩).source ≤ (f.block (m+j)).finish →
         (f.block (m+j)).finish ≤ (c.block ⟨n+i,by omega⟩).finish →

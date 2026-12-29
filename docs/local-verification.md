@@ -1602,3 +1602,26 @@ density refinements at all heights are checked, as is composition
 into the original selected strong product. The separate correspondence
 with every intrinsic strong one-step approximation and the complete
 arbitrary-root extension tuple comparison remains to be assembled.
+
+## Intrinsic strong one-step density and public CI (2026-12-29)
+
+The recovered pinned Lean replay checked 2174 reachable modules with
+zero failures or blocks. CheckCore has 2767 direct queries, including
+40 new queries in scripts/CheckIntrinsicDensityAxioms.lean. The new
+report is docs/local-intrinsic-density-axioms.txt
+(SHA-256 63cf8fe505985438f628aeffd7e94af68217e3cbfa6a45d13d56a3fbd4bbd445).
+The manifest has 2094 directly audited exact-source entries. The
+new declarations depend only on ordinary Lean axioms.
+
+The root-extension comparison, both endpoint-map/tuple directions,
+the actual next-level containment at all heights and for the empty
+prefix, and uniqueness of the finite approximation are checked. The
+remaining representation work is realization over the fixed intrinsic
+prefix and the original-forest finite-approximation crosswalk.
+
+The first public full Lake run (52603458476) failed at unspaced
+comparisons in SchemeAmalgamation and SchemeTailRebase: full Mathlib
+interpreted the token `<m` as matroid notation. The comparisons in
+these files and FiniteSchemeTail are now spaced. The recovered replay
+is not a substitute for the full public CI run; the new commit must
+pass the ordinary Lake gate before claiming release-grade verification.

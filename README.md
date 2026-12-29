@@ -20,7 +20,9 @@ a full build of the exported library, all manuscript-linked declaration names
 and source blobs, and each transitive `#print axioms` result. Only `propext`,
 `Classical.choice` and `Quot.sound` are accepted. For the latest compression
 and witness-lifting additions, local replay used reduced-import Mathlib
-facades; a standard full Lake build of the current snapshot remains to be run.
+facades; the first public full Lake build exposed Mathlib notation collisions in
+three unspaced comparisons; these are corrected and the next public run
+will check the entire pinned build.
 See `docs/local-verification.md` for the precise boundary.
 
 ## Reusable interfaces
@@ -444,9 +446,16 @@ several in a single component. RootSetDensityGraft gives exact selected
 carrier membership after completion and protected grafting;
 RootSetDensity proves finite and infinite density refinements on these
 cones. ProtectedDensityComposition transfers the protected prefix and
-dense readout to the original strong forest. The strong case is checked
-in the cone representation; the separate identification of all intrinsic
-one-step approximations with that representation remains to be assembled.
+dense readout to the original strong forest. RootSetRefinement gives
+the actual root-extension bijection and preservation/reflection of boring
+tuples. RootSetEndpointTuples and RootSetTupleMap identify jointly
+boring partial endpoint maps and cone tuples, including their exact images.
+StrongOneStepDensity and IntrinsicStrongDensity cover the entire actual
+next source level of every intrinsic extension at the original bounds;
+EmptyStrongDensity handles the empty prefix, and StrongStepApproximation
+proves uniqueness from the prefix and new level. The remaining crosswalk is
+the realization of every good tuple over a fixed intrinsic prefix and the
+explicit original-forest finite-approximation identification.
 The finite threshold selection inequality is checked by the geometric
 alternative rather than the rank-integral proof.
 

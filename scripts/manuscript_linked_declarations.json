@@ -6589,42 +6589,42 @@
   {
     "path": "BoringMilliken/SchemeAmalgamation.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_of_matching_tails",
-    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "blob": "9156c6b12e75b2b991de2ff452e6f6c45f451cc8",
     "status": "relative",
     "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
   },
   {
     "path": "BoringMilliken/SchemeAmalgamation.lean",
     "declaration": "BoringMilliken.OrderedForest.schemeAmalgamation_nonempty",
-    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "blob": "9156c6b12e75b2b991de2ff452e6f6c45f451cc8",
     "status": "relative",
     "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
   },
   {
     "path": "BoringMilliken/SchemeAmalgamation.lean",
     "declaration": "BoringMilliken.OrderedForest.schemeAmalgamation_refine_eq",
-    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "blob": "9156c6b12e75b2b991de2ff452e6f6c45f451cc8",
     "status": "relative",
     "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
   },
   {
     "path": "BoringMilliken/SchemeAmalgamation.lean",
     "declaration": "BoringMilliken.OrderedForest.schemeAmalgamation_refine",
-    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "blob": "9156c6b12e75b2b991de2ff452e6f6c45f451cc8",
     "status": "relative",
     "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
   },
   {
     "path": "BoringMilliken/SchemeAmalgamation.lean",
     "declaration": "BoringMilliken.OrderedForest.schemeIsMetricallyClosed",
-    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "blob": "9156c6b12e75b2b991de2ff452e6f6c45f451cc8",
     "status": "relative",
     "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
   },
   {
     "path": "BoringMilliken/SchemeAmalgamation.lean",
     "declaration": "BoringMilliken.OrderedForest.schemeFusionComplete",
-    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "blob": "9156c6b12e75b2b991de2ff452e6f6c45f451cc8",
     "status": "relative",
     "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
   },
@@ -7492,98 +7492,98 @@
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.tailBlock",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.tailBlock_recover",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.tailBlock_source",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.tailBlock_finish",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.rebaseTail",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.rebaseTail_recover",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.rebaseTail_levels",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FullScheme.rebaseTail_mono",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftCones",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftCones_block_prefix",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftCones_block_tail",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftCones_prefix",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftCones_rebaseTail",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
   {
     "path": "BoringMilliken/SchemeTailRebase.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftCones_rangeSubscheme",
-    "blob": "5c763f78973b307f67709fb8b8da568ca03ef143",
+    "blob": "74ec3069c824cc48cc3a0ff07d2cd699926da8e2",
     "status": "relative",
     "marker": "Tail correspondence and A.4 of boring extension schemes"
   },
@@ -8017,28 +8017,28 @@
   {
     "path": "BoringMilliken/FiniteSchemeTail.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones",
-    "blob": "7b55cb55b780d6a92fed55d424a9c2c858eec336",
+    "blob": "e00bd2999c5b7a5b8e83c6447da6e517456f72a2",
     "status": "relative",
     "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
   },
   {
     "path": "BoringMilliken/FiniteSchemeTail.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_prefix",
-    "blob": "7b55cb55b780d6a92fed55d424a9c2c858eec336",
+    "blob": "e00bd2999c5b7a5b8e83c6447da6e517456f72a2",
     "status": "relative",
     "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
   },
   {
     "path": "BoringMilliken/FiniteSchemeTail.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_tail",
-    "blob": "7b55cb55b780d6a92fed55d424a9c2c858eec336",
+    "blob": "e00bd2999c5b7a5b8e83c6447da6e517456f72a2",
     "status": "relative",
     "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
   },
   {
     "path": "BoringMilliken/FiniteSchemeTail.lean",
     "declaration": "BoringMilliken.OrderedForest.FiniteScheme.graftFiniteCones_rangeSubscheme_iff",
-    "blob": "7b55cb55b780d6a92fed55d424a9c2c858eec336",
+    "blob": "e00bd2999c5b7a5b8e83c6447da6e517456f72a2",
     "status": "relative",
     "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
   },
@@ -14376,5 +14376,285 @@
     "blob": "511245c566fccfa43a20b1e706038db5433e4bb2",
     "status": "verified",
     "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetRefinementMap",
+    "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetRefinementMap_boring",
+    "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetRefinementMap_total",
+    "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetRefinementMap_injective",
+    "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetRefinementMap_image_iff",
+    "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetRefinementEquiv",
+    "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetRefinementTuple",
+    "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetRefinementTuple_boring_iff",
+    "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetRefinement.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetRefinementTuple_ambient",
+    "blob": "5ab0a7888dbb8208ac3e9d098323eec8aa1ef07e",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetEndpointTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetFree_root_mem",
+    "blob": "f002b79b7ee411d36a714c3cb60b2897febac72b",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetEndpointTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetFree_root_surjective",
+    "blob": "f002b79b7ee411d36a714c3cb60b2897febac72b",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetEndpointTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetProduct_endpoint",
+    "blob": "f002b79b7ee411d36a714c3cb60b2897febac72b",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetEndpointTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetEndpoint_product",
+    "blob": "f002b79b7ee411d36a714c3cb60b2897febac72b",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetEndpointTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetEndpoint_good",
+    "blob": "f002b79b7ee411d36a714c3cb60b2897febac72b",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetEndpointTuples.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetEndpoint_good_image",
+    "blob": "f002b79b7ee411d36a714c3cb60b2897febac72b",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/StrongOneStepDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.boundaryRootSet",
+    "blob": "508724b629c413ec353b0a5408e0600fe9eda9f2",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/StrongOneStepDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.mem_boundaryRootSet",
+    "blob": "508724b629c413ec353b0a5408e0600fe9eda9f2",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/StrongOneStepDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongBoundary_domain",
+    "blob": "508724b629c413ec353b0a5408e0600fe9eda9f2",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/StrongOneStepDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensityAt_endpoint",
+    "blob": "508724b629c413ec353b0a5408e0600fe9eda9f2",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/StrongOneStepDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensityAt_strongStep",
+    "blob": "508724b629c413ec353b0a5408e0600fe9eda9f2",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.boundaryRootSet_positive",
+    "blob": "0b4c49acd323faea18a0d483c72eac4743b1cd8d",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedStep_finite_level",
+    "blob": "0b4c49acd323faea18a0d483c72eac4743b1cd8d",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedStep_infinite_level",
+    "blob": "0b4c49acd323faea18a0d483c72eac4743b1cd8d",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.StrongStepIn",
+    "blob": "0b4c49acd323faea18a0d483c72eac4743b1cd8d",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensity_finite_readout",
+    "blob": "0b4c49acd323faea18a0d483c72eac4743b1cd8d",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensity_infinite_readout",
+    "blob": "0b4c49acd323faea18a0d483c72eac4743b1cd8d",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensity_finite_intrinsic",
+    "blob": "0b4c49acd323faea18a0d483c72eac4743b1cd8d",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensity_infinite_intrinsic",
+    "blob": "0b4c49acd323faea18a0d483c72eac4743b1cd8d",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/IntrinsicStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensity_finite_intrinsic_infinite_levels",
+    "blob": "0b4c49acd323faea18a0d483c72eac4743b1cd8d",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.StrongRootIn",
+    "blob": "3ecc46c2fa4f5f6543563b9e6a6de1a01ead91f9",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.independentLevelGood_root",
+    "blob": "3ecc46c2fa4f5f6543563b9e6a6de1a01ead91f9",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.independentDensity_finite_root_readout",
+    "blob": "3ecc46c2fa4f5f6543563b9e6a6de1a01ead91f9",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.independentDensity_infinite_root_readout",
+    "blob": "3ecc46c2fa4f5f6543563b9e6a6de1a01ead91f9",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_empty_prefix",
+    "blob": "3ecc46c2fa4f5f6543563b9e6a6de1a01ead91f9",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.infinite_ordered_independent_densityHL_empty_prefix",
+    "blob": "3ecc46c2fa4f5f6543563b9e6a6de1a01ead91f9",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/EmptyStrongDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.finite_ordered_independent_densityHL_infinite_levels_empty_prefix",
+    "blob": "3ecc46c2fa4f5f6543563b9e6a6de1a01ead91f9",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/StrongStepApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.vectorApprox_succ_eq_of_sourceLevel",
+    "blob": "523d3da4f4039dabd76d60d1a3c22793af664ca0",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/StrongStepApproximation.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongStep_approx_eq",
+    "blob": "523d3da4f4039dabd76d60d1a3c22793af664ca0",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetTupleMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetProduct_map",
+    "blob": "987fb5e50a860349f59ec529f6192b0068f6323c",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
+  },
+  {
+    "path": "BoringMilliken/RootSetTupleMap.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetGood_map",
+    "blob": "987fb5e50a860349f59ec529f6192b0068f6323c",
+    "status": "verified",
+    "marker": "intrinsic strong approximation and root-set refinement geometry"
   }
 ]

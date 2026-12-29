@@ -350,3 +350,10 @@ import BoringMilliken.RootSetConeForest
 import BoringMilliken.RootSetDensityGraft
 import BoringMilliken.RootSetDensity
 import BoringMilliken.ProtectedDensityComposition
+import BoringMilliken.RootSetRefinement
+import BoringMilliken.RootSetEndpointTuples
+import BoringMilliken.StrongOneStepDensity
+import BoringMilliken.IntrinsicStrongDensity
+import BoringMilliken.EmptyStrongDensity
+import BoringMilliken.StrongStepApproximation
+import BoringMilliken.RootSetTupleMap

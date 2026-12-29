@@ -61,7 +61,7 @@ theorem rebaseTail_mono {g : O.FullScheme B} (hg : g.RangeSubscheme f)
     obtain ⟨j,hj⟩ := hg.levels (r+k)
     have hjm : m ≤ j := by
       by_contra hn
-      have hbad := f.finish_lt_source (show j<m by omega)
+      have hbad := f.finish_lt_source (show j < m by omega)
       have hle := (g.source_strict.monotone (show r≤r+k by omega)).trans (g.source_le_finish (r+k))
       rw [← hsf, hsg, ← hj] at hbad
       exact (not_lt_of_ge hle) hbad
@@ -175,7 +175,7 @@ theorem graftCones_rangeSubscheme {m s : Nat} {f : O.FullScheme B}
         exact a.graftCones_block_tail s hs g (k-n)
       have hjm : m ≤ j := by
         by_contra hn
-        have hbad := f.finish_lt_source (show j<m by omega)
+        have hbad := f.finish_lt_source (show j < m by omega)
         rw [← hf] at hbad
         rw [he,O.blockFromCones_source] at hlo
         omega

@@ -53,7 +53,7 @@ theorem rangeSubscheme_of_matching_tails {n r m p : Nat}
       exact FiniteScheme.respects_of_prefix ha ⟨k,hk⟩ j hs ht
     · have hjm : m≤j := by
         by_contra hn
-        have hb := g.finish_lt_source (show j<m by omega)
+        have hb := g.finish_lt_source (show j < m by omega)
         rw [← hg] at hb
         exact (not_lt_of_ge ((hafter (by omega)).trans hs)) hb
       have hblock : f.block (r+(j-m)) = g.block j := by
