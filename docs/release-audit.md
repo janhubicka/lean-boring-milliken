@@ -78,8 +78,9 @@ bounds and protected-prefix guarantees. The strong density API already
 uses finite approximation events; named strong-prefix and empty-prefix
 branching bounds avoid spelling out the cone forest.
 
-The reconciled manuscript snapshot has 296 anchors (144 verified, 152
-relative, including two upstream links, no partial). Every anchor has a
+The reconciled manuscript snapshot, after the final marker-only review,
+has 296 anchors (176 verified, 120 relative, including two upstream
+links, no partial). Every anchor has a
 matching direct axiom query and a checked exact source blob. The patch
 applies to the supplied manuscript without whitespace errors; the
 manuscript itself is not checked into the formalization repository.

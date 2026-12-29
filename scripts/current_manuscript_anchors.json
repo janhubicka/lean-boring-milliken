@@ -1,5 +1,5 @@
 {
-  "manuscript_snapshot_sha256": "177c78ac6aeb56f7d36b680652401d1ec07225581825d51da621bb4f264efe10",
+  "manuscript_snapshot_sha256": "c647d8a5d5b08b725e637dac92c11d0578e9719140874010414bede1a99ffc94",
   "original_library_revision": "410a5aed83568e53d04be8a75c054916c4c34069",
   "original_ramsey_space_revision": "cbe9de967d2b7e404fa9b1e37c5b6d0b941e4474",
   "anchors": [
@@ -184,7 +184,7 @@
       "line": 105,
       "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_unique",
       "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -192,7 +192,7 @@
       "line": 85,
       "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_initialPart_unique",
       "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -200,7 +200,7 @@
       "line": 55,
       "declaration": "BoringMilliken.OrderedForest.default_root_iff",
       "blob": "d08b659b8dff2cd22e976f2e31eb414a736ad8c1",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -208,7 +208,7 @@
       "line": 57,
       "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_boring",
       "blob": "ea06c4f60fc8e439b1a6c446eb98dccc9bc8beee",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -216,7 +216,7 @@
       "line": 46,
       "declaration": "BoringMilliken.OrderedForest.defaultStrongProduct_boundary_default",
       "blob": "ea06c4f60fc8e439b1a6c446eb98dccc9bc8beee",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -312,7 +312,7 @@
       "line": 39,
       "declaration": "BoringMilliken.productStrong_positive",
       "blob": "8e046e6166cf500b65af4b0a0dc5d2d56a3959c5",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -320,7 +320,7 @@
       "line": 16,
       "declaration": "BoringMilliken.productSomewhereDense_positive",
       "blob": "8e046e6166cf500b65af4b0a0dc5d2d56a3959c5",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -328,7 +328,7 @@
       "line": 33,
       "declaration": "BoringMilliken.productDense_positive",
       "blob": "8e046e6166cf500b65af4b0a0dc5d2d56a3959c5",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -336,7 +336,7 @@
       "line": 179,
       "declaration": "BoringMilliken.OrderedForest.strongMilliken_global",
       "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -344,7 +344,7 @@
       "line": 222,
       "declaration": "BoringMilliken.IntrinsicFiniteStrongProduct.boring_approx",
       "blob": "514dafa012e9bf5d9253dd40cad36870dd467f36",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -376,7 +376,7 @@
       "line": 99,
       "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_boring",
       "blob": "3f5260e3e16137db04d8043ee2f9ae22bbd336bf",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -384,7 +384,7 @@
       "line": 109,
       "declaration": "BoringMilliken.OrderedForest.FullScheme.projection_boundary_agrees",
       "blob": "3f5260e3e16137db04d8043ee2f9ae22bbd336bf",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -392,7 +392,7 @@
       "line": 56,
       "declaration": "BoringMilliken.OrderedForest.FiniteScheme.projectionCarrier_approx",
       "blob": "ca3726ff3e609b0edcbb6502e56b618222a62be9",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -400,7 +400,7 @@
       "line": 245,
       "declaration": "BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_iff_rawComposition",
       "blob": "70bdfd25d554c1788484320e50c1c426e61316f5",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -408,7 +408,7 @@
       "line": 124,
       "declaration": "BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_antisymm",
       "blob": "bcf2b6d619a6e56fec14eb1cec3b9d5f3a94f71b",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -416,7 +416,7 @@
       "line": 98,
       "declaration": "BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_iff_rawComposition",
       "blob": "edabbc194d5330eccbd7a0cb7e3f988739afdbeb",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -424,7 +424,7 @@
       "line": 266,
       "declaration": "BoringMilliken.OrderedForest.FullScheme.rawComposition_iff_composition",
       "blob": "70bdfd25d554c1788484320e50c1c426e61316f5",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -432,7 +432,7 @@
       "line": 103,
       "declaration": "BoringMilliken.OrderedForest.schemeMilliken_relative",
       "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -440,7 +440,7 @@
       "line": 143,
       "declaration": "BoringMilliken.OrderedForest.schemeMilliken_direct",
       "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -448,7 +448,7 @@
       "line": 35,
       "declaration": "BoringMilliken.OrderedForest.strongEllentuck",
       "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -456,7 +456,7 @@
       "line": 46,
       "declaration": "BoringMilliken.OrderedForest.strongEllentuck_characterization",
       "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -464,7 +464,7 @@
       "line": 18,
       "declaration": "BoringMilliken.OrderedForest.schemeEllentuck",
       "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -472,7 +472,7 @@
       "line": 41,
       "declaration": "BoringMilliken.OrderedForest.schemeEllentuck_characterization",
       "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -1472,7 +1472,7 @@
       "line": 93,
       "declaration": "BoringMilliken.OrderedForest.schemeFinitization",
       "blob": "ec0f3ce07322847629ef00bd9edef26d254bf9a2",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -1488,7 +1488,7 @@
       "line": 136,
       "declaration": "BoringMilliken.OrderedForest.schemeIsMetricallyClosed",
       "blob": "9156c6b12e75b2b991de2ff452e6f6c45f451cc8",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -1496,7 +1496,7 @@
       "line": 69,
       "declaration": "BoringMilliken.OrderedForest.schemePigeonhole",
       "blob": "4f4a49260daadc31cfd00d963eb96cf4323b2d90",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -1512,7 +1512,7 @@
       "line": 152,
       "declaration": "BoringMilliken.OrderedForest.schemeAbstractRamseySpace",
       "blob": "4f4a49260daadc31cfd00d963eb96cf4323b2d90",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -1520,7 +1520,7 @@
       "line": 25,
       "declaration": "BoringMilliken.OrderedForest.strongNeighborhoodProjection",
       "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -1536,7 +1536,7 @@
       "line": 104,
       "declaration": "BoringMilliken.OrderedForest.strongProjection_image_eq",
       "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -1544,7 +1544,7 @@
       "line": 134,
       "declaration": "BoringMilliken.OrderedForest.strongProjection_cover",
       "blob": "e78c67366b5b226d7ad0aa4fc26d3a2550b29bea",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -1552,7 +1552,7 @@
       "line": 88,
       "declaration": "BoringMilliken.OrderedForest.schemeMilliken",
       "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {
@@ -1560,7 +1560,7 @@
       "line": 46,
       "declaration": "BoringMilliken.finiteColourApproximation",
       "blob": "95dbc84e577dd46681d5c26dd702af4e1160469b",
-      "status": "relative",
+      "status": "verified",
       "audit": "CheckCore"
     },
     {

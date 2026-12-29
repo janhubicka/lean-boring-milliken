@@ -1,9 +1,18 @@
 # Manuscript validation
 
 The last available corrected manuscript snapshot has 296 source-linked
-validation marks: 144 **verified**, 152 **relative**, and no active
+validation marks: 176 **verified**, 120 **relative**, and no active
 **partial** marks. Two links point into the reusable Ramsey-space library.
 These counts include the detail links, not just theorem-level labels.
+The final marker-only review promoted 32 previously conservative relative
+labels to direct verified labels: the principal Halpern–Läuchli, both
+Milliken, and both Ellentuck endpoints, and exact supporting statements.
+The remaining relative markers identify representation and interface
+lemmas, many appearing only in the inline review detail layer. The
+protected strong-density theorem is marked relative to its induced
+ordered forest and linked to the checked composition equivalences.
+This is a distinction of mathematical statement correspondence, not of
+kernel trust or the presence of unfinished proofs.
 The snapshot is the December 29, 22:15:44 manuscript with the validation
 patch applied; it pins the proof source commit
 `410a5aed83568e53d04be8a75c054916c4c34069` and the audited Ramsey-space
