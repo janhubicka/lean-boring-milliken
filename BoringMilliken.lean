@@ -226,3 +226,7 @@ import BoringMilliken.SchemeRangeOrder
 import BoringMilliken.SchemeApproximations
 import BoringMilliken.FiniteSchemeOrder
 import BoringMilliken.SchemeFinitization
+import BoringMilliken.SchemeSplice
+import BoringMilliken.SchemeDepth
+import BoringMilliken.SchemeAmalgamation
+import BoringMilliken.SchemeBlockPaths

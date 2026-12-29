@@ -394,3 +394,16 @@ inside a containing scheme, the exact depth/shift/splice identities,
 and A.3/A.4. The abstract Ellentuck theorem can then be applied to
 the concrete space, and the neighbourhood projection transferred to
 boring strong products. The density section remains deferred.
+
+**Update (depth and amalgamation):** the absolute cut of a finite prefix is
+zero for the empty prefix and its last target plus one otherwise.
+Depth is exactly the index of this cut in the ambient scheme.
+Appending the unchanged tail realizes finite subschemes inside that
+scheme. Both A.3 clauses now compile for the range-ancestor order,
+including actual neighbourhood equality in A.3(2); the upstream
+metric-closedness and fusion-completeness interfaces are proved.
+The range condition for a crossed block is equivalent to its map
+equation along each endpoint's ancestor route. What remains of the
+composition equivalence is the simultaneous basic maps at skipped
+boundaries and the global composition statement. Next use the
+relative projection onto a tail forest and boring HL to prove A.4.

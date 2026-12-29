@@ -265,7 +265,13 @@ See `docs/local-verification.md` for the precise boundary.
   `FiniteSchemeOrder`, and `SchemeFinitization`: finite prefixes, their
   reconstruction and realization, the range-ancestor order, and A.1/A.2
   in the upstream abstraction. The equivalence of the range order with
-  omitted-level composition and the concrete A.3/A.4 remain to be checked.
+  omitted-level composition remains to be checked.
+* `SchemeSplice`, `SchemeDepth`, `SchemeAmalgamation` and
+  `SchemeBlockPaths`: exact depth, relative extension of finite schemes,
+  both A.3 clauses (including neighbourhood equality), metric closedness
+  and fusion completeness for the range order, and blockwise traversal
+  of ambient maps along unique ancestor routes. A.4 and relative
+  strong-product projection remain open.
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 

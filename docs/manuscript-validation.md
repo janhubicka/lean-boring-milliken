@@ -135,3 +135,23 @@ conditions for this order, without assuming A.3 or A.4. The
 correspondence to the composition-of-full-and-basic-maps definition
 in the manuscript is an outstanding obligation, so marks at the
 manuscript's A.2 and partial-order claims are partial.
+
+### Exact depth, relative realization, and amalgamation
+
+`FiniteScheme.hasDepth_iff_cut` identifies the ambient index of the
+next source level with depth, and `FullScheme.extend_at_depth` gives
+an actual infinite subscheme with the prescribed finite prefix.
+`FullScheme.splice` preserves its prefix and the exact chosen tail.
+`schemeAmalgamation_nonempty` proves A.3(1);
+`schemeAmalgamation_refine_eq` proves neighbourhood equality in A.3(2)
+and `schemeAmalgamation_refine` gives the required inclusion.
+`schemeIsMetricallyClosed` and `schemeFusionComplete` prove the actual
+upstream interfaces, not merely an informal reconstruction principle.
+All are for the range-ancestor order. The new
+`ExtensionBlock.respects_iff_traverses` proves the local equivalence
+between the range comparison and the map equation along the unique
+ancestor route of each final node. This is not yet a witness for the
+simultaneous intervening boring basic maps and whole composition.
+Accordingly marks on the manuscript's composition, tail equivalence,
+and A.1--A.3 argument remain partial. Relative strong-product
+projection, A.4, and the final two concrete Ellentuck theorems remain open.

@@ -1114,3 +1114,24 @@ All 922 linked blobs and unique audit commands match. The
 tests and order-sensitivity regression pass. As before this is a
 reduced-import local replay, not a standard Lake build. Density is
 unchanged.
+
+### Scheme depth, splicing, amalgamation and ancestor routes
+
+The recovered, exact pinned RamseySpace `Axioms`, `Closed`, and
+`Fusion` source blobs were checked against their upstream Git object
+IDs. The new four production modules compile in the same local
+reduced-import replay (not a standard Lake build).
+The absolute source cut characterizes depth, and splicing realizes
+any finite subscheme inside its containing infinite scheme.
+Both concrete A.3 clauses, including equality of neighbourhoods
+in the second, metric closedness, and fusion completeness hold
+for the range-ancestor order. Range comparison is equivalent to
+traversing a crossed block along the unique endpoint ancestor
+routes. Simultaneous basic maps, the global composition relation,
+relative strong-product projection and A.4 remain to be proved.
+
+All 32 new named declarations have direct transitive axiom audits
+in `local-scheme-amalgamation-axioms.txt`; only standard axioms occur.
+All 954 exact linked blobs and unique audit commands match. The
+232-module production graph, root-only source hygiene, 13 checker
+tests and order-sensitivity regression pass. Density is unchanged.

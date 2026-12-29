@@ -6452,5 +6452,229 @@
     "blob": "ec0f3ce07322847629ef00bd9edef26d254bf9a2",
     "status": "relative",
     "marker": "full boring schemes, absolute projection, finite approximations and range-order finitization"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.cut",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.cut_zero",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.cut_succ",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.finish_lt_cut",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.source_le_finish",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.source_strict",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.finish_lt_source",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.prefix_cut",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.block_eq_of_prefix_eq",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.splice",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.splice_block_prefix",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.splice_block_tail",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.splice_prefix",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.respects_of_prefix",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_shorter",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeSplice.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.splice_rangeSubscheme",
+    "blob": "969181ba2d0faa3a2ca0bd0e71c5f03b93465110",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeDepth.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.cut_le_of_prefix",
+    "blob": "52ad7c959559fa28b65a4293f0dec344a4ace6cc",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeDepth.lean",
+    "declaration": "BoringMilliken.OrderedForest.FiniteScheme.hasDepth_iff_cut",
+    "blob": "52ad7c959559fa28b65a4293f0dec344a4ace6cc",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeDepth.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.extend_at_depth",
+    "blob": "52ad7c959559fa28b65a4293f0dec344a4ace6cc",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeAmalgamation.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_of_matching_tails",
+    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeAmalgamation.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeAmalgamation_nonempty",
+    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeAmalgamation.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeAmalgamation_refine_eq",
+    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeAmalgamation.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeAmalgamation_refine",
+    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeAmalgamation.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeIsMetricallyClosed",
+    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeAmalgamation.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeFusionComplete",
+    "blob": "71861bb7b7511a71521adf50d6c9cde036d6a316",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeBlockPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.exists_ancestorIndex",
+    "blob": "d54d5b04332a2ea730fa8d292483326c4ab3d838",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeBlockPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.ancestorIndex",
+    "blob": "d54d5b04332a2ea730fa8d292483326c4ab3d838",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeBlockPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.ancestorIndex_spec",
+    "blob": "d54d5b04332a2ea730fa8d292483326c4ab3d838",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeBlockPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.ancestorIndex_unique",
+    "blob": "d54d5b04332a2ea730fa8d292483326c4ab3d838",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeBlockPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.ExtensionBlock.pathAt",
+    "blob": "d54d5b04332a2ea730fa8d292483326c4ab3d838",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeBlockPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.ExtensionBlock.pathAt_ancestor",
+    "blob": "d54d5b04332a2ea730fa8d292483326c4ab3d838",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
+  },
+  {
+    "path": "BoringMilliken/SchemeBlockPaths.lean",
+    "declaration": "BoringMilliken.OrderedForest.ExtensionBlock.respects_iff_traverses",
+    "blob": "d54d5b04332a2ea730fa8d292483326c4ab3d838",
+    "status": "relative",
+    "marker": "full schemes: depth, amalgamation, ancestor paths and closedness"
   }
 ]

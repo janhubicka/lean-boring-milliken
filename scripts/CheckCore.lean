@@ -172,6 +172,10 @@ import BoringMilliken.SchemeRangeOrder
 import BoringMilliken.SchemeApproximations
 import BoringMilliken.FiniteSchemeOrder
 import BoringMilliken.SchemeFinitization
+import BoringMilliken.SchemeSplice
+import BoringMilliken.SchemeDepth
+import BoringMilliken.SchemeAmalgamation
+import BoringMilliken.SchemeBlockPaths
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -1804,3 +1808,35 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.schemeLeFin
 #print axioms BoringMilliken.OrderedForest.schemeLeFin_lowerFinite
 #print axioms BoringMilliken.OrderedForest.schemeFinitization
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.cut
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.cut_zero
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.cut_succ
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.finish_lt_cut
+#print axioms BoringMilliken.OrderedForest.FullScheme.source_le_finish
+#print axioms BoringMilliken.OrderedForest.FullScheme.source_strict
+#print axioms BoringMilliken.OrderedForest.FullScheme.finish_lt_source
+#print axioms BoringMilliken.OrderedForest.FullScheme.prefix_cut
+#print axioms BoringMilliken.OrderedForest.FullScheme.block_eq_of_prefix_eq
+#print axioms BoringMilliken.OrderedForest.FullScheme.splice
+#print axioms BoringMilliken.OrderedForest.FullScheme.splice_block_prefix
+#print axioms BoringMilliken.OrderedForest.FullScheme.splice_block_tail
+#print axioms BoringMilliken.OrderedForest.FullScheme.splice_prefix
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.respects_of_prefix
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.rangeSubscheme_shorter
+#print axioms BoringMilliken.OrderedForest.FullScheme.splice_rangeSubscheme
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.cut_le_of_prefix
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.hasDepth_iff_cut
+#print axioms BoringMilliken.OrderedForest.FullScheme.extend_at_depth
+#print axioms BoringMilliken.OrderedForest.FullScheme.rangeSubscheme_of_matching_tails
+#print axioms BoringMilliken.OrderedForest.schemeAmalgamation_nonempty
+#print axioms BoringMilliken.OrderedForest.schemeAmalgamation_refine_eq
+#print axioms BoringMilliken.OrderedForest.schemeAmalgamation_refine
+#print axioms BoringMilliken.OrderedForest.schemeIsMetricallyClosed
+#print axioms BoringMilliken.OrderedForest.schemeFusionComplete
+#print axioms BoringMilliken.OrderedForest.exists_ancestorIndex
+#print axioms BoringMilliken.OrderedForest.ancestorIndex
+#print axioms BoringMilliken.OrderedForest.ancestorIndex_spec
+#print axioms BoringMilliken.OrderedForest.ancestorIndex_unique
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.pathAt
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.pathAt_ancestor
+#print axioms BoringMilliken.OrderedForest.ExtensionBlock.respects_iff_traverses
