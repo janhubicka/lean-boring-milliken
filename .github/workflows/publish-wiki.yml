@@ -1,0 +1,59 @@
+name: Publish Boring Milliken wiki
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/wiki/**'
+      - '.github/workflows/publish-wiki.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-boring-milliken-wiki
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Publish maintained wiki pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          wiki_url="https://github.com/${GITHUB_REPOSITORY}.wiki.git"
+          wiki="$(mktemp -d)"
+          if ! git ls-remote --exit-code "$wiki_url" HEAD >/dev/null 2>&1; then
+            echo "::notice::The wiki is not initialized or cannot be accessed. Create its first Home page and rerun this workflow."
+            exit 0
+          fi
+          git clone --depth 1 "$wiki_url" "$wiki"
+          # Only replace project-maintained pages. Preserve any unrelated
+          # handwritten pages, including an independently maintained Home.
+          for src in docs/wiki/*.md; do
+            name="$(basename "$src")"
+            dst="$wiki/$name"
+            if [[ -f "$dst" ]] && ! grep -Fq "<!-- managed by docs/wiki/$name -->" "$dst"; then
+              echo "::notice::Preserving independently maintained wiki page $name"
+              continue
+            fi
+            cp "$src" "$dst"
+            git -C "$wiki" add -- "$name"
+          done
+          if git -C "$wiki" diff --cached --quiet; then
+            echo "Wiki is already current."
+            exit 0
+          fi
+          git -C "$wiki" -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Sync wiki from ${GITHUB_SHA}"
+          git -C "$wiki" push origin HEAD

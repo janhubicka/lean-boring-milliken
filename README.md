@@ -70,6 +70,10 @@ The corresponding strong-subtree bounds are named
 `StrongStepBranchingBound` and `StrongRootBranchingBound`.
 Older, lower-level tuple interfaces remain available.
 
+For the theorem statements, model correspondence and usage guide, see
+the [maintained wiki sources](docs/wiki/Home.md) and the
+[GitHub wiki](https://github.com/janhubicka/lean-boring-milliken/wiki).
+
 See [the public API smoke tests](scripts/CheckPublicAPI.lean) for concrete
 Lean signatures and [the manuscript correspondence](docs/manuscript-validation.md)
 for individual source anchors.
