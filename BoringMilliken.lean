@@ -299,3 +299,6 @@ import BoringMilliken.SchemeCompression
 import BoringMilliken.PosetEnvelopeSchedule
 import BoringMilliken.PosetEnvelopeTrace
 import BoringMilliken.PosetEnvelopeCover
+import BoringMilliken.GapPathSampling
+import BoringMilliken.CompressedMapTransport
+import BoringMilliken.PosetCodingPadding

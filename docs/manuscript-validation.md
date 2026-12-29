@@ -533,8 +533,17 @@ further elaboration work. No new mathematical error was identified.
   envelope Ramsey hypothesis remains.
 - `PosetWords.DenseCoding.block_cover` proves the initial
   block-cover construction in `thm:poset-coding` with strictly
-  increasing boundaries. Boring scheme transport and the factorization
-  through a selected scheme still require proof.
+  increasing boundaries.
+- `OrderedForest.compressedFullMapEquiv` and
+  `sampleCompressedAbsolute_image` prove exact two-way transport
+  of full boring maps between any retained levels.
+- `PosetWords.DenseCoding.codingMap_pair` and `paddingMap_word`
+  verify the manuscript's pre-split map and zero padding, including
+  their exact endpoint words. `exists_compressedBasicChoice` proves
+  that composing those maps with a full boring split gives a genuine
+  compressed basic choice with the required endpoint equality.
+  Recursive scheme assembly, the global factorization and the final
+  Ramsey application still require proof.
 
 The poset big Ramsey degree theorem is now proved. The separate
 coding-tree Ramsey theorem and the stronger induced-system

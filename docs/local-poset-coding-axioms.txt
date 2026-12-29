@@ -1,0 +1,44 @@
+'BoringMilliken.LevelEvolution.gapSample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.gapSample_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.LevelEvolution.gapSample_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedTail_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.exists_basicChoice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.compressed_gap_finish' does not depend on any axioms
+'BoringMilliken.OrderedForest.liftCompressedMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.liftCompressedMap_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.sampleCompressedMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.sampleCompressedMap_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.compressedFullMapEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.liftCompressedAbsolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.liftCompressedAbsolute_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.sampleCompressedAbsolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.sampleCompressedAbsolute_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.jump_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.retained_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.suffix' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.target_eq_append' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.suffix_length' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.letterChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.letterChoice_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.suffixMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.suffixMap_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.suffixMap_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.codingMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.paddingMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.codingMap_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.codingMap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.paddingMap_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.codingMapAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.paddingMapAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.compressedChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.compressedChoice_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.DenseCoding.exists_compressedBasicChoice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

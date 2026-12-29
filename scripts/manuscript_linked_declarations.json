@@ -11338,5 +11338,257 @@
     "blob": "cfc5095a3dc7685e480c979487da03e2ff63ec7d",
     "status": "verified",
     "marker": "lem:poset-envelopes and thm:poset-brd: bounded envelope and unconditional transfer"
+  },
+  {
+    "path": "BoringMilliken/GapPathSampling.lean",
+    "declaration": "BoringMilliken.LevelEvolution.gapSample",
+    "blob": "4f1f0bce69546e8c18e226e1d2aad4be9b54df85",
+    "status": "verified",
+    "marker": "reusable generic gap-path sampling"
+  },
+  {
+    "path": "BoringMilliken/GapPathSampling.lean",
+    "declaration": "BoringMilliken.LevelEvolution.gapSample_node",
+    "blob": "4f1f0bce69546e8c18e226e1d2aad4be9b54df85",
+    "status": "verified",
+    "marker": "reusable generic gap-path sampling"
+  },
+  {
+    "path": "BoringMilliken/GapPathSampling.lean",
+    "declaration": "BoringMilliken.LevelEvolution.gapSample_boring",
+    "blob": "4f1f0bce69546e8c18e226e1d2aad4be9b54df85",
+    "status": "verified",
+    "marker": "reusable generic gap-path sampling"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedTail_sample",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.FullExtensionMap.exists_basicChoice",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressed_gap_finish",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.liftCompressedMap",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.liftCompressedMap_image",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.sampleCompressedMap",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.sampleCompressedMap_image",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.compressedFullMapEquiv",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.liftCompressedAbsolute",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.liftCompressedAbsolute_image",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.sampleCompressedAbsolute",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/CompressedMapTransport.lean",
+    "declaration": "BoringMilliken.OrderedForest.sampleCompressedAbsolute_image",
+    "blob": "f9241fee0de018f3aeaa09fd47eb639bf1f24cb0",
+    "status": "verified",
+    "marker": "thm:poset-coding: exact full-map transport on retained levels"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.jump",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.jump_pos",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.retained_eq",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.suffix",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.target_eq_append",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.suffix_length",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.letterChoice",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.letterChoice_image",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.suffixMap",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.suffixMap_tree",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.suffixMap_word",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.codingMap",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.paddingMap",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.codingMap_word",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.codingMap_pair",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.paddingMap_word",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.codingMapAt",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.paddingMapAt",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.compressedChoice",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.compressedChoice_image",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
+  },
+  {
+    "path": "BoringMilliken/PosetCodingPadding.lean",
+    "declaration": "BoringMilliken.PosetWords.DenseCoding.exists_compressedBasicChoice",
+    "blob": "665d99465fd2401f55b4cc162bb46c3a3ffb8127",
+    "status": "verified",
+    "marker": "thm:poset-coding: the coding, padding and compressed basic maps"
   }
 ]

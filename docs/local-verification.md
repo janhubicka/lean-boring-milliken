@@ -1432,3 +1432,25 @@ coverage by the projected finite approximation of height exactly
 infinite universal partial order now follows without any envelope
 hypothesis. The stronger induced-system correspondence and the separate
 coding-tree Ramsey theorem remain to be formalized.
+
+
+## Poset coding trees: exact retained-level map transport (2026-12-29)
+
+The recovered pinned Lean environment compiled 2092 reachable modules
+with zero failures or blocks. CheckCore has 2329 queries, including 36
+new direct queries in `scripts/CheckPosetCodingAxioms.lean`. The latter
+report is `docs/local-poset-coding-axioms.txt` (SHA-256
+`d9184b229ff6832fc1441972d3593a2bda30ef06cebb310f4e32ec7c66706743`).
+The exact-source manifest has 1656 directly audited entries; all 304
+project proof modules are reachable and pass source-integrity checks.
+The axiom-report checks and order-sensitivity regression pass, as do
+the 13 report-checker tests. Only ordinary Lean axioms are recorded.
+
+This is still a recovered reduced-import replay, not an ordinary full
+Lake build. Generic gap-path sampling complements the existing lifting
+construction. Arbitrary full maps on retained levels are equivalent
+to full maps on the corresponding original intervals, with exact
+endpoint indices; the coding block maps and their compressed basic
+composition are proved. The recursive lifted scheme, its global
+factorization, the coding-tree Ramsey theorem, and the stronger
+induced-system correspondence remain pending.

@@ -1,0 +1,40 @@
+import BoringMilliken.GapPathSampling
+import BoringMilliken.CompressedMapTransport
+import BoringMilliken.PosetCodingPadding
+
+#print axioms BoringMilliken.LevelEvolution.gapSample
+#print axioms BoringMilliken.LevelEvolution.gapSample_node
+#print axioms BoringMilliken.LevelEvolution.gapSample_boring
+#print axioms BoringMilliken.OrderedForest.compressedTail_sample
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.exists_basicChoice
+#print axioms BoringMilliken.OrderedForest.compressed_gap_finish
+#print axioms BoringMilliken.OrderedForest.liftCompressedMap
+#print axioms BoringMilliken.OrderedForest.liftCompressedMap_image
+#print axioms BoringMilliken.OrderedForest.sampleCompressedMap
+#print axioms BoringMilliken.OrderedForest.sampleCompressedMap_image
+#print axioms BoringMilliken.OrderedForest.compressedFullMapEquiv
+#print axioms BoringMilliken.OrderedForest.liftCompressedAbsolute
+#print axioms BoringMilliken.OrderedForest.liftCompressedAbsolute_image
+#print axioms BoringMilliken.OrderedForest.sampleCompressedAbsolute
+#print axioms BoringMilliken.OrderedForest.sampleCompressedAbsolute_image
+#print axioms BoringMilliken.PosetWords.DenseCoding.jump
+#print axioms BoringMilliken.PosetWords.DenseCoding.jump_pos
+#print axioms BoringMilliken.PosetWords.DenseCoding.retained_eq
+#print axioms BoringMilliken.PosetWords.DenseCoding.suffix
+#print axioms BoringMilliken.PosetWords.DenseCoding.target_eq_append
+#print axioms BoringMilliken.PosetWords.DenseCoding.suffix_length
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.letterChoice
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.letterChoice_image
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.suffixMap
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.suffixMap_tree
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.suffixMap_word
+#print axioms BoringMilliken.PosetWords.DenseCoding.codingMap
+#print axioms BoringMilliken.PosetWords.DenseCoding.paddingMap
+#print axioms BoringMilliken.PosetWords.DenseCoding.codingMap_word
+#print axioms BoringMilliken.PosetWords.DenseCoding.codingMap_pair
+#print axioms BoringMilliken.PosetWords.DenseCoding.paddingMap_word
+#print axioms BoringMilliken.PosetWords.DenseCoding.codingMapAt
+#print axioms BoringMilliken.PosetWords.DenseCoding.paddingMapAt
+#print axioms BoringMilliken.PosetWords.DenseCoding.compressedChoice
+#print axioms BoringMilliken.PosetWords.DenseCoding.compressedChoice_image
+#print axioms BoringMilliken.PosetWords.DenseCoding.exists_compressedBasicChoice
