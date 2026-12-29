@@ -596,3 +596,12 @@ exponent recursion and branching-budget arithmetic to upgrade this
 existence result to the stated numerical bound; independently construct
 the coherent infinite sequence of selected frontiers. Then close the
 corollaries and independent boring transfers.
+
+
+**Update (explicit quantitative finite density HL).**
+The arithmetic and full finite induction are complete, including the
+sharp unary case and the manuscript's heterogeneous branching
+exponent and ceiling. The arbitrary finite-height conclusion on an
+infinite level set is also checked. Continue with the coherent infinite
+iteration, then correlation, last-level density and independent boring
+transfers.

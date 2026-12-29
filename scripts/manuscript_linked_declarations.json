@@ -12941,5 +12941,180 @@
     "blob": "e4f721029f1d239dec21533754cd038bdc676185",
     "status": "verified",
     "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.branching_factorial_bound",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.nontrivial_sum_le_prod",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.gridGamma_lower_pow",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.densityExponent",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.densityTailExponent",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.densityExponent_two",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.branching_geometric_succ",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.densityExponent_step",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.branching_product_ge_two",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.densityTailExponent_ge_four",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.split_densityExponent_le",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.splitBounds_nontrivial",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.finite_density_budget",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityBoundArithmetic.lean",
+    "declaration": "BoringMilliken.Density.finite_density_budget_large",
+    "blob": "2dad357ab5585b9ea34c72d6f981a527e1b97fd2",
+    "status": "verified",
+    "marker": "thm:density-hl: factorial bound, exponent recursion, split exponent and numerical budgets"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.positive_density_nonempty",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.density_height_one",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.splitDimension_pos",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.density_height_two",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.finite_densityHL_quantitative",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.unary_nodeLevel_subsingleton",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.strongForest_on_levels",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.finite_densityHL_unary",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.densityHLBound",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.finite_densityHL_explicit",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/DensityQuantitative.lean",
+    "declaration": "BoringMilliken.Density.finite_densityHL_explicit_infinite_levels",
+    "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
+    "status": "verified",
+    "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
   }
 ]

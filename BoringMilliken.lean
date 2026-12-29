@@ -325,3 +325,5 @@ import BoringMilliken.DensityRootedCone
 import BoringMilliken.DensityConeGluing
 import BoringMilliken.DensitySplitConeGluing
 import BoringMilliken.DensityFiniteHeight
+import BoringMilliken.DensityBoundArithmetic
+import BoringMilliken.DensityQuantitative

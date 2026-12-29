@@ -1,0 +1,28 @@
+import BoringMilliken.DensityBoundArithmetic
+import BoringMilliken.DensityQuantitative
+
+#print axioms BoringMilliken.Density.branching_factorial_bound
+#print axioms BoringMilliken.Density.nontrivial_sum_le_prod
+#print axioms BoringMilliken.Density.gridGamma_lower_pow
+#print axioms BoringMilliken.Density.densityExponent
+#print axioms BoringMilliken.Density.densityTailExponent
+#print axioms BoringMilliken.Density.densityExponent_two
+#print axioms BoringMilliken.Density.branching_geometric_succ
+#print axioms BoringMilliken.Density.densityExponent_step
+#print axioms BoringMilliken.Density.branching_product_ge_two
+#print axioms BoringMilliken.Density.densityTailExponent_ge_four
+#print axioms BoringMilliken.Density.split_densityExponent_le
+#print axioms BoringMilliken.Density.splitBounds_nontrivial
+#print axioms BoringMilliken.Density.finite_density_budget
+#print axioms BoringMilliken.Density.finite_density_budget_large
+#print axioms BoringMilliken.Density.positive_density_nonempty
+#print axioms BoringMilliken.Density.density_height_one
+#print axioms BoringMilliken.Density.splitDimension_pos
+#print axioms BoringMilliken.Density.density_height_two
+#print axioms BoringMilliken.Density.finite_densityHL_quantitative
+#print axioms BoringMilliken.Density.unary_nodeLevel_subsingleton
+#print axioms BoringMilliken.Density.strongForest_on_levels
+#print axioms BoringMilliken.Density.finite_densityHL_unary
+#print axioms BoringMilliken.Density.densityHLBound
+#print axioms BoringMilliken.Density.finite_densityHL_explicit
+#print axioms BoringMilliken.Density.finite_densityHL_explicit_infinite_levels

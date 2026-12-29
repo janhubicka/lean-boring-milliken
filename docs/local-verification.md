@@ -1515,3 +1515,20 @@ Halpern–Läuchli theorem at every finite height are proved. The
 quantitative bound and the coherent infinite construction are
 separately pending. This is a reduced-import replay, not an ordinary
 Lake build.
+
+## Quantitative uniform finite density HL (2026-12-29)
+
+The recovered pinned Lean replay compiled 2144 reachable modules with
+zero failures or blocks. CheckCore has 2547 queries, including 25 new
+direct queries in `scripts/CheckDensityQuantitativeAxioms.lean`.
+The corresponding report is `docs/local-density-quantitative-axioms.txt`
+(SHA-256 `ffff78fce82d3b5bc1fc2389def1397adf63233e652aa4935d191dd645ea9833`).
+The exact-source manifest has 1874 directly audited entries and 329
+reachable project Lean files. The source hygiene, module graph,
+order-sensitivity and 13 report-checker regression tests passed.
+Only ordinary Lean axioms were recorded.
+
+The full uniform finite theorem with the manuscript's numerical bound,
+including the unary case, is proved. The coherent infinite construction
+and density transfers are still pending. This is a reduced-import
+replay, not an ordinary Lake build.

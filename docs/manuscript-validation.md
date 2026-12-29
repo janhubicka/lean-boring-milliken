@@ -621,3 +621,31 @@ The remaining density HL tasks are the explicit exponent and budget
 arithmetic, the quantitative finite theorem, and the coherent infinite
 iteration. The correlation/last-level corollaries and independent boring
 transfers still need their own end-to-end proofs.
+
+
+## Density validation: the quantitative finite theorem
+
+- `branching_factorial_bound` and `gridGamma_lower_pow` prove the
+  factorial estimate and product lower bound using Mathlib's
+  exponential series (the non-strict estimate suffices).
+- `densityExponent_step` and `split_densityExponent_le` prove the
+  manuscript's exact exponent recursion and split exponent inequality;
+  `densityTailExponent_ge_four` gives the lower bound in the induction.
+- `finite_density_budget` and `finite_density_budget_large` prove
+  the two root-average budgets. In the higher-height case it suffices
+  to use R ≥ (8/ε)^(2M), giving γ R α ≥ (32/3)^M > 12.
+- `density_height_two` packages the positive extension event into
+  an actual strong subtree. `finite_densityHL_quantitative` proves
+  the entire induction with the precise heterogeneous branching exponent.
+  The high-density tail search uses the checked geometric threshold
+  lemma instead of the rank integral.
+- `finite_densityHL_unary` gives the exact trivial bound of k levels
+  when every coordinate has branching bound one.
+- `finite_densityHL_explicit` proves the finite statement with the
+  manuscript's ceiling, and
+  `finite_densityHL_explicit_infinite_levels` includes infinite level sets
+  at finite height.
+
+The infinite-height statement, the full correlation and last-level
+corollaries, and independent boring transfers remain pending. The
+finite-height statement now has no unverified numerical hypothesis.

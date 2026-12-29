@@ -394,11 +394,19 @@ finite density Halpern–Läuchli theorem at every finite height, using a
 common branching cap and a good finite prefix of an infinite strong
 forest; the bound is independent of the chosen level positions.
 
-Remaining: the manuscript's explicit branching/exponent arithmetic and
-quantitative finite bound, infinite coherent induction, the full density
-corollaries and independent boring transfers. The threshold selection
-inequality is checked by the geometric alternative rather than the
-manuscript's rank-integral proof.
+The quantitative finite theorem is now proved as well.
+`DensityBoundArithmetic` uses Mathlib's exponential-series bound for the
+factorial estimate, proves the exact exponent recursion and the
+worst-case split exponent, and verifies both numerical budgets.
+`DensityQuantitative` proves the full finite statement as
+`finite_densityHL_explicit`, including the unary bound N_k = k and
+the ceiling of (8/ε)^E_k for nontrivial branching. The finite-prefix
+conclusion also applies on infinite sets of levels.
+
+Remaining: the infinite coherent induction, the full density
+corollaries and independent boring transfers. The finite threshold
+selection inequality is checked by the geometric alternative rather
+than the manuscript's rank-integral proof.
 
 ## Poset applications
 
