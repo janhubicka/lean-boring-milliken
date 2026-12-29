@@ -254,3 +254,4 @@ import BoringMilliken.SchemeMilliken
 import BoringMilliken.IntrinsicFiniteStrong
 import BoringMilliken.FiniteSchemeTail
 import BoringMilliken.DirectSchemeMilliken
+import BoringMilliken.ConcreteEllentuck

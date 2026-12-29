@@ -320,12 +320,16 @@ See `docs/local-verification.md` for the precise boundary.
   the literal local-colouring formulation) and for all contained
   realized finite boring strong-vector approximations, using the
   abstract combinatorial Baire theorem without topology imports.
+* `ConcreteEllentuck`: the two concrete topological Ramsey-space
+  theorems and their full Ellentuck characterizations; the checked
+  scheme and strong-product interfaces instantiate the existing generic
+  abstract theorem and projection transfer.
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 
-Boring Halpern–Läuchli is proved in the ordered-forest interface; current
-work prioritizes the manuscript correspondence audit and the concrete
-Ellentuck/Milliken application. The density argument is deferred while the
+Boring Halpern–Läuchli, finite-colour Milliken and the two concrete
+Ellentuck applications are checked in the ordered-forest interface.
+Current work prioritizes the final manuscript correspondence audit. The density argument is deferred while the
 manuscript is being developed. Local verification uses a reduced-import
 replay; a full standard Lake build remains outstanding.
 The approximation-system projection theorem is checked upstream and imported
@@ -333,7 +337,7 @@ directly. The induced cone systems, concrete scheme axioms, exact strong-product
 neighbourhood lift and both finite-colour conclusions are formalized.
 The intrinsic finite realization, finite-height tail equivalence and direct
 Milliken induction are also checked. The final topological instantiations
-need the locally unrecovered topology import closure.
+compile against the pinned upstream theorem in the reduced-import replay.
 
 For `O : OrderedForest T`, `B : O.BoringSystem`, and an endpoint map
 `F : O.EndpointMap s h`, the proposition `F.Boring B` checks the basic maps

@@ -1,0 +1,9 @@
+'BoringMilliken.OrderedForest.schemeEllentuck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongNeighborhoodProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.strongEllentuck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeEllentuck_characterization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.strongEllentuck_characterization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

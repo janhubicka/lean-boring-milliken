@@ -1239,3 +1239,33 @@ graph, root-only source hygiene, 13 checker tests and order-sensitivity
 regression pass. This remains a reduced-import replay, not a standard
 Lake build. The topology import closure is still being recovered.
 Density is unchanged.
+
+
+### Concrete Ellentuck applications
+
+The recovered import closure of RamseySpace.AbstractEllentuck and
+RamseySpace.ApproximationProjection (1740 modules) finishes locally
+with zero failed or blocked modules, using pinned sources and the
+existing reduced-import Mathlib facades. Two local import-only repairs
+were needed in this replay: Mathlib.Tactic.DeriveFintype explicitly
+imports Lean.Elab.Deriving.Basic, and RamseySpace.Ellentuck explicitly
+imports Mathlib.Topology.Basic. No proof edits or extra axioms were
+introduced by these repairs; they are not changes to the upstream
+repositories. ConcreteEllentuck compiles against the actual upstream
+abstract theorem and approximation projection theorem. All five new
+public declarations pass the exact transitive axiom audit in
+local-concrete-ellentuck-axioms.txt. All 1160 linked blobs and unique
+CheckCore commands match. The 257-module reachable production graph,
+root-only source hygiene, 13 checker tests and order-sensitivity
+regression pass. A standard full Lake build remains outstanding.
+Density is unchanged.
+
+The aggregate `BoringMilliken.lean` replay also finished: all 2044
+modules in its recovered dependency closure compiled, with zero failed
+or blocked modules. The complete `scripts/CheckCore.lean` report
+(1833 axiom queries) passes `check_axiom_report.py` against that
+aggregate build. This includes the prior declarations as well as the
+new concrete Ellentuck applications; the distinction from a normal
+Lake build is the local reduced-import setup described above.
+
+Complete CheckCore report SHA256: `63cc2b6eb62f76db36bcf83aa5d3fa8a3537e46182b457214174327858208ff2`.

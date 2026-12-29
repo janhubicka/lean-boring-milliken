@@ -324,3 +324,18 @@ direct proof by repeated binary A.4 and the general protected-fusion
 interface. These are checked in addition to the earlier abstract
 combinatorial proof. The final topology instantiations require the
 remaining upstream import closure. Density is deferred.
+
+
+### Concrete Ellentuck applications
+
+`OrderedForest.schemeEllentuck` applies the actual upstream abstract
+Ellentuck theorem to the concrete A.1--A.4 interface and checked metric
+closedness. `strongNeighborhoodProjection` assembles the checked
+commutation, exact-image and target-neighbourhood covering hypotheses;
+`strongEllentuck` applies the existing topology transfer. Both yield
+the literal nonempty basic-neighbourhood conclusion. The two
+`*_characterization` theorems give the full Baire/Ramsey and
+meagre/Ramsey-null equivalences, not only the forward implications.
+The topological applications compile in the recovered pinned-source
+local replay. This does not yet certify every textual detail of the
+manuscript or an ordinary Lake build.

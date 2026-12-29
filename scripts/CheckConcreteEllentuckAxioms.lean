@@ -1,0 +1,7 @@
+import BoringMilliken.ConcreteEllentuck
+
+#print axioms BoringMilliken.OrderedForest.schemeEllentuck
+#print axioms BoringMilliken.OrderedForest.strongNeighborhoodProjection
+#print axioms BoringMilliken.OrderedForest.strongEllentuck
+#print axioms BoringMilliken.OrderedForest.schemeEllentuck_characterization
+#print axioms BoringMilliken.OrderedForest.strongEllentuck_characterization

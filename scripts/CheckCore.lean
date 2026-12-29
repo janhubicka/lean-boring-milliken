@@ -200,6 +200,7 @@ import BoringMilliken.SchemeMilliken
 import BoringMilliken.IntrinsicFiniteStrong
 import BoringMilliken.FiniteSchemeTail
 import BoringMilliken.DirectSchemeMilliken
+import BoringMilliken.ConcreteEllentuck
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -2065,3 +2066,8 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.oneStep_colour_stabilizes
 #print axioms BoringMilliken.directFiniteColourApproximation
 #print axioms BoringMilliken.OrderedForest.schemeMilliken_direct
+#print axioms BoringMilliken.OrderedForest.schemeEllentuck
+#print axioms BoringMilliken.OrderedForest.strongNeighborhoodProjection
+#print axioms BoringMilliken.OrderedForest.strongEllentuck
+#print axioms BoringMilliken.OrderedForest.schemeEllentuck_characterization
+#print axioms BoringMilliken.OrderedForest.strongEllentuck_characterization

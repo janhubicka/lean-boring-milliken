@@ -488,3 +488,14 @@ fusion; it is independent of the topology application. The remaining
 non-density assembly obligation is the abstract Ellentuck application
 and its strong-product transfer, plus the final manuscript correspondence
 audit. Density remains deferred.
+
+
+**Update (concrete Ellentuck applications):** the local pinned-source
+topology closure has now been compiled. ConcreteEllentuck instantiates
+the abstract theorem for full schemes and transfers the literal
+basic-neighbourhood conclusion to boring strong products. Both full
+Ellentuck characterizations are proved. The remaining non-density
+work is the final manuscript correspondence audit, checking the precise
+interface assumptions and the standard complete Lake build, rather than
+a missing main combinatorial or topological theorem. Density remains
+deferred.

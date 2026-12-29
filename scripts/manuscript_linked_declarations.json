@@ -8083,5 +8083,40 @@
     "blob": "c749c8dc5c8f7f2989824d7ba856ba0ac1c88465",
     "status": "relative",
     "marker": "Intrinsic finite realization, finite tails and direct Milliken fusion"
+  },
+  {
+    "path": "BoringMilliken/ConcreteEllentuck.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeEllentuck",
+    "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+    "status": "relative",
+    "marker": "Concrete Ellentuck theorems and full characterizations"
+  },
+  {
+    "path": "BoringMilliken/ConcreteEllentuck.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongNeighborhoodProjection",
+    "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+    "status": "relative",
+    "marker": "Concrete Ellentuck theorems and full characterizations"
+  },
+  {
+    "path": "BoringMilliken/ConcreteEllentuck.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEllentuck",
+    "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+    "status": "relative",
+    "marker": "Concrete Ellentuck theorems and full characterizations"
+  },
+  {
+    "path": "BoringMilliken/ConcreteEllentuck.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeEllentuck_characterization",
+    "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+    "status": "relative",
+    "marker": "Concrete Ellentuck theorems and full characterizations"
+  },
+  {
+    "path": "BoringMilliken/ConcreteEllentuck.lean",
+    "declaration": "BoringMilliken.OrderedForest.strongEllentuck_characterization",
+    "blob": "ed0d4c754e194071c40d00563d8ccdd986ce8747",
+    "status": "relative",
+    "marker": "Concrete Ellentuck theorems and full characterizations"
   }
 ]
