@@ -1,0 +1,60 @@
+import BoringMilliken.StrongFrontierLimit
+import BoringMilliken.DensityInfiniteState
+import BoringMilliken.DensityInfinite
+import BoringMilliken.DensityBlockCorrelation
+import BoringMilliken.DensityForestCorrelation
+
+#print axioms BoringMilliken.StrongPrefixAgrees
+#print axioms BoringMilliken.strongPrefix_stable
+#print axioms BoringMilliken.diagonalLevels
+#print axioms BoringMilliken.diagonalFrontier
+#print axioms BoringMilliken.diagonalLevels_strict
+#print axioms BoringMilliken.diagonalFrontier_level
+#print axioms BoringMilliken.diagonalFrontier_above
+#print axioms BoringMilliken.diagonalFrontier_predecessor
+#print axioms BoringMilliken.diagonalFrontier_successor
+#print axioms BoringMilliken.diagonalStrongTree
+#print axioms BoringMilliken.diagonalStrongTree_sourceLevel
+#print axioms BoringMilliken.VectorPrefixAgrees
+#print axioms BoringMilliken.VectorPrefixAgrees.coordinate
+#print axioms BoringMilliken.diagonalStrongForest
+#print axioms BoringMilliken.diagonalStrongForest_sourceLevel
+#print axioms BoringMilliken.Density.infiniteDenseTail
+#print axioms BoringMilliken.Density.infiniteDenseTail_infinite
+#print axioms BoringMilliken.Density.infiniteDenseTail_density
+#print axioms BoringMilliken.Density.InfiniteDensityState
+#print axioms BoringMilliken.Density.InfiniteDensityState.nextDensity
+#print axioms BoringMilliken.Density.InfiniteDensityState.nextDensity_pos
+#print axioms BoringMilliken.Density.InfiniteDensityState.nextDensity_le_one
+#print axioms BoringMilliken.Density.InfiniteDensityState.DenseRoot
+#print axioms BoringMilliken.Density.InfiniteDensityState.denseRoot_nonempty
+#print axioms BoringMilliken.Density.InfiniteDensityState.selectedRoot
+#print axioms BoringMilliken.Density.InfiniteDensityState.splitState
+#print axioms BoringMilliken.Density.InfiniteDensityState.next
+#print axioms BoringMilliken.Density.InfiniteDensityState.GoodAt
+#print axioms BoringMilliken.Density.InfiniteDensityState.rootForest
+#print axioms BoringMilliken.Density.InfiniteDensityState.rootForest_good
+#print axioms BoringMilliken.Density.InfiniteDensityState.prepend
+#print axioms BoringMilliken.Density.InfiniteDensityState.prepend_good_zero
+#print axioms BoringMilliken.Density.InfiniteDensityState.prepend_good_succ
+#print axioms BoringMilliken.Density.InfiniteDensityState.rootForest_prepend_agrees
+#print axioms BoringMilliken.Density.splitSubtrees_frontier_agrees
+#print axioms BoringMilliken.Density.glueSplitForest_prefix_agrees
+#print axioms BoringMilliken.Density.InfiniteDensityState.prepend_prefix_agrees
+#print axioms BoringMilliken.Density.InfiniteDensityState.denseApprox
+#print axioms BoringMilliken.Density.InfiniteDensityState.denseApprox_coherent
+#print axioms BoringMilliken.Density.InfiniteDensityState.denseApprox_good
+#print axioms BoringMilliken.Density.InfiniteDensityState.denseLimit
+#print axioms BoringMilliken.Density.InfiniteDensityState.denseLimit_good
+#print axioms BoringMilliken.Density.infinite_densityHL
+#print axioms BoringMilliken.Density.independentExpectation_supported_ge
+#print axioms BoringMilliken.Density.partialGridEvent
+#print axioms BoringMilliken.Density.gridGood_split_block
+#print axioms BoringMilliken.Density.gridProbability_condition_block
+#print axioms BoringMilliken.Density.gridCorrelation
+#print axioms BoringMilliken.Density.ForestCorrelationAt
+#print axioms BoringMilliken.Density.forestCorrelationAt_of_le
+#print axioms BoringMilliken.Density.correlationThreshold
+#print axioms BoringMilliken.Density.correlationThreshold_pos
+#print axioms BoringMilliken.Density.forest_strong_correlation_finite
+#print axioms BoringMilliken.Density.forest_strong_correlation_infinite

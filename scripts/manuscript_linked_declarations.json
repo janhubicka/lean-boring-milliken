@@ -13116,5 +13116,383 @@
     "blob": "b7396fb7b5fa9a697ef5be6954168a402c49367e",
     "status": "verified",
     "marker": "thm:density-hl: full uniform finite theorem with the explicit manuscript bound"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.StrongPrefixAgrees",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.strongPrefix_stable",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalLevels",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalFrontier",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalLevels_strict",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalFrontier_level",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalFrontier_above",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalFrontier_predecessor",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalFrontier_successor",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalStrongTree",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalStrongTree_sourceLevel",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.VectorPrefixAgrees",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.VectorPrefixAgrees.coordinate",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalStrongForest",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/StrongFrontierLimit.lean",
+    "declaration": "BoringMilliken.diagonalStrongForest_sourceLevel",
+    "blob": "27ad97903ca9a30b7e59f4a802da029c2cf7e42e",
+    "status": "verified",
+    "marker": "thm:density-hl: generic coherent frontier diagonal limit"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.infiniteDenseTail",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.infiniteDenseTail_infinite",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.infiniteDenseTail_density",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.nextDensity",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.nextDensity_pos",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.nextDensity_le_one",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.DenseRoot",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.denseRoot_nonempty",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.selectedRoot",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.splitState",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.next",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.GoodAt",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.rootForest",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.rootForest_good",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.prepend",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.prepend_good_zero",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.prepend_good_succ",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfiniteState.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.rootForest_prepend_agrees",
+    "blob": "7f827fe0b483a12076612969f6e6f7b382a50449",
+    "status": "verified",
+    "marker": "thm:density-hl: infinite tail density, dependent split state, root selection and good frontiers"
+  },
+  {
+    "path": "BoringMilliken/DensityInfinite.lean",
+    "declaration": "BoringMilliken.Density.splitSubtrees_frontier_agrees",
+    "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+    "status": "verified",
+    "marker": "thm:density-hl: prefix coherence, diagonal construction and full infinite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityInfinite.lean",
+    "declaration": "BoringMilliken.Density.glueSplitForest_prefix_agrees",
+    "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+    "status": "verified",
+    "marker": "thm:density-hl: prefix coherence, diagonal construction and full infinite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityInfinite.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.prepend_prefix_agrees",
+    "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+    "status": "verified",
+    "marker": "thm:density-hl: prefix coherence, diagonal construction and full infinite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityInfinite.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.denseApprox",
+    "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+    "status": "verified",
+    "marker": "thm:density-hl: prefix coherence, diagonal construction and full infinite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityInfinite.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.denseApprox_coherent",
+    "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+    "status": "verified",
+    "marker": "thm:density-hl: prefix coherence, diagonal construction and full infinite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityInfinite.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.denseApprox_good",
+    "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+    "status": "verified",
+    "marker": "thm:density-hl: prefix coherence, diagonal construction and full infinite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityInfinite.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.denseLimit",
+    "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+    "status": "verified",
+    "marker": "thm:density-hl: prefix coherence, diagonal construction and full infinite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityInfinite.lean",
+    "declaration": "BoringMilliken.Density.InfiniteDensityState.denseLimit_good",
+    "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+    "status": "verified",
+    "marker": "thm:density-hl: prefix coherence, diagonal construction and full infinite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityInfinite.lean",
+    "declaration": "BoringMilliken.Density.infinite_densityHL",
+    "blob": "d8737afd92f61a5c6d870f6587223c07685e437d",
+    "status": "verified",
+    "marker": "thm:density-hl: prefix coherence, diagonal construction and full infinite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityBlockCorrelation.lean",
+    "declaration": "BoringMilliken.Density.independentExpectation_supported_ge",
+    "blob": "5ba6f5a3a829f64093723126d9b3487b72ccb75e",
+    "status": "verified",
+    "marker": "cor:density-correlation: supported block conditioning and all retained readout laws"
+  },
+  {
+    "path": "BoringMilliken/DensityBlockCorrelation.lean",
+    "declaration": "BoringMilliken.Density.partialGridEvent",
+    "blob": "5ba6f5a3a829f64093723126d9b3487b72ccb75e",
+    "status": "verified",
+    "marker": "cor:density-correlation: supported block conditioning and all retained readout laws"
+  },
+  {
+    "path": "BoringMilliken/DensityBlockCorrelation.lean",
+    "declaration": "BoringMilliken.Density.gridGood_split_block",
+    "blob": "5ba6f5a3a829f64093723126d9b3487b72ccb75e",
+    "status": "verified",
+    "marker": "cor:density-correlation: supported block conditioning and all retained readout laws"
+  },
+  {
+    "path": "BoringMilliken/DensityBlockCorrelation.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_condition_block",
+    "blob": "5ba6f5a3a829f64093723126d9b3487b72ccb75e",
+    "status": "verified",
+    "marker": "cor:density-correlation: supported block conditioning and all retained readout laws"
+  },
+  {
+    "path": "BoringMilliken/DensityBlockCorrelation.lean",
+    "declaration": "BoringMilliken.Density.gridCorrelation",
+    "blob": "5ba6f5a3a829f64093723126d9b3487b72ccb75e",
+    "status": "verified",
+    "marker": "cor:density-correlation: supported block conditioning and all retained readout laws"
+  },
+  {
+    "path": "BoringMilliken/DensityForestCorrelation.lean",
+    "declaration": "BoringMilliken.Density.ForestCorrelationAt",
+    "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
+    "status": "verified",
+    "marker": "cor:density-correlation: full finite and infinite strong correlation on actual forests"
+  },
+  {
+    "path": "BoringMilliken/DensityForestCorrelation.lean",
+    "declaration": "BoringMilliken.Density.forestCorrelationAt_of_le",
+    "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
+    "status": "verified",
+    "marker": "cor:density-correlation: full finite and infinite strong correlation on actual forests"
+  },
+  {
+    "path": "BoringMilliken/DensityForestCorrelation.lean",
+    "declaration": "BoringMilliken.Density.correlationThreshold",
+    "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
+    "status": "verified",
+    "marker": "cor:density-correlation: full finite and infinite strong correlation on actual forests"
+  },
+  {
+    "path": "BoringMilliken/DensityForestCorrelation.lean",
+    "declaration": "BoringMilliken.Density.correlationThreshold_pos",
+    "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
+    "status": "verified",
+    "marker": "cor:density-correlation: full finite and infinite strong correlation on actual forests"
+  },
+  {
+    "path": "BoringMilliken/DensityForestCorrelation.lean",
+    "declaration": "BoringMilliken.Density.forest_strong_correlation_finite",
+    "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
+    "status": "verified",
+    "marker": "cor:density-correlation: full finite and infinite strong correlation on actual forests"
+  },
+  {
+    "path": "BoringMilliken/DensityForestCorrelation.lean",
+    "declaration": "BoringMilliken.Density.forest_strong_correlation_infinite",
+    "blob": "c5574d2792c296c45ebcecdb1a98c3d403337dd6",
+    "status": "verified",
+    "marker": "cor:density-correlation: full finite and infinite strong correlation on actual forests"
   }
 ]

@@ -649,3 +649,32 @@ transfers still need their own end-to-end proofs.
 The infinite-height statement, the full correlation and last-level
 corollaries, and independent boring transfers remain pending. The
 finite-height statement now has no unverified numerical hypothesis.
+
+
+## Density validation: infinite height and strong correlation
+
+- `diagonalStrongTree` and `diagonalStrongForest` realize coherent
+  finite prefixes as genuine strong trees and synchronized forests.
+  The limit is independent of the density argument; it uses only the
+  actual selected-frontier agreement and strong-subtree fields.
+- `InfiniteDensityState.splitState` verifies the next infinite dense
+  level set, all heterogeneous branching bounds and the exact new
+  density threshold. `InfiniteDensityState.denseApprox_coherent`
+  proves that backwards gluing preserves every previously chosen
+  frontier, and `InfiniteDensityState.denseLimit_good` transfers all
+  these good frontiers to the diagonal limit.
+- `infinite_densityHL` completes the infinite-height conclusion of
+  `thm:density-hl`, in addition to the already checked explicit
+  uniform finite theorem.
+- `gridCorrelation` proves that one supported fixed array can be
+  selected such that every retained-block readout has probability at
+  least the original simultaneous grid probability.
+- `forestCorrelationAt_of_le` identifies those probabilities with the
+  actual product of conditional cone weights, and verifies that the
+  fixed array stays above the specified children.
+- `forest_strong_correlation_finite` and
+  `forest_strong_correlation_infinite` establish all of
+  `cor:density-correlation` with the stated count and density threshold.
+
+Remaining: the last-level density corollary and the independent boring
+and fat-density transfers.

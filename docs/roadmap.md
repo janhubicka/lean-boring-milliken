@@ -605,3 +605,13 @@ exponent and ceiling. The arbitrary finite-height conclusion on an
 infinite level set is also checked. Continue with the coherent infinite
 iteration, then correlation, last-level density and independent boring
 transfers.
+
+
+**Update (infinite density HL and strong correlation).**
+The coherent infinite iteration is complete through the reusable
+frontier-limit construction, dependent split states and backwards
+gluing. Both finite and infinite strong correlation are fully proved
+by conditioning on the fixed coordinate block, with one supported
+choice and simultaneous retained readout densities. Next finish
+the last-level density corollary, then the independent boring and
+fat-density transfers.

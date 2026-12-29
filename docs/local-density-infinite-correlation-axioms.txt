@@ -1,0 +1,70 @@
+'BoringMilliken.StrongPrefixAgrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.strongPrefix_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalFrontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalLevels_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalFrontier_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalFrontier_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalFrontier_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalFrontier_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalStrongTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalStrongTree_sourceLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.VectorPrefixAgrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.VectorPrefixAgrees.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalStrongForest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.diagonalStrongForest_sourceLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.infiniteDenseTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.infiniteDenseTail_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.infiniteDenseTail_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.nextDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.nextDensity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.nextDensity_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.DenseRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.denseRoot_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.selectedRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.splitState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.GoodAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.rootForest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.rootForest_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.prepend_good_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.prepend_good_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.rootForest_prepend_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.splitSubtrees_frontier_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.glueSplitForest_prefix_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.prepend_prefix_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.denseApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.denseApprox_coherent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.denseApprox_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.denseLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.InfiniteDensityState.denseLimit_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.infinite_densityHL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.independentExpectation_supported_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.partialGridEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.gridGood_split_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.gridProbability_condition_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.gridCorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.ForestCorrelationAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forestCorrelationAt_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.correlationThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.correlationThreshold_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forest_strong_correlation_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.Density.forest_strong_correlation_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]

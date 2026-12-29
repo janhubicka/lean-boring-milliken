@@ -403,10 +403,25 @@ worst-case split exponent, and verifies both numerical budgets.
 the ceiling of (8/ε)^E_k for nontrivial branching. The finite-prefix
 conclusion also applies on infinite sets of levels.
 
-Remaining: the infinite coherent induction, the full density
-corollaries and independent boring transfers. The finite threshold
-selection inequality is checked by the geometric alternative rather
-than the manuscript's rank-integral proof.
+The infinite-height statement is now also proved:
+`StrongFrontierLimit` constructs a reusable strong-tree and synchronized
+forest limit from coherent finite frontiers. `DensityInfiniteState`
+packages the changing dimension, bounds, density and infinite level
+set at each split. `DensityInfinite` proves coherence of the backwards
+gluing, goodness of every diagonal frontier, and `infinite_densityHL`.
+Together with the explicit finite theorem this completes the density
+Halpern–Läuchli theorem on bounded-branching pruned ambient forests.
+
+`DensityBlockCorrelation` proves supported conditioning of independent
+grid rows in an arbitrary coordinate block and the common lower bound
+for every retained readout. `DensityForestCorrelation` verifies the
+finite and infinite strong-correlation corollaries at the manuscript's
+exact threshold and finite level count, using actual conditional
+child-cone laws.
+
+Remaining: the last-level density corollary and independent boring and
+fat-density transfers. The finite threshold selection inequality is
+checked by the geometric alternative rather than the rank-integral proof.
 
 ## Poset applications
 

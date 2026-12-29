@@ -1532,3 +1532,21 @@ The full uniform finite theorem with the manuscript's numerical bound,
 including the unary case, is proved. The coherent infinite construction
 and density transfers are still pending. This is a reduced-import
 replay, not an ordinary Lake build.
+
+## Infinite density HL and strong correlation (2026-12-29)
+
+The recovered pinned Lean replay compiled 2149 reachable modules with
+zero failures or blocks. CheckCore has 2601 queries, including 54 new
+direct queries in `scripts/CheckDensityInfiniteCorrelationAxioms.lean`.
+The corresponding report is
+`docs/local-density-infinite-correlation-axioms.txt`
+(SHA-256 `1f45849f10cce33ad44dc7dc61909e95822b1d304f67791b511404e4122b6420`).
+The exact-source manifest has 1928 directly audited entries and 334
+reachable project Lean files. The source hygiene, module graph,
+order-sensitivity and 13 report-checker regression tests passed.
+Only ordinary Lean axioms were recorded.
+
+The infinite density HL theorem and finite/infinite strong-correlation
+corollaries are proved. The remaining density tasks are the last-level
+corollary and independent boring and fat-density transfers. This is
+a reduced-import replay, not an ordinary Lake build.
