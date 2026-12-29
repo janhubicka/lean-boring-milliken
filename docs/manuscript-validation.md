@@ -591,10 +591,33 @@ This supersedes the earlier partial grid-drift and dense-root entries.
   success levels used in strong correlation. The split-coordinate
   conditioning in that corollary still requires formalization.
 
-Still open: shifted cone measure transport and the geometric gluing in
-`obs:cone-step`, finite quantitative branching arithmetic and the
-finite/infinite cone induction for `thm:density-hl`, the full density
-corollaries and independent boring transfers. The threshold selection
+The following update closes the shifted cone measure transport, geometric gluing, and qualitative finite induction. Still open: the quantitative branching arithmetic and bound, infinite coherent induction, the full density corollaries and independent boring transfers. The threshold selection
 inequality is checked by the geometric alternative, rather than the
 new rank-integral proof. No mathematical error was identified in this
 pass.
+
+
+## Density validation: split cone measure, gluing and uniform finite height
+
+- `coneChildEquiv` and `cone_treeWeight_eq_coneWeight` identify every
+  child fibre and the random-walk law of the actual re-rooted cone.
+- `splitConeForest_branching` verifies the inherited coordinate bounds,
+  and `splitDenseEvent_density` proves the exact density identity
+  immediately preceding Observation `obs:cone-step`.
+- `gluedStrongTree` and `glueSplitForest` construct actual strong
+  subtrees, on exactly the shifted synchronized levels; the root and
+  successor goodness assertions are `glueSplitForest_good_zero` and
+  `glueSplitForest_good`. The finite prefix formulation also follows
+  from `glue_goodPrefix`.
+- `denseTail_card`, `denseTail_mem`, and `denseTail_density` transport
+  the high-probability level set exactly, including its finite count.
+- `finite_densityHL` proves the entire qualitative finite-height
+  conclusion of `thm:density-hl`, with a uniform threshold depending only
+  on height, dimension, a common branching cap, and density. The
+  representation is an infinite strong vector subtree with the first
+  finitely many levels good. It does not claim the paper's explicit bound.
+
+The remaining density HL tasks are the explicit exponent and budget
+arithmetic, the quantitative finite theorem, and the coherent infinite
+iteration. The correlation/last-level corollaries and independent boring
+transfers still need their own end-to-end proofs.

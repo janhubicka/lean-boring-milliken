@@ -582,3 +582,17 @@ manuscript's budget. Next: split-cone measure transport and gluing,
 branching budget arithmetic, finite/infinite induction, correlation and
 last-level corollaries, and independent boring transfers. The density
 Ramsey theorem itself remains open in the formalization.
+
+
+**Update (split cone gluing and qualitative finite density HL).**
+The split forest inherits its branching bounds and its density is
+exactly the extension probability. Both the one-tree and synchronized
+gluing constructions are verified, with goodness transfer at the root
+and all successor levels. A uniform finite threshold now exists at each
+finite height for bounded nonconstant branching; its proof uses
+`forest_many_dense_extensions`, cardinality-preserving level shift,
+and induction on the good-prefix height. Next isolate the explicit
+exponent recursion and branching-budget arithmetic to upgrade this
+existence result to the stated numerical bound; independently construct
+the coherent infinite sequence of selected frontiers. Then close the
+corollaries and independent boring transfers.

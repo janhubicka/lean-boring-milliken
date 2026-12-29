@@ -1496,3 +1496,22 @@ good-grid witnesses and the finite strong-correlation counting bound.
 The proof of the complete density Halpern–Läuchli theorem still needs
 the cone measure/gluing induction, branching arithmetic and density
 transfers. This is a reduced-import replay, not an ordinary Lake build.
+
+## Split-cone gluing and uniform finite density HL (2026-12-29)
+
+The recovered pinned Lean replay compiled 2115 reachable modules with
+zero failures or blocks. CheckCore has 2522 queries, including 69 new
+direct queries in `scripts/CheckDensityConeGluingAxioms.lean`.
+The corresponding report is `docs/local-density-cone-gluing-axioms.txt`
+(SHA-256 `dbf4e41833e67195fc460346a85081ca3ad709658a73795321ab3908ac92b2a0`).
+The exact-source manifest has 1849 directly audited entries and 327
+reachable project Lean files. The source hygiene, module graph,
+order-sensitivity and 13 report-checker regression tests passed.
+Only ordinary Lean axioms were recorded.
+
+Exact split-cone measure transport, inherited branching, synchronized
+strong-subtree gluing and the qualitative uniform finite density
+Halpern–Läuchli theorem at every finite height are proved. The
+quantitative bound and the coherent infinite construction are
+separately pending. This is a reduced-import replay, not an ordinary
+Lake build.

@@ -379,13 +379,26 @@ the finite many-high-success estimate at the manuscript's budget.
 actual supported good grid; the height-two grid consequence is checked
 under its explicit numerical budget.
 
-Remaining: construct the split cone forest and prove transport of its
-random-walk measure, package the witness into strong subtrees, assemble
-the finite quantitative and infinite cone induction, verify the branching
-constant arithmetic, and transfer to the density corollaries and independent
-boring systems. The full density Halpern–Läuchli theorem is not yet
-claimed. The checked geometric threshold argument supplies the
-quantitative conclusion of the manuscript's revised rearrangement proof.
+The actual split forest now has one coordinate for every immediate
+successor, and inherits the original coordinate branching bounds.
+`DensityConeTransport` proves exact child-fibre and conditional-weight
+transport. `DensityIndependentTransport` provides supported pushforward
+and dependent reindexing lemmas, and `DensitySplitConeMeasure` proves
+the identity between density in the split forest and simultaneous
+extension probability in the original forest. `DensityConeGluing`
+and `DensitySplitConeGluing` construct genuine synchronized strong
+subtrees by prepending the chosen root tuple, preserving goodness.
+`DensityFiniteHeight.finite_densityHL` (declaration
+`BoringMilliken.Density.finite_densityHL`) proves the qualitative uniform
+finite density Halpern–Läuchli theorem at every finite height, using a
+common branching cap and a good finite prefix of an infinite strong
+forest; the bound is independent of the chosen level positions.
+
+Remaining: the manuscript's explicit branching/exponent arithmetic and
+quantitative finite bound, infinite coherent induction, the full density
+corollaries and independent boring transfers. The threshold selection
+inequality is checked by the geometric alternative rather than the
+manuscript's rank-integral proof.
 
 ## Poset applications
 

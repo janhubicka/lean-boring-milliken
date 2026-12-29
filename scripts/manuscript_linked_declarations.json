@@ -12458,5 +12458,488 @@
     "blob": "a732c9a3a2ca72d679a64ccd8d4eeee2b916faab",
     "status": "verified",
     "marker": "lem:dense-extensions and cor:density-correlation: finite/infinite root selection and many high-success levels"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.coneNodeMap",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.coneNodeMap_above",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.coneNodeMap_injective",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.coneNodeEquiv",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.coneNodeMap_le_iff",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.coneNodeMap_parent",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.coneChildEquiv",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.cone_children_card",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.coneNodeMap_zero",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.cone_treeWeight",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityConeTransport.lean",
+    "declaration": "BoringMilliken.Density.cone_treeWeight_eq_coneWeight",
+    "blob": "e15828cf6f3fc646f70ef340f03750f9b2bd7e49",
+    "status": "verified",
+    "marker": "obs:cone-step: actual child-fibre equivalence, ancestor and weight transport"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransport.lean",
+    "declaration": "BoringMilliken.Density.independentProbability_supported_map",
+    "blob": "28f34f5d19cd28a9d6ab503229c346ea332d4b5d",
+    "status": "verified",
+    "marker": "obs:cone-step: supported product probability transport and dependent reindexing"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransport.lean",
+    "declaration": "BoringMilliken.Density.independentProbability_reindex",
+    "blob": "28f34f5d19cd28a9d6ab503229c346ea332d4b5d",
+    "status": "verified",
+    "marker": "obs:cone-step: supported product probability transport and dependent reindexing"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentTransport.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_sigma",
+    "blob": "28f34f5d19cd28a9d6ab503229c346ea332d4b5d",
+    "status": "verified",
+    "marker": "obs:cone-step: supported product probability transport and dependent reindexing"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.SplitChild",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.splitEnum",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.splitAmbient",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.splitBase",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.splitConeForest",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.splitBounds",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.nodeLevel_nonempty",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.ForestBranchingBound.coordinate",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.splitConeForest_branching",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.splitBounds_pos",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.splitArray",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.splitDenseEvent",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeForest.lean",
+    "declaration": "BoringMilliken.Density.mem_splitDenseEvent",
+    "blob": "99ed9f9bb5013c15b875c64779a371231e1ffca3",
+    "status": "verified",
+    "marker": "obs:cone-step: actual split forest and inherited branching bounds"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeMeasure.lean",
+    "declaration": "BoringMilliken.Density.forest_walkDensity_eq_independent",
+    "blob": "5426f2a7eda7e3f07198e41bacf01cf33e42656d",
+    "status": "verified",
+    "marker": "obs:cone-step: exact density of the split cone product"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeMeasure.lean",
+    "declaration": "BoringMilliken.Density.splitDenseEvent_density",
+    "blob": "5426f2a7eda7e3f07198e41bacf01cf33e42656d",
+    "status": "verified",
+    "marker": "obs:cone-step: exact density of the split cone product"
+  },
+  {
+    "path": "BoringMilliken/DensityRootedCone.lean",
+    "declaration": "BoringMilliken.Density.rootedCone",
+    "blob": "1071024ebc655e9fd86f1ea7295f4f764cd2af96",
+    "status": "verified",
+    "marker": "obs:cone-step: actual ungraded rooted cone inclusion"
+  },
+  {
+    "path": "BoringMilliken/DensityRootedCone.lean",
+    "declaration": "BoringMilliken.Density.rootedConeMap",
+    "blob": "1071024ebc655e9fd86f1ea7295f4f764cd2af96",
+    "status": "verified",
+    "marker": "obs:cone-step: actual ungraded rooted cone inclusion"
+  },
+  {
+    "path": "BoringMilliken/DensityRootedCone.lean",
+    "declaration": "BoringMilliken.Density.rootedConeMap_level",
+    "blob": "1071024ebc655e9fd86f1ea7295f4f764cd2af96",
+    "status": "verified",
+    "marker": "obs:cone-step: actual ungraded rooted cone inclusion"
+  },
+  {
+    "path": "BoringMilliken/DensityRootedCone.lean",
+    "declaration": "BoringMilliken.Density.rootedConeMap_above",
+    "blob": "1071024ebc655e9fd86f1ea7295f4f764cd2af96",
+    "status": "verified",
+    "marker": "obs:cone-step: actual ungraded rooted cone inclusion"
+  },
+  {
+    "path": "BoringMilliken/DensityRootedCone.lean",
+    "declaration": "BoringMilliken.Density.rootedConeMap_le_iff",
+    "blob": "1071024ebc655e9fd86f1ea7295f4f764cd2af96",
+    "status": "verified",
+    "marker": "obs:cone-step: actual ungraded rooted cone inclusion"
+  },
+  {
+    "path": "BoringMilliken/DensityRootedCone.lean",
+    "declaration": "BoringMilliken.Density.rootedConeMap_range",
+    "blob": "1071024ebc655e9fd86f1ea7295f4f764cd2af96",
+    "status": "verified",
+    "marker": "obs:cone-step: actual ungraded rooted cone inclusion"
+  },
+  {
+    "path": "BoringMilliken/DensityRootedCone.lean",
+    "declaration": "BoringMilliken.Density.rootedConeMap_covBy_iff",
+    "blob": "1071024ebc655e9fd86f1ea7295f4f764cd2af96",
+    "status": "verified",
+    "marker": "obs:cone-step: actual ungraded rooted cone inclusion"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.RootChild",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.rootChild_covBy",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.rootChild_eq_of_below",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.gluedLevels",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.gluedLevels_strict",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.gluedFrontier",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.gluedFrontier_level",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.gluedFrontier_above",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.gluedFrontier_predecessor",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.gluedFrontier_successor",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.gluedStrongTree",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGluing.lean",
+    "declaration": "BoringMilliken.Density.gluedStrongTree_sourceLevel",
+    "blob": "7e8bd8d9fb7aec0f59b7d18b1c25188ec8d721fb",
+    "status": "verified",
+    "marker": "obs:cone-step: one-coordinate strong-tree gluing"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeGluing.lean",
+    "declaration": "BoringMilliken.Density.splitSubtrees",
+    "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+    "status": "verified",
+    "marker": "obs:cone-step: synchronized strong-subtree gluing and transfer of goodness"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeGluing.lean",
+    "declaration": "BoringMilliken.Density.splitSubtrees_enum",
+    "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+    "status": "verified",
+    "marker": "obs:cone-step: synchronized strong-subtree gluing and transfer of goodness"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeGluing.lean",
+    "declaration": "BoringMilliken.Density.splitSubtrees_sync",
+    "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+    "status": "verified",
+    "marker": "obs:cone-step: synchronized strong-subtree gluing and transfer of goodness"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeGluing.lean",
+    "declaration": "BoringMilliken.Density.glueSplitForest",
+    "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+    "status": "verified",
+    "marker": "obs:cone-step: synchronized strong-subtree gluing and transfer of goodness"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeGluing.lean",
+    "declaration": "BoringMilliken.Density.glueSplitForest_root",
+    "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+    "status": "verified",
+    "marker": "obs:cone-step: synchronized strong-subtree gluing and transfer of goodness"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeGluing.lean",
+    "declaration": "BoringMilliken.Density.StrongLevelGood",
+    "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+    "status": "verified",
+    "marker": "obs:cone-step: synchronized strong-subtree gluing and transfer of goodness"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeGluing.lean",
+    "declaration": "BoringMilliken.Density.splitArray_of_coneNodes",
+    "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+    "status": "verified",
+    "marker": "obs:cone-step: synchronized strong-subtree gluing and transfer of goodness"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeGluing.lean",
+    "declaration": "BoringMilliken.Density.glueSplitForest_good",
+    "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+    "status": "verified",
+    "marker": "obs:cone-step: synchronized strong-subtree gluing and transfer of goodness"
+  },
+  {
+    "path": "BoringMilliken/DensitySplitConeGluing.lean",
+    "declaration": "BoringMilliken.Density.glueSplitForest_good_zero",
+    "blob": "a0bf12a45e7bb12b406ab12352946536617ddb11",
+    "status": "verified",
+    "marker": "obs:cone-step: synchronized strong-subtree gluing and transfer of goodness"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.GoodPrefix",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.fullConeVector",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.fullConeVector_good_zero",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.splitDimension_bound",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.denseTail",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.denseTail_later",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.denseTail_card",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.denseTail_mem",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.denseTail_density",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.glue_goodPrefix",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.FiniteDensityHL",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
+  },
+  {
+    "path": "BoringMilliken/DensityFiniteHeight.lean",
+    "declaration": "BoringMilliken.Density.finite_densityHL",
+    "blob": "e4f721029f1d239dec21533754cd038bdc676185",
+    "status": "verified",
+    "marker": "thm:density-hl: exact high-density tail transport, good prefix induction and qualitative uniform finite theorem"
   }
 ]
