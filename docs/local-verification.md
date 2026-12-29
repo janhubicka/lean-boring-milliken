@@ -1198,3 +1198,18 @@ source blobs and unique audit commands match. The 243-module
 production graph, root-only source hygiene, 13 checker tests and
 order-sensitivity regression pass. Verification is local
 reduced-import replay, not a standard Lake build. Density is unchanged.
+
+### Concrete A.4
+
+Six new modules compile locally: TailMapTransport, TailBlockTransport,
+SchemeTailRebase, SchemeOneStep, RelativeBoringHL, SchemePigeonhole.
+The 54 new public declarations pass the exact transitive axiom audit,
+recorded in local-scheme-pigeonhole-axioms.txt (only propext,
+Classical.choice, Quot.sound allowed). All 1102 linked declaration
+blobs and unique CheckCore commands match. The 249-module reachable
+production graph, root-only source hygiene, 13 checker tests and the
+order-sensitivity regression pass. In particular schemePigeonhole
+and schemeAbstractRamseySpace compile. These use reduced-import
+local replay, not an ordinary full Lake build; the final abstract
+Ellentuck application and nonempty strong neighbourhood lift are
+not yet compiled. Density is unchanged.

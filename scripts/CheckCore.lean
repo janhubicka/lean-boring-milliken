@@ -187,6 +187,12 @@ import BoringMilliken.SchemeRelativeProjection
 import BoringMilliken.SchemeProjectionOrder
 import BoringMilliken.FiniteSchemeProjection
 import BoringMilliken.FiniteRelativeProjection
+import BoringMilliken.TailMapTransport
+import BoringMilliken.TailBlockTransport
+import BoringMilliken.SchemeTailRebase
+import BoringMilliken.SchemeOneStep
+import BoringMilliken.RelativeBoringHL
+import BoringMilliken.SchemePigeonhole
 
 #print axioms BoringMilliken.OrderedSafety
 #print axioms BoringMilliken.OrderedSafety.boring_empty
@@ -1945,3 +1951,57 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.FullScheme.finiteRelativeProjection_surjective
 #print axioms BoringMilliken.OrderedForest.FullScheme.finiteRelativeProjection_iff
 #print axioms BoringMilliken.OrderedForest.FullScheme.relativeProjection_iff
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.ofPaths
+#print axioms BoringMilliken.OrderedForest.FullExtensionMap.ofPaths_image
+#print axioms BoringMilliken.OrderedForest.allLevelLabelPaths
+#print axioms BoringMilliken.OrderedForest.allLevelLabelPaths_node
+#print axioms BoringMilliken.OrderedForest.allLevelLabelPaths_boring
+#print axioms BoringMilliken.OrderedForest.mapToCones
+#print axioms BoringMilliken.OrderedForest.mapFromCones
+#print axioms BoringMilliken.OrderedForest.mapToCones_image
+#print axioms BoringMilliken.OrderedForest.mapFromCones_image
+#print axioms BoringMilliken.OrderedForest.mapFromCones_toCones
+#print axioms BoringMilliken.OrderedForest.mapToCones_fromCones
+#print axioms BoringMilliken.OrderedForest.coneFullMapEquiv
+#print axioms BoringMilliken.OrderedForest.blockFromCones
+#print axioms BoringMilliken.OrderedForest.blockFromCones_source
+#print axioms BoringMilliken.OrderedForest.blockFromCones_finish
+#print axioms BoringMilliken.OrderedForest.blockToConesAt
+#print axioms BoringMilliken.OrderedForest.blockFromCones_toAt
+#print axioms BoringMilliken.OrderedForest.blockToCones
+#print axioms BoringMilliken.OrderedForest.blockFromCones_toCones
+#print axioms BoringMilliken.OrderedForest.blockToCones_source
+#print axioms BoringMilliken.OrderedForest.blockFromCones_injective
+#print axioms BoringMilliken.OrderedForest.blockFromCones_respects_iff
+#print axioms BoringMilliken.OrderedForest.FullScheme.tailBlock
+#print axioms BoringMilliken.OrderedForest.FullScheme.tailBlock_recover
+#print axioms BoringMilliken.OrderedForest.FullScheme.tailBlock_source
+#print axioms BoringMilliken.OrderedForest.FullScheme.tailBlock_finish
+#print axioms BoringMilliken.OrderedForest.FullScheme.rebaseTail
+#print axioms BoringMilliken.OrderedForest.FullScheme.rebaseTail_recover
+#print axioms BoringMilliken.OrderedForest.FullScheme.rebaseTail_levels
+#print axioms BoringMilliken.OrderedForest.FullScheme.rebaseTail_mono
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftCones
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftCones_block_prefix
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftCones_block_tail
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftCones_prefix
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftCones_rebaseTail
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graftCones_rangeSubscheme
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graft_rebasedTail
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.oneStep_iff_tail
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.graft_oneStep_eq
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.singleRoot
+#print axioms BoringMilliken.OrderedForest.FullScheme.firstBlock_eq_rootMap
+#print axioms BoringMilliken.OrderedForest.FullScheme.exists_relative_rootBlock
+#print axioms BoringMilliken.OrderedForest.boringProductRootEquiv_enum
+#print axioms BoringMilliken.OrderedForest.selectedForest_rootCoord
+#print axioms BoringMilliken.OrderedForest.selectedForestBoringTupleEquiv_apply
+#print axioms BoringMilliken.OrderedForest.selectedProductLift
+#print axioms BoringMilliken.OrderedForest.selectedProductLift_value
+#print axioms BoringMilliken.OrderedForest.selectedProductLift_surjective
+#print axioms BoringMilliken.OrderedForest.productStrong_relative
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.tupleOneStep
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.tupleOneStep_eq_graft
+#print axioms BoringMilliken.OrderedForest.width_positive
+#print axioms BoringMilliken.OrderedForest.schemePigeonhole
+#print axioms BoringMilliken.OrderedForest.schemeAbstractRamseySpace

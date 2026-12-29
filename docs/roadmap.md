@@ -442,3 +442,20 @@ Check the intrinsic finite strong-product representation bridge,
 rebase the actual tail forest and induced boring system, and
 identify one-level extensions with root products. Then use
 boring HL for A.4 and the upstream Ellentuck/projection theorems.
+
+**Update (concrete A.4):** the induced cone forest preserves full boring
+maps in both directions and their range comparisons. The actual tail
+of any full boring scheme can be rebased, compared with other tails,
+and grafted to a fixed finite prefix. The exact one-step equivalence
+and intrinsic relative root-product lift are checked. Relative boring
+Halpern–Läuchli now holds within a specified boring strong product.
+`schemePigeonhole` proves A.4 at every finite depth, including the
+empty prefix, and `schemeAbstractRamseySpace` constructs the upstream
+A.1–A.4 interface in positive dimension. Together with the already
+checked metric closedness, this establishes the concrete hypotheses
+of abstract Ellentuck. Remaining non-density tasks: compile the
+abstract Ellentuck application against the full upstream theorem,
+derive concrete scheme Milliken and verify the manuscript's direct
+fusion proof, establish the intrinsic finite strong-product bridge
+beyond height one, and complete the strong-product neighbourhood
+lift and final transfer. Density remains deferred.

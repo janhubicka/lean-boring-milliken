@@ -1,0 +1,70 @@
+'BoringMilliken.OrderedForest.FullExtensionMap.ofPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullExtensionMap.ofPaths_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allLevelLabelPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allLevelLabelPaths_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.allLevelLabelPaths_boring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.mapToCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.mapFromCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.mapToCones_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.mapFromCones_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.mapFromCones_toCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.mapToCones_fromCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.coneFullMapEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockFromCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockFromCones_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockFromCones_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockToConesAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockFromCones_toAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockToCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockFromCones_toCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockToCones_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockFromCones_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.blockFromCones_respects_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.tailBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.tailBlock_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.tailBlock_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.tailBlock_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.rebaseTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.rebaseTail_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.rebaseTail_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.rebaseTail_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftCones_block_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftCones_block_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftCones_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftCones_rebaseTail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graftCones_rangeSubscheme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graft_rebasedTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.oneStep_iff_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.graft_oneStep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.singleRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.firstBlock_eq_rootMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.FullScheme.exists_relative_rootBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.boringProductRootEquiv_enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForest_rootCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedForestBoringTupleEquiv_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.selectedProductLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedProductLift_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.selectedProductLift_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.productStrong_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.tupleOneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.FiniteScheme.tupleOneStep_eq_graft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.OrderedForest.width_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemePigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.OrderedForest.schemeAbstractRamseySpace' depends on axioms: [propext, Classical.choice, Quot.sound]

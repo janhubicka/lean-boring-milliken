@@ -241,3 +241,9 @@ import BoringMilliken.SchemeRelativeProjection
 import BoringMilliken.SchemeProjectionOrder
 import BoringMilliken.FiniteSchemeProjection
 import BoringMilliken.FiniteRelativeProjection
+import BoringMilliken.TailMapTransport
+import BoringMilliken.TailBlockTransport
+import BoringMilliken.SchemeTailRebase
+import BoringMilliken.SchemeOneStep
+import BoringMilliken.RelativeBoringHL
+import BoringMilliken.SchemePigeonhole

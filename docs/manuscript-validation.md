@@ -235,3 +235,34 @@ The manuscript's intrinsic finite strong product representation
 still needs its realization bridge independently formalized.
 Tail rebasing, the one-level extension identification, A.4 and
 the final concrete Ellentuck applications remain.
+
+### Actual cone tails, relative Halpern–Läuchli, and A.4
+
+`TailMapTransport` and `TailBlockTransport` prove the invertible
+transport of full boring maps and blocks to all the cones of a cut,
+preserving the ancestor-range comparison. `FullScheme.rebaseTail`
+constructs the actual shifted tail; `rebaseTail_mono` preserves
+subscheme comparison. `FiniteScheme.graftCones` preserves the
+specified prefix and recovers the rebased tail, and
+`graftCones_rangeSubscheme` proves containment in the ambient scheme.
+`oneStep_iff_tail` establishes the infinite-neighbourhood one-step
+correspondence; `exists_relative_rootBlock` lifts an intrinsic
+height-one boring product in the projected tail, without requiring
+an infinite realization of that product as input.
+
+`productStrong_relative` proves the local strong
+product version of boring HL by applying the theorem to the
+induced ordered forest inside the specified product and lifting
+back. `schemePigeonhole` colors the root tuples
+of the rebased projection according to the given subset of one-step
+approximations, invokes relative boring HL, lifts the monochromatic
+product into that tail, and grafts this lift onto the fixed ambient
+prefix. This proves exactly the upstream A.4 predicate.
+`schemeAbstractRamseySpace` assembles A.1–A.4 for full boring schemes
+in positive dimension. The previously checked
+`schemeIsMetricallyClosed` supplies the metric closedness hypothesis.
+The final abstract Ellentuck theorem instantiation has not yet been
+compiled locally. The finite-height general tail equivalence,
+intrinsic finite-product realization beyond height one, and exact
+nonempty strong-product neighbourhood lift remain distinct proof
+obligations. No density statement is covered by this update.

@@ -269,7 +269,7 @@ See `docs/local-verification.md` for the precise boundary.
   `SchemeBlockPaths`: exact depth, relative extension of finite schemes,
   both A.3 clauses (including neighbourhood equality), metric closedness
   and fusion completeness for the range order, and blockwise traversal
-  of ambient maps along unique ancestor routes. A.4 remains open.
+  of ambient maps along unique ancestor routes.
 * `SchemeBasicChoices`, `SchemeCompositionOrder`,
   `FiniteSchemeComposition` and `SchemeFullComposition`: the
   finite and infinite range order is equivalent to omitted-level
@@ -289,9 +289,19 @@ See `docs/local-verification.md` for the precise boundary.
   independent of the chosen extension, is compatible with prefixes,
   and is monotone. Both directions of relative projection are proved
   in positive dimension, including finite boring strong products
-  represented as realized finite prefixes. Tail rebasing, A.4,
-  the final applications, and the separate intrinsic finite-product
-  representation bridge remain.
+  represented as realized finite prefixes. The separate intrinsic
+  finite-product representation bridge remains.
+* `TailMapTransport`, `TailBlockTransport`, `SchemeTailRebase` and
+  `SchemeOneStep`: transport full boring maps and the range order to
+  the induced all-level cone forest, rebase actual tails and graft
+  refinements, identify one-step approximations, and lift intrinsic
+  height-one root products relatively.
+* `RelativeBoringHL` and `SchemePigeonhole`: relative boring
+  Halpern–Läuchli inside any given infinite boring strong product,
+  the concrete A.4 theorem, and the upstream
+  `AbstractRamseySpace` instance (A.1–A.4) for full schemes in
+  positive dimension. Metric closedness is proved separately in
+  `SchemeAmalgamation`.
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 
@@ -301,8 +311,9 @@ Ellentuck/Milliken application. The density argument is deferred while the
 manuscript is being developed. Local verification uses a reduced-import
 replay; a full standard Lake build remains outstanding.
 The approximation-system projection theorem is checked upstream and imported
-directly. The concrete neighbourhood lift for full boring schemes, the full
-infinite strong-subtree system, and induced cone systems are not yet formalized.
+directly. The induced cone systems and concrete scheme axioms are now formalized.
+The concluding abstract Ellentuck instantiation and the strong-product
+neighbourhood transfer at a prescribed nonempty prefix remain.
 
 For `O : OrderedForest T`, `B : O.BoringSystem`, and an endpoint map
 `F : O.EndpointMap s h`, the proposition `F.Boring B` checks the basic maps
