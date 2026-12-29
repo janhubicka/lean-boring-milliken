@@ -1,7 +1,7 @@
 {
-  "manuscript_snapshot_sha256": "6bd1ba5c8ee291846536143ffc8c8667eb846bfa068c12c0cd6060fab6323e7f",
-  "original_library_revision": "ab590e1191dd31b2ba9aba45038ee3b6addf5e03",
-  "original_ramsey_space_revision": "0cb05e1edfe3161f222112cbc0ef85c4618da8f1",
+  "manuscript_snapshot_sha256": "177c78ac6aeb56f7d36b680652401d1ec07225581825d51da621bb4f264efe10",
+  "original_library_revision": "410a5aed83568e53d04be8a75c054916c4c34069",
+  "original_ramsey_space_revision": "cbe9de967d2b7e404fa9b1e37c5b6d0b941e4474",
   "anchors": [
     {
       "path": "BoringMilliken/Forest.lean",
@@ -644,6 +644,30 @@
       "audit": "CheckCore"
     },
     {
+      "path": "BoringMilliken/SchemeDensityContext.lean",
+      "line": 180,
+      "declaration": "BoringMilliken.OrderedForest.SchemeDensityContext.readoutEquiv",
+      "blob": "6de28670afc607fd218cbc95ff4c72980e290a33",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeDensityContext.lean",
+      "line": 173,
+      "declaration": "BoringMilliken.OrderedForest.SchemeDensityContext.readout_level",
+      "blob": "6de28670afc607fd218cbc95ff4c72980e290a33",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
+      "path": "BoringMilliken/SchemeDensityContext.lean",
+      "line": 212,
+      "declaration": "BoringMilliken.OrderedForest.SchemeDensityContext.eventDensity",
+      "blob": "6de28670afc607fd218cbc95ff4c72980e290a33",
+      "status": "verified",
+      "audit": "CheckCore"
+    },
+    {
       "path": "BoringMilliken/StrongStepEquiv.lean",
       "line": 192,
       "declaration": "BoringMilliken.OrderedForest.strongStepEquiv",
@@ -684,26 +708,26 @@
       "audit": "CheckCore"
     },
     {
-      "path": "BoringMilliken/SchemeDensityFinite.lean",
-      "line": 110,
-      "declaration": "BoringMilliken.OrderedForest.schemeDensity_finite",
-      "blob": "41994ec052b9ee8bd335c75e2d9c0f18e5e7080d",
+      "path": "BoringMilliken/SchemeDensityContext.lean",
+      "line": 218,
+      "declaration": "BoringMilliken.OrderedForest.SchemeDensityContext.finite",
+      "blob": "6de28670afc607fd218cbc95ff4c72980e290a33",
       "status": "verified",
       "audit": "CheckCore"
     },
     {
-      "path": "BoringMilliken/SchemeDensityFinite.lean",
-      "line": 149,
-      "declaration": "BoringMilliken.OrderedForest.schemeDensity_finite_infinite_levels",
-      "blob": "41994ec052b9ee8bd335c75e2d9c0f18e5e7080d",
+      "path": "BoringMilliken/SchemeDensityContext.lean",
+      "line": 234,
+      "declaration": "BoringMilliken.OrderedForest.SchemeDensityContext.finite_infinite_levels",
+      "blob": "6de28670afc607fd218cbc95ff4c72980e290a33",
       "status": "verified",
       "audit": "CheckCore"
     },
     {
-      "path": "BoringMilliken/SchemeDensityLift.lean",
-      "line": 103,
-      "declaration": "BoringMilliken.OrderedForest.schemeDensity_infinite",
-      "blob": "826eff5f6f1d596cd54a92a9a576eafad6b13e3b",
+      "path": "BoringMilliken/SchemeDensityContext.lean",
+      "line": 250,
+      "declaration": "BoringMilliken.OrderedForest.SchemeDensityContext.infinite",
+      "blob": "6de28670afc607fd218cbc95ff4c72980e290a33",
       "status": "verified",
       "audit": "CheckCore"
     },

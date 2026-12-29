@@ -1,9 +1,15 @@
 # Manuscript validation
 
-The last available corrected manuscript snapshot has 293 source-linked
-validation marks: 141 **verified**, 152 **relative**, and no active
+The last available corrected manuscript snapshot has 296 source-linked
+validation marks: 144 **verified**, 152 **relative**, and no active
 **partial** marks. Two links point into the reusable Ramsey-space library.
 These counts include the detail links, not just theorem-level labels.
+The snapshot is the December 29, 22:15:44 manuscript with the validation
+patch applied; it pins the proof source commit
+`410a5aed83568e53d04be8a75c054916c4c34069` and the audited Ramsey-space
+commit `cbe9de967d2b7e404fa9b1e37c5b6d0b941e4474`. Two obsolete review
+TODOs and five partial marks were removed or replaced, and the original
+authors' comments and revised exposition were preserved.
 
 - [Current anchor index](../scripts/current_manuscript_anchors.json):
   frozen exact source paths, line numbers, declaration names, blob hashes,
@@ -23,8 +29,8 @@ checking a source location and the transitive axioms of a declaration
 cannot by itself establish equivalence to prose. Relative markers make
 that boundary explicit. Unmarked material is not claimed to be formalized.
 
-For the paper, keep hyperlinks pinned to immutable commits. The existing
-links remain valid after adding public facade modules; their source blobs
-and anchor lines have not changed. Before freezing an arXiv submission,
+For the paper, keep hyperlinks pinned to immutable commits. Each link is independently checked against the exact declaration line and
+source blob. The manifest contains the manuscript fingerprint and both
+pinned revisions. Before freezing an arXiv submission,
 repeat the anchor extraction on the final typeset source and update the
 publication revision pins only after all release checks pass.
