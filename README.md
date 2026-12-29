@@ -498,8 +498,14 @@ common height `1+k+4^k`. `PosetWords.bigRamsey_universal` proves finite
 big Ramsey degrees of every countably infinite universal partial order,
 with no geometric envelope hypothesis. PosetInducedSafety gives an exact per-level equivalence of the source
 and induced binary partial prescriptions, reflects boringness, and
-commutes with actual child maps. The explicit two-stage ternary word-map
-composition identity can still be recorded as a separate declaration.
+commutes with actual child maps. The comparison criterion in
+`PosetEndpointCriterion` reduces joint boringness to endpoint comparisons.
+`PosetBinaryRealization` realizes comparison-preserving binary tree
+embeddings by actual full boring schemes. `PosetBinaryComposition`
+proves the exact selected-carrier and ternary word-map composition
+identities; `PosetBinaryFactor` proves the converse range factorization
+at every finite height and at infinite height. The factor word map is
+unique even when the off-carrier full completions are not.
 `GapPathSampling` and `CompressedMapTransport` prove the exact equivalence
 of full boring maps on arbitrary retained levels and their original
 endpoints, including transport back to a compressed basic choice.

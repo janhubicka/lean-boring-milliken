@@ -1,0 +1,74 @@
+'BoringMilliken.PosetWords.BinaryForestModel.path_star_of_later' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.path_boring_iff_endpoint_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.endpointMap_boring_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.vectorLevel_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.heq_of_asWord_tree' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.vectorPartialMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.vectorPartialMap_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.vectorPartialMap_boring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.vectorCompletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.vectorCompletion_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding' depends on axioms: [propext]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.ofScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.node_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.rootMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.rootMap_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.boundaryMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.boundaryMap_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.realize_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.realize_node_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.node_prefix_mono' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.node_prefix_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.split_prefix_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryStrongEmbedding.comp' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.compose_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.compose_node_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.compose_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.compose_sourceLevel_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.exists_compose_node_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_range_subset_iff_exists_compose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.compose_finiteEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.factor_image_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_range_subset_iff_exists_compose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,39 @@
+import BoringMilliken.PosetEndpointCriterion
+import BoringMilliken.PosetBinaryRealization
+import BoringMilliken.PosetBinaryComposition
+import BoringMilliken.PosetBinaryFactor
+
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.path_star_of_later
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.path_boring_iff_endpoint_star
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.endpointMap_boring_iff
+#print axioms BoringMilliken.PosetWords.BinaryNode.vectorLevel_ancestor
+#print axioms BoringMilliken.PosetWords.BinaryNode.heq_of_asWord_tree
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.vectorPartialMap
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.vectorPartialMap_endpoint
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.vectorPartialMap_boring
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.vectorCompletion
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.vectorCompletion_agrees
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.ofScheme
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.node_injective
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.rootMap
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.rootMap_agrees
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.boundaryMap
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.boundaryMap_agrees
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.realize
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.realize_levels
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.realize_node_word
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.node_prefix_mono
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.node_prefix_reflect
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.split_prefix_reflect
+#print axioms BoringMilliken.PosetWords.BinaryStrongEmbedding.comp
+#print axioms BoringMilliken.PosetWords.BinaryScheme.compose
+#print axioms BoringMilliken.PosetWords.BinaryScheme.compose_levels
+#print axioms BoringMilliken.PosetWords.BinaryScheme.compose_node_word
+#print axioms BoringMilliken.PosetWords.BinaryScheme.compose_image
+#print axioms BoringMilliken.PosetWords.BinaryScheme.compose_sourceLevel_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.exists_compose_node_word
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_range_subset_iff_exists_compose
+#print axioms BoringMilliken.PosetWords.BinaryScheme.compose_finiteEmbedding
+#print axioms BoringMilliken.PosetWords.BinaryScheme.factor_image_unique
+#print axioms BoringMilliken.PosetWords.FiniteBinaryScheme.embedding_range_subset_iff_exists_compose

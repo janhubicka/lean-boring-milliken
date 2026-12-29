@@ -817,6 +817,26 @@ with source binary vectors, preserves their comparison relation, labels
 each actual child by the free bit, and proves compatibility of both
 actual edge maps. selectedPrescriptionEquiv_boring_iff is the exact
 two-way boringness statement for the correspondence of all partial
-prescriptions. The separate explicit identity of composed ternary
-word maps has not yet been packaged as a declaration; the finite
-word-range factorization used for the Ramsey theorems was already checked.
+prescriptions. The explicit word-map composition and factorization now follow
+from the following exact binary realization theorems.
+
+
+## Exact poset word-map composition and factorization
+
+`BinaryForestModel.endpointMap_boring_iff` characterizes actual partial
+binary endpoint maps by preservation of the componentwise comparison.
+`BinaryStrongEmbedding.realize_node_word` completes any synchronized
+comparison-preserving and free-split-preserving node embedding without
+altering its selected node images. Prefix induction proves both
+ancestry and free-bit reflection.
+
+`BinaryScheme.compose_sourceLevel_iff` identifies the selected node
+sets of the composite, and `BinaryScheme.compose_image` proves the
+literal ternary word-map composition identity. The converse
+`BinaryScheme.image_range_subset_iff_exists_compose` is exact without
+thinning, and `BinaryScheme.factor_image_unique` proves uniqueness of
+the factor word map (not of arbitrary off-carrier completions).
+`BinaryScheme.compose_finiteEmbedding` and
+`FiniteBinaryScheme.embedding_range_subset_iff_exists_compose` give
+the corresponding statements at every finite height, including zero.
+The manuscript's poset composition review TODO can therefore be retired.

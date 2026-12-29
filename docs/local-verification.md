@@ -1665,10 +1665,29 @@ new declarations depend only on ordinary Lean axioms.
 The general relative boring approximation equivalence is checked
 in both directions, for all finite heights and infinite points. The
 poset's actual induced safety is identified on all partial
-prescriptions with commuting child maps. The separate explicit
-composed ternary word-map identity is not yet a standalone declaration.
+prescriptions with commuting child maps. The explicit composed
+ternary word-map identity was checked in the following update.
 
 The second and third public full Lake runs (52606901802 and
 52609894011) both completed successfully, including the strict gate.
 The current change was checked using recovered pinned local replay;
 the new public Lake run is independent confirmation, not assumed green.
+
+
+## Binary realization, word-map composition, and converse (2026-12-29)
+
+The recovered pinned Lean replay checked 2190 reachable modules with
+zero failures or blocks. CheckCore has 2885 direct queries, including
+34 new queries in scripts/CheckPosetCompositionAxioms.lean.
+The corresponding report is docs/local-poset-composition-axioms.txt
+(SHA-256 b78fc9947f3c82d383faf711b6d745c8ffebd9cc413edf69dc426261cadaafdc).
+The manifest has 2212 directly audited exact-source entries. All 375
+production Lean modules are reachable, the project source hygiene and
+order-sensitivity checks pass, and all 13 audit tests pass. No
+nonstandard axioms occur in the audited declarations.
+
+The exact geometric composition and factorization of ternary word
+maps are verified at all finite heights and infinite height. The
+previous public full Lake run (52613714231) also completed successfully.
+The current change was checked using recovered pinned local replay;
+its public Lake run is independent confirmation, not assumed green.

@@ -369,3 +369,7 @@ import BoringMilliken.StrongTailReflection
 import BoringMilliken.StrongBoundaryReflection
 import BoringMilliken.RelativeStrongEquivalence
 import BoringMilliken.PosetInducedSafety
+import BoringMilliken.PosetEndpointCriterion
+import BoringMilliken.PosetBinaryRealization
+import BoringMilliken.PosetBinaryComposition
+import BoringMilliken.PosetBinaryFactor
