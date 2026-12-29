@@ -1,3 +1,9 @@
+import BoringMilliken.RegularWordTree
+import BoringMilliken.PosetBinaryModel
+import BoringMilliken.PosetWordEmbedding
+import BoringMilliken.PosetBinaryPaths
+import BoringMilliken.PosetBinaryScheme
+import BoringMilliken.PosetSchemeEmbedding
 import BoringMilliken.PosetWords
 import BoringMilliken.PosetUniversal
 import BoringMilliken.PosetSafety
@@ -2375,3 +2381,100 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.finiteEmbeddings
 #print axioms BoringMilliken.finiteEmbeddings_card
 #print axioms BoringMilliken.bigRamsey_of_envelopes
+
+-- Poset geometry
+#print axioms BoringMilliken.WordNode
+#print axioms BoringMilliken.WordNode.le_iff_prefix
+#print axioms BoringMilliken.WordNode.length_mono
+#print axioms BoringMilliken.WordNode.eq_of_le_length
+#print axioms BoringMilliken.WordNode.length_lt
+#print axioms BoringMilliken.WordNode.take
+#print axioms BoringMilliken.WordNode.take_le
+#print axioms BoringMilliken.WordNode.le_take
+#print axioms BoringMilliken.WordNode.commonPrefix
+#print axioms BoringMilliken.WordNode.commonPrefix_left
+#print axioms BoringMilliken.WordNode.commonPrefix_right
+#print axioms BoringMilliken.WordNode.commonPrefix_greatest
+#print axioms BoringMilliken.WordNode.pred_length
+#print axioms BoringMilliken.WordNode.iterate_pred_length
+#print axioms BoringMilliken.WordNode.iterate_pred_le
+#print axioms BoringMilliken.WordNode.covBy_iff_length
+#print axioms BoringMilliken.WordNode.append
+#print axioms BoringMilliken.WordNode.covBy_append
+#print axioms BoringMilliken.WordNode.child_exists_letter
+#print axioms BoringMilliken.WordNode.append_injective
+#print axioms BoringMilliken.WordNode.childEquiv
+#print axioms BoringMilliken.WordNode.rootedTree
+#print axioms BoringMilliken.WordNode.ambientTree
+#print axioms BoringMilliken.WordNode.ambient_level
+#print axioms BoringMilliken.PosetWords.BinaryNode.splitEquiv
+#print axioms BoringMilliken.PosetWords.BinaryNode.width
+#print axioms BoringMilliken.PosetWords.BinaryNode.enum
+#print axioms BoringMilliken.PosetWords.BinaryNode.rank_append
+#print axioms BoringMilliken.PosetWords.BinaryNode.lex_append_cases
+#print axioms BoringMilliken.PosetWords.BinaryNode.lex_rank_lt
+#print axioms BoringMilliken.PosetWords.binaryForest
+#print axioms BoringMilliken.PosetWords.vectorLevel
+#print axioms BoringMilliken.PosetWords.levelChildBit
+#print axioms BoringMilliken.PosetWords.levelChildBit_append
+#print axioms BoringMilliken.PosetWords.vectorLevel_append
+#print axioms BoringMilliken.PosetWords.binaryOrdered
+#print axioms BoringMilliken.PosetWords.concreteBinaryModel
+#print axioms BoringMilliken.PosetWords.concreteBoringSystem
+#print axioms BoringMilliken.PosetWords.prefix_letter
+#print axioms BoringMilliken.PosetWords.prec_prefix_mono
+#print axioms BoringMilliken.PosetWords.prec_prefix_right_iff
+#print axioms BoringMilliken.PosetWords.prec_prefix_left_iff
+#print axioms BoringMilliken.PosetWords.boring_gap
+#print axioms BoringMilliken.PosetWords.BoringWordMap
+#print axioms BoringMilliken.PosetWords.BoringWordMap.image_prefix
+#print axioms BoringMilliken.PosetWords.BoringWordMap.image_letter
+#print axioms BoringMilliken.PosetWords.BoringWordMap.image_injective
+#print axioms BoringMilliken.PosetWords.BoringWordMap.equal_length_relations
+#print axioms BoringMilliken.PosetWords.BoringWordMap.image_prec_iff
+#print axioms BoringMilliken.PosetWords.BoringWordMap.orderEmbedding
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.pathNode
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.pathNode_zero
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.pathNode_step
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.path_star_iff
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.path_tree
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.path_prefix
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.vectorMap
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.vectorMap_star_iff
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.vectorMap_tree
+#print axioms BoringMilliken.PosetWords.BinaryForestModel.vectorMap_prefix
+#print axioms BoringMilliken.PosetWords.BinaryNode.castNode
+#print axioms BoringMilliken.PosetWords.BinaryNode.castNode_star
+#print axioms BoringMilliken.PosetWords.BinaryNode.castNode_tree
+#print axioms BoringMilliken.PosetWords.BinaryNode.castNode_word
+#print axioms BoringMilliken.PosetWords.BinaryNode.lowerNode_snoc
+#print axioms BoringMilliken.PosetWords.BinaryNode.upperNode_snoc
+#print axioms BoringMilliken.PosetWords.BinaryScheme
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_append
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_star_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_tree
+#print axioms BoringMilliken.PosetWords.BinaryScheme.nodeImage_append_prefix
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage_exists
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage_lower
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage_upper
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage_upper_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage_cross_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage_append_lower_prefix
+#print axioms BoringMilliken.PosetWords.BinaryScheme.wordImage_append_upper_prefix
+#print axioms BoringMilliken.PosetWords.ofFn_snoc
+#print axioms BoringMilliken.PosetWords.letter_ofFn
+#print axioms BoringMilliken.PosetWords.upper_ofFn_iff
+#print axioms BoringMilliken.PosetWords.noCross_ofFn_iff
+#print axioms BoringMilliken.PosetWords.noCross_snoc_iff
+#print axioms BoringMilliken.PosetWords.prefix_of_endpoint_prefixes
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_ofFn
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_length
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_upper_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_cross_iff
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_split_prefix
+#print axioms BoringMilliken.PosetWords.BinaryScheme.boringWordMap
+#print axioms BoringMilliken.PosetWords.BinaryScheme.orderEmbedding
+#print axioms BoringMilliken.PosetWords.BinaryScheme.image_prec_iff

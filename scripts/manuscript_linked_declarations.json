@@ -9987,5 +9987,670 @@
     "blob": "a4b50b370a3e3d716c3fd0607d4e44268eb58093",
     "status": "relative",
     "marker": "thm:poset-brd: conditional envelope-to-BRD transfer"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.le_iff_prefix",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.length_mono",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.eq_of_le_length",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.length_lt",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.take",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.take_le",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.le_take",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.commonPrefix",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.commonPrefix_left",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.commonPrefix_right",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.commonPrefix_greatest",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.pred_length",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.iterate_pred_length",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.iterate_pred_le",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.covBy_iff_length",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.append",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.covBy_append",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.child_exists_letter",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.append_injective",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.childEquiv",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.rootedTree",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.ambientTree",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/RegularWordTree.lean",
+    "declaration": "BoringMilliken.WordNode.ambient_level",
+    "blob": "ece5b1444bbdf05de7957d12116a914c916d45b8",
+    "status": "verified",
+    "marker": "reusable regular word tree"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.splitEquiv",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.width",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.enum",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.rank_append",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.lex_append_cases",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.lex_rank_lt",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.binaryForest",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.vectorLevel",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.levelChildBit",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.levelChildBit_append",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.vectorLevel_append",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.binaryOrdered",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.concreteBinaryModel",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryModel.lean",
+    "declaration": "BoringMilliken.PosetWords.concreteBoringSystem",
+    "blob": "003fdcc4dfe305b46336f6e7791b6ef48654250b",
+    "status": "verified",
+    "marker": "obs:poset-safe: concrete binary ambient model"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.prefix_letter",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.prec_prefix_mono",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.prec_prefix_right_iff",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.prec_prefix_left_iff",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.boring_gap",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BoringWordMap",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BoringWordMap.image_prefix",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BoringWordMap.image_letter",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BoringWordMap.image_injective",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BoringWordMap.equal_length_relations",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BoringWordMap.image_prec_iff",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetWordEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BoringWordMap.orderEmbedding",
+    "blob": "5e96ae6eecdcb8a9bb66c0ad2a483fff8292313b",
+    "status": "relative",
+    "marker": "lem:poset-embedding: global word-map criterion"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.pathNode",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.pathNode_zero",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.pathNode_step",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.path_star_iff",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.path_tree",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.path_prefix",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.vectorMap",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.vectorMap_star_iff",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.vectorMap_tree",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryPaths.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryForestModel.vectorMap_prefix",
+    "blob": "7b1259d9efb151ca59ed7a39ad739b6d6030cd4d",
+    "status": "relative",
+    "marker": "lem:poset-embedding: binary model path comparison"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.castNode",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.castNode_star",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.castNode_tree",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.castNode_word",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.lowerNode_snoc",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryNode.upperNode_snoc",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_append",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_star_iff",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_tree",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.nodeImage_append_prefix",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage_exists",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage_lower",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage_upper",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage_upper_iff",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage_cross_iff",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage_append_lower_prefix",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetBinaryScheme.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.wordImage_append_upper_prefix",
+    "blob": "364fa04f5f6e6ae21fe6856d4afc59b9f165bfd6",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme word transport"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.ofFn_snoc",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.letter_ofFn",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.upper_ofFn_iff",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.noCross_ofFn_iff",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.noCross_snoc_iff",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.prefix_of_endpoint_prefixes",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_ofFn",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_length",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_upper_iff",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_cross_iff",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_split_prefix",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.boringWordMap",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.orderEmbedding",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
+  },
+  {
+    "path": "BoringMilliken/PosetSchemeEmbedding.lean",
+    "declaration": "BoringMilliken.PosetWords.BinaryScheme.image_prec_iff",
+    "blob": "647bb941f0f2d8b0c646b4f46654e1188b126603",
+    "status": "verified",
+    "marker": "lem:poset-embedding: actual full scheme order embedding"
   }
 ]

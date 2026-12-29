@@ -1,0 +1,107 @@
+'BoringMilliken.WordNode' does not depend on any axioms
+'BoringMilliken.WordNode.le_iff_prefix' depends on axioms: [propext]
+'BoringMilliken.WordNode.length_mono' depends on axioms: [propext]
+'BoringMilliken.WordNode.eq_of_le_length' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.length_lt' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.take' does not depend on any axioms
+'BoringMilliken.WordNode.take_le' depends on axioms: [propext]
+'BoringMilliken.WordNode.le_take' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.commonPrefix' depends on axioms: [propext]
+'BoringMilliken.WordNode.commonPrefix_left' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.commonPrefix_right' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.commonPrefix_greatest' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.pred_length' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.iterate_pred_length' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.iterate_pred_le' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.covBy_iff_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.WordNode.append' does not depend on any axioms
+'BoringMilliken.WordNode.covBy_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.WordNode.child_exists_letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.WordNode.append_injective' depends on axioms: [propext]
+'BoringMilliken.WordNode.childEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.WordNode.rootedTree' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.WordNode.ambientTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.WordNode.ambient_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.splitEquiv' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.width' does not depend on any axioms
+'BoringMilliken.PosetWords.BinaryNode.enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.rank_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.lex_append_cases' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.lex_rank_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.binaryForest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.vectorLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.levelChildBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.levelChildBit_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.vectorLevel_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.binaryOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.concreteBinaryModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.concreteBoringSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.prefix_letter' depends on axioms: [propext]
+'BoringMilliken.PosetWords.prec_prefix_mono' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.prec_prefix_right_iff' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.prec_prefix_left_iff' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.boring_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BoringWordMap' depends on axioms: [propext]
+'BoringMilliken.PosetWords.BoringWordMap.image_prefix' depends on axioms: [propext]
+'BoringMilliken.PosetWords.BoringWordMap.image_letter' depends on axioms: [propext]
+'BoringMilliken.PosetWords.BoringWordMap.image_injective' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BoringWordMap.equal_length_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BoringWordMap.image_prec_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BoringWordMap.orderEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.pathNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.pathNode_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.pathNode_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.path_star_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.path_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.path_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.vectorMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.vectorMap_star_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.vectorMap_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryForestModel.vectorMap_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.castNode' does not depend on any axioms
+'BoringMilliken.PosetWords.BinaryNode.castNode_star' does not depend on any axioms
+'BoringMilliken.PosetWords.BinaryNode.castNode_tree' does not depend on any axioms
+'BoringMilliken.PosetWords.BinaryNode.castNode_word' does not depend on any axioms
+'BoringMilliken.PosetWords.BinaryNode.lowerNode_snoc' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryNode.upperNode_snoc' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_star_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.nodeImage_append_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage_upper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage_cross_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage_append_lower_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.wordImage_append_upper_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BoringMilliken.PosetWords.ofFn_snoc' depends on axioms: [propext, Quot.sound]
+'BoringMilliken.PosetWords.letter_ofFn' depends on axioms: [propext]
+'BoringMilliken.PosetWords.upper_ofFn_iff' depends on axioms: [propext]
+'BoringMilliken.PosetWords.noCross_ofFn_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.noCross_snoc_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.prefix_of_endpoint_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_upper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_cross_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_split_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.boringWordMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.orderEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoringMilliken.PosetWords.BinaryScheme.image_prec_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

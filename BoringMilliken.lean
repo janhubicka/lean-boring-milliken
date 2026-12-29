@@ -287,3 +287,9 @@ import BoringMilliken.PosetEnvelope
 import BoringMilliken.PosetCodingBlocks
 import BoringMilliken.EnvelopeColour
 import BoringMilliken.PosetRamseyTransfer
+import BoringMilliken.RegularWordTree
+import BoringMilliken.PosetBinaryModel
+import BoringMilliken.PosetWordEmbedding
+import BoringMilliken.PosetBinaryPaths
+import BoringMilliken.PosetBinaryScheme
+import BoringMilliken.PosetSchemeEmbedding

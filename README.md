@@ -401,9 +401,15 @@ ternary words and its explicit order embedding of any bijectively
 enumerated partial order. `PosetSafety` gives the reusable ordered-safe
 monotone binary prescription system, and `PosetBinary` transports it
 to an actual forest when supplied the binary level/edge model.
-`PosetWordSteps`, `PosetEnvelope`, `PosetCodingBlocks`, and
-`PosetRamseyTransfer` check the local comparison identities, bounded
-column marks, dense coding block cover and abstract finite-envelope
-big Ramsey degree transfer. The concrete binary model construction,
-global strong-subtree embedding/cover and coding-scheme assembly are
-still to be completed.
+`RegularWordTree` equips finite-alphabet words with Mathlib's rooted-tree
+structure and the Milliken ambient-tree API. `PosetBinaryModel` realizes
+the regular binary forest and its ordered-safe system without a supplied
+binary model. `PosetBinaryScheme` and `PosetSchemeEmbedding` construct
+the order embedding associated with every full extension scheme
+(including unequal-length words); `PosetWordEmbedding` factors out the
+global comparison criterion.
+`PosetEnvelope`, `PosetCodingBlocks`, and `PosetRamseyTransfer` check
+bounded column marks, dense coding block cover and abstract finite-envelope
+big Ramsey degree transfer. The explicit identification with the
+projected strong subtree, finite-prefix and induced-system transport,
+geometric envelope cover and coding-scheme assembly remain to be completed.

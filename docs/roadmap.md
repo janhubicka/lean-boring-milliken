@@ -556,10 +556,12 @@ cone induction and boring transfers.
 The universal all-amalgamation order and embedding, the monotone binary
 ordered-safety construction, local comparison preservation, finite
 column marks, abstract finite-envelope colour transfer, and dense
-coding block cover are now checked. Next construct the actual regular
-two-tree model satisfying `BinaryForestModel`; assemble `PosetWordSteps`
-through strong subtree gaps and unequal-length words; realize the marked
-envelopes geometrically and instantiate `bigRamsey_of_envelopes`.
+coding block cover are now checked. The actual regular two-tree model
+satisfying `BinaryForestModel` is constructed, and each concrete full
+scheme induces an order embedding including unequal-length words.
+Next identify the scheme word map with the actual projection carrier
+and finite-prefix maps, prove induced-system correspondence, realize
+the marked envelopes geometrically and instantiate `bigRamsey_of_envelopes`.
 For coding trees, construct the lifted schemes on the original forest,
 prove their composition/factorization through the compressed levels,
 and apply the existing extension-scheme Milliken theorem.

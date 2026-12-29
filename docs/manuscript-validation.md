@@ -498,10 +498,17 @@ further elaboration work. No new mathematical error was identified.
   are monotone. `BinaryForestModel.boringSystem` transports to the
   actual forest API given a model with the stated level and child
   equivalences; `preserves_reflects` is the actual one-edge equivalence
-  under those hypotheses. The model's existence is not proved yet.
+  under those hypotheses. `PosetWords.concreteBinaryModel` supplies those hypotheses for the actual
+  regular binary forest, using Mathlib's `RootedTree` and the existing
+  `AmbientTree` interface via `RegularWordTree`.
 - `PosetWordSteps` proves the local boring and free-split comparison
-  identities from the proof of `lem:poset-embedding`. The complete
-  assembly through a strong subtree and unequal word lengths is pending.
+  identities. `PosetWords.BinaryScheme.orderEmbedding` now assembles
+  the actual full extension scheme into an order embedding of the
+  entire ternary-word poset, with no supplied-model hypothesis.
+  `image_prec_iff` also handles unequal word lengths.
+  The explicit identification with the projection carrier, the finite
+  version, and induced-system correspondence remain pending; hence
+  `lem:poset-embedding` retains a partial marker.
 - `PosetWords.Envelope` proves precisely the marked-level bound
   `1+k+4^k` and that each skipped column repeats a strictly earlier
   marked column, including the absent-letter symbol. Geometric realization

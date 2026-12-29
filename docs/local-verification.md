@@ -1368,3 +1368,23 @@ envelope certificate, dense block covering and conditional big Ramsey
 transfer are checked. The realization of the binary forest model, the
 global strong-subtree embedding and envelope geometry, and the coding
 scheme lift/factorization and final theorems remain open.
+
+## Poset application, concrete binary geometry (2026-12-29)
+
+Six additional exported project modules compile in the recovered
+pinned-source local environment. Aggregate replay checked 2083 modules
+(zero failed or blocked); CheckCore contains 2195 axiom queries and the
+95 new declarations are also audited directly in
+`docs/local-poset-geometry-axioms.txt`. Axiom report checks, exact source
+linkage for 1522 declarations, project source hygiene for 295 Lean files,
+module graph, order-sensitivity and the 13 checker tests all pass.
+Complete report SHA256:
+`8ca4d91753d5994b37dc8bd6213ee8ceb37c1058040ce377fa8592206299bca2`.
+
+This remains a recovered reduced-import replay, not an ordinary full
+Lake build. The concrete ordered binary forest exists and every actual
+full scheme induces a poset order embedding without a supplied-model
+hypothesis. Unequal-length words are included. Explicit correspondence
+with the selected strong-product projection, its finite versions and
+induced systems, the envelope cover, coding-scheme assembly and the
+final application theorems remain open.
