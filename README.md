@@ -282,8 +282,16 @@ See `docs/local-verification.md` for the precise boundary.
   nonempty interval of a given scheme and relative surjectivity of
   the infinite projection in positive dimension. Every contained
   boring strong product lifts to a full boring subscheme of that
-  containing scheme. Projection monotonicity, the finite-height
-  variant, tail rebasing, A.4 and the final applications remain.
+  containing scheme.
+* `SchemeProjectionOrder`, `FiniteSchemeProjection` and
+  `FiniteRelativeProjection`: projection membership is characterized
+  by the ancestor ranges of all earlier blocks; finite projection is
+  independent of the chosen extension, is compatible with prefixes,
+  and is monotone. Both directions of relative projection are proved
+  in positive dimension, including finite boring strong products
+  represented as realized finite prefixes. Tail rebasing, A.4,
+  the final applications, and the separate intrinsic finite-product
+  representation bridge remain.
 * `ProjectionCore`: backwards-compatible re-export of the general projection
   transfer in `RamseySpace.NeighborhoodProjection`.
 

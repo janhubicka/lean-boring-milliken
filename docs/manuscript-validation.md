@@ -206,3 +206,32 @@ subscheme of the given containing scheme. Level inclusion follows
 from carrier inclusion. The forward projection-monotonicity
 direction, finite-height case, tail-forest reindexing, A.4,
 and final Ellentuck applications remain unproved.
+
+
+### Projection order and finite relative projection
+
+`FullScheme.projection_of_earlier_ranges` proves that a node at a
+selected level belongs to the projection whenever its ancestor at
+each earlier selected level lies in the corresponding ambient full
+map's range. The converse follows from
+`projection_ancestor_in_range`. `projection_respects_earlier` propagates
+range comparison through the actual selected predecessor nodes of a
+subscheme, proving `projection_mono`.
+
+`FiniteScheme.projectionCarrier` takes the initial part of a projection
+of an infinite extension. `projectionCarrier_eq_of_extension` and
+`projectionCarrier_approx` prove independence of the extension and
+commutation with approximation. Finite comparison implies finite
+projection inclusion, by relative extension at the exact depth.
+`FullScheme.finiteRelativeProjection_surjective` completes just the
+prescribed finite boundaries inside the ambient scheme while
+allowing arbitrary behavior beyond the requested height. Its input
+is a boring infinite strong product whose **finite initial part**
+is contained in the ambient projection; its infinite continuation
+need not be contained. `finiteRelativeProjection_iff` and
+`relativeProjection_iff` give both relative image equalities (in
+positive dimension, for the realized finite-prefix representation).
+The manuscript's intrinsic finite strong product representation
+still needs its realization bridge independently formalized.
+Tail rebasing, the one-level extension identification, A.4 and
+the final concrete Ellentuck applications remain.

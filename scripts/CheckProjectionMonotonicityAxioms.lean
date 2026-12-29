@@ -1,0 +1,21 @@
+import BoringMilliken.SchemeProjectionOrder
+import BoringMilliken.FiniteSchemeProjection
+import BoringMilliken.FiniteRelativeProjection
+
+#print axioms BoringMilliken.Forest.ancestor_of_common_descendant
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_root_range
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_step_range
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_of_earlier_ranges
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_respects_earlier
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_mono
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_initialPart_subset_of_prefix_eq
+#print axioms BoringMilliken.OrderedForest.FullScheme.projection_initialPart_eq_of_prefix_eq
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.projectionCarrier
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.projectionCarrier_eq_of_extension
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.projectionCarrier_approx
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.exists_relativeExtension
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.projectionCarrier_subset
+#print axioms BoringMilliken.OrderedForest.FiniteScheme.projectionCarrier_mono
+#print axioms BoringMilliken.OrderedForest.FullScheme.finiteRelativeProjection_surjective
+#print axioms BoringMilliken.OrderedForest.FullScheme.finiteRelativeProjection_iff
+#print axioms BoringMilliken.OrderedForest.FullScheme.relativeProjection_iff

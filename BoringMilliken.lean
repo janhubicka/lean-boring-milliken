@@ -238,3 +238,6 @@ import BoringMilliken.AbsoluteFullMap
 import BoringMilliken.SchemeRelativeCompletion
 import BoringMilliken.SchemeProjectionRanges
 import BoringMilliken.SchemeRelativeProjection
+import BoringMilliken.SchemeProjectionOrder
+import BoringMilliken.FiniteSchemeProjection
+import BoringMilliken.FiniteRelativeProjection

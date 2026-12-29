@@ -1179,3 +1179,22 @@ checker tests and order-sensitivity regression pass. As before,
 this is local reduced-import replay, not a standard Lake build.
 Projection monotonicity, finite-height relative surjectivity,
 tail rebasing and A.4 are outstanding. Density is unchanged.
+
+
+### Projection monotonicity and finite relative lifting
+
+Three new production modules compile locally:
+`SchemeProjectionOrder`, `FiniteSchemeProjection`, and
+`FiniteRelativeProjection`. The two relative projection directions,
+finite-prefix independence and compatibility, and relative finite
+lifting without assuming containment of an infinite continuation
+are checked. The finite target is represented as a realized prefix
+of a boring strong product. The separate intrinsic finite-product
+representation bridge, tail rebasing and A.4 remain.
+
+All 17 new declarations pass direct axiom checks in
+`local-projection-monotonicity-axioms.txt`; all 1048 exact linked
+source blobs and unique audit commands match. The 243-module
+production graph, root-only source hygiene, 13 checker tests and
+order-sensitivity regression pass. Verification is local
+reduced-import replay, not a standard Lake build. Density is unchanged.

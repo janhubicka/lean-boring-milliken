@@ -431,3 +431,14 @@ public interface. Next prove monotonicity of the projection, the
 finite-height variant and the reindexing into the tail forest;
 use relative lifting and the boring HL theorem to obtain A.4,
 then apply abstract Ellentuck and the projection transfer.
+
+
+**Update (projection order and finite relative lifting):** the two
+relative projection directions are established for infinite schemes
+and for realized finite boring strong-product prefixes. The
+ancestor-range characterization makes the map monotone and
+makes finite projection independent of the chosen continuation.
+Check the intrinsic finite strong-product representation bridge,
+rebase the actual tail forest and induced boring system, and
+identify one-level extensions with root products. Then use
+boring HL for A.4 and the upstream Ellentuck/projection theorems.
