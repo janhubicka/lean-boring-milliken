@@ -270,3 +270,8 @@ import BoringMilliken.DensityFiniteAMGM
 import BoringMilliken.DensityIndependent
 import BoringMilliken.DensityGridLaw
 import BoringMilliken.DensityGridCompare
+import BoringMilliken.DensityIndependentMap
+import BoringMilliken.DensityGridJensen
+import BoringMilliken.DensityGridRestrict
+import BoringMilliken.DensityConeLaw
+import BoringMilliken.DensityConeGrid

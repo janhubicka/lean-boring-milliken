@@ -1,0 +1,36 @@
+import BoringMilliken.DensityIndependentMap
+import BoringMilliken.DensityGridJensen
+import BoringMilliken.DensityGridRestrict
+import BoringMilliken.DensityConeLaw
+import BoringMilliken.DensityConeGrid
+
+#print axioms BoringMilliken.Density.independentExpectation_map
+#print axioms BoringMilliken.Density.independent_readout_probability
+#print axioms BoringMilliken.Density.independent_readout_mass
+#print axioms BoringMilliken.Density.independent_row_readout
+#print axioms BoringMilliken.Density.independent_injective_readout_mass
+#print axioms BoringMilliken.Density.independent_row_restrict
+#print axioms BoringMilliken.Density.gridGoodOn
+#print axioms BoringMilliken.Density.gridProbabilityOn
+#print axioms BoringMilliken.Density.rowWorksOn
+#print axioms BoringMilliken.Density.gridGoodOn_insert
+#print axioms BoringMilliken.Density.gridGoodOn_readout
+#print axioms BoringMilliken.Density.rowChanceOn
+#print axioms BoringMilliken.Density.gridProbabilityOn_insert
+#print axioms BoringMilliken.Density.gridProbabilityOn_readout
+#print axioms BoringMilliken.Density.gridProbabilityOn_jensen
+#print axioms BoringMilliken.Density.gridProbabilityOn_empty
+#print axioms BoringMilliken.Density.gridProbability_jensen
+#print axioms BoringMilliken.Density.gridProbability_restrict
+#print axioms BoringMilliken.Density.gridProbability_surjective
+#print axioms BoringMilliken.Density.coneWeight
+#print axioms BoringMilliken.Density.coneWeight_nonneg
+#print axioms BoringMilliken.Density.coneWeight_total
+#print axioms BoringMilliken.Density.coneProbability_eq_weight_sum
+#print axioms BoringMilliken.Density.coneWeight_self
+#print axioms BoringMilliken.Density.coneWeight_child_mixture
+#print axioms BoringMilliken.Density.forest_coneProbability_eq_independent
+#print axioms BoringMilliken.Density.forestGridProbability
+#print axioms BoringMilliken.Density.forestGridProbability_jensen
+#print axioms BoringMilliken.Density.forestGridProbability_bounds
+#print axioms BoringMilliken.Density.forestGridProbability_terminal

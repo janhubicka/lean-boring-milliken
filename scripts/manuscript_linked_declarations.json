@@ -8916,5 +8916,215 @@
     "blob": "abbb964f89e84b44288be355c5dcec123f46571a",
     "status": "relative",
     "marker": "Density: DensityGridCompare"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentMap.lean",
+    "declaration": "BoringMilliken.Density.independentExpectation_map",
+    "blob": "30144a8499a045f5d859626611dbc6c6c9827745",
+    "status": "relative",
+    "marker": "independent readout and injective restriction"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentMap.lean",
+    "declaration": "BoringMilliken.Density.independent_readout_probability",
+    "blob": "30144a8499a045f5d859626611dbc6c6c9827745",
+    "status": "relative",
+    "marker": "independent readout and injective restriction"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentMap.lean",
+    "declaration": "BoringMilliken.Density.independent_readout_mass",
+    "blob": "30144a8499a045f5d859626611dbc6c6c9827745",
+    "status": "relative",
+    "marker": "independent readout and injective restriction"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentMap.lean",
+    "declaration": "BoringMilliken.Density.independent_row_readout",
+    "blob": "30144a8499a045f5d859626611dbc6c6c9827745",
+    "status": "relative",
+    "marker": "independent readout and injective restriction"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentMap.lean",
+    "declaration": "BoringMilliken.Density.independent_injective_readout_mass",
+    "blob": "30144a8499a045f5d859626611dbc6c6c9827745",
+    "status": "relative",
+    "marker": "independent readout and injective restriction"
+  },
+  {
+    "path": "BoringMilliken/DensityIndependentMap.lean",
+    "declaration": "BoringMilliken.Density.independent_row_restrict",
+    "blob": "30144a8499a045f5d859626611dbc6c6c9827745",
+    "status": "relative",
+    "marker": "independent readout and injective restriction"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.gridGoodOn",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.gridProbabilityOn",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.rowWorksOn",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.gridGoodOn_insert",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.gridGoodOn_readout",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.rowChanceOn",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.gridProbabilityOn_insert",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.gridProbabilityOn_readout",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.gridProbabilityOn_jensen",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.gridProbabilityOn_empty",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridJensen.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_jensen",
+    "blob": "c7ef0366b739f8ab3d5dd41d5ace239887a3ecad",
+    "status": "relative",
+    "marker": "rectangular grid Jensen inequality"
+  },
+  {
+    "path": "BoringMilliken/DensityGridRestrict.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_restrict",
+    "blob": "51dc47bc20702fe76ad60e749140a7626aa1a01d",
+    "status": "relative",
+    "marker": "surjective restriction of grid event"
+  },
+  {
+    "path": "BoringMilliken/DensityGridRestrict.lean",
+    "declaration": "BoringMilliken.Density.gridProbability_surjective",
+    "blob": "51dc47bc20702fe76ad60e749140a7626aa1a01d",
+    "status": "relative",
+    "marker": "surjective restriction of grid event"
+  },
+  {
+    "path": "BoringMilliken/DensityConeLaw.lean",
+    "declaration": "BoringMilliken.Density.coneWeight",
+    "blob": "e5a1bf418cb16c09726f75e28d0a1d08cd9dac8f",
+    "status": "relative",
+    "marker": "conditional walk law and product measure"
+  },
+  {
+    "path": "BoringMilliken/DensityConeLaw.lean",
+    "declaration": "BoringMilliken.Density.coneWeight_nonneg",
+    "blob": "e5a1bf418cb16c09726f75e28d0a1d08cd9dac8f",
+    "status": "relative",
+    "marker": "conditional walk law and product measure"
+  },
+  {
+    "path": "BoringMilliken/DensityConeLaw.lean",
+    "declaration": "BoringMilliken.Density.coneWeight_total",
+    "blob": "e5a1bf418cb16c09726f75e28d0a1d08cd9dac8f",
+    "status": "relative",
+    "marker": "conditional walk law and product measure"
+  },
+  {
+    "path": "BoringMilliken/DensityConeLaw.lean",
+    "declaration": "BoringMilliken.Density.coneProbability_eq_weight_sum",
+    "blob": "e5a1bf418cb16c09726f75e28d0a1d08cd9dac8f",
+    "status": "relative",
+    "marker": "conditional walk law and product measure"
+  },
+  {
+    "path": "BoringMilliken/DensityConeLaw.lean",
+    "declaration": "BoringMilliken.Density.coneWeight_self",
+    "blob": "e5a1bf418cb16c09726f75e28d0a1d08cd9dac8f",
+    "status": "relative",
+    "marker": "conditional walk law and product measure"
+  },
+  {
+    "path": "BoringMilliken/DensityConeLaw.lean",
+    "declaration": "BoringMilliken.Density.coneWeight_child_mixture",
+    "blob": "e5a1bf418cb16c09726f75e28d0a1d08cd9dac8f",
+    "status": "relative",
+    "marker": "conditional walk law and product measure"
+  },
+  {
+    "path": "BoringMilliken/DensityConeLaw.lean",
+    "declaration": "BoringMilliken.Density.forest_coneProbability_eq_independent",
+    "blob": "e5a1bf418cb16c09726f75e28d0a1d08cd9dac8f",
+    "status": "relative",
+    "marker": "conditional walk law and product measure"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGrid.lean",
+    "declaration": "BoringMilliken.Density.forestGridProbability",
+    "blob": "23a6d541418f6095183b2c0b3faef8483eeec7c0",
+    "status": "relative",
+    "marker": "actual forest grid potential"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGrid.lean",
+    "declaration": "BoringMilliken.Density.forestGridProbability_jensen",
+    "blob": "23a6d541418f6095183b2c0b3faef8483eeec7c0",
+    "status": "relative",
+    "marker": "actual forest grid potential"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGrid.lean",
+    "declaration": "BoringMilliken.Density.forestGridProbability_bounds",
+    "blob": "23a6d541418f6095183b2c0b3faef8483eeec7c0",
+    "status": "relative",
+    "marker": "actual forest grid potential"
+  },
+  {
+    "path": "BoringMilliken/DensityConeGrid.lean",
+    "declaration": "BoringMilliken.Density.forestGridProbability_terminal",
+    "blob": "23a6d541418f6095183b2c0b3faef8483eeec7c0",
+    "status": "relative",
+    "marker": "actual forest grid potential"
   }
 ]

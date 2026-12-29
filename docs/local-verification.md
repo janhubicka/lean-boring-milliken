@@ -1315,3 +1315,19 @@ pass. Complete report SHA256:
 This remains the recovered reduced-import replay, not an ordinary full
 Lake build. The mixed-grid comparison is proved, but the assembly
 with actual cone laws and the remaining density induction are open.
+
+## Jensen, surjective projection and actual cone laws (2026-12-29)
+
+Five new project modules compile in the recovered pinned-source local
+environment. The aggregate replay checked 2065 modules (zero failed
+or blocked). The complete CheckCore audit contains 1977 axiom queries,
+including all 30 new declarations; the direct report is
+`docs/local-density-cone-grid-axioms.txt`. The axiom report checker,
+exact source linkage for 1304 declarations, source hygiene for 277 Lean
+files, module graph, order-sensitivity and the 13 checker tests all pass.
+Complete report SHA256:
+`231d2386b89529fffdee73d48d2add1e2fbaef58dd8d52d275493784ebd6e8f2`.
+This remains the recovered reduced-import replay, not an ordinary full
+Lake build. The concrete Jensen bound, terminal potential, mixture and
+surjective restriction are checked. Actual drift assembly and the
+density cone induction and boring transfers are not yet proved.

@@ -21,7 +21,7 @@
 | Lemma `ind-step`, after stabilization | `PrioritySlices.lean`, `SelectedForestLevels.lean`, `SelectedForestSafety.lean`, `RelabelDefaultStability.lean`, `SelectedForestInduction.lean` | Relative: lower-dimensional product density and the explicit assertion `ProductDefaultStabilizationStatement` imply the higher-dimensional somewhere-dense statement. The selected strong product is an actual ordered forest; its default stability survives relabelling and the lower-dimensional branch claim applies there. The final map transfers back to the original forest. Constructing the stabilizing product from the lower-dimensional strong theorem remains open. |
 | At-most-one-right obstruction | `Examples.lean` | Partial: example is ordered-safe, not independent, and cannot have two distinct right choices. The two-level tree counterexample is not yet formalized. |
 | Independence | `Conditioning.lean` | Relative: exact per-level singleton characterization and safe insertion. Full density corollary not proved. |
-| Lemma `grid-amplification` | `Density.lean` | Partial: numerical telescoping conditional on the mixed-grid per-level difference bound; no grid probability estimate yet. |
+| Lemma `grid-amplification` | `Density.lean` | Partial: actual cone Jensen lower bound, surjective restriction, mixed-grid comparison and cone laws checked; assembly into local drift and telescoping remains. |
 | Lemma `dense-extensions` | `Density.lean`, `InfiniteExtraction.lean` | Partial finite average extraction; relative complete infinite implication under the finite-average hypothesis, with finite root families and zero for nonlater levels. |
 | Lemma `ramsey-projection` (new abstract lemma) | `RamseySpace.ApproximationProjection` | Relative: the approximation-system formulation proves continuous openness, surjectivity and transfer of both Ramsey conclusions from the exact image and lift hypotheses. The geometric image and lift for boring schemes remain unverified. |
 | Abstract Ellentuck theorem | `RamseySpace.AbstractEllentuck` in the pinned Ramsey-space library | Verified relative to its typed presentation of the manuscript's A.1--A.4 and Tychonoff closedness: `abstractEllentuck_textbook` was rebuilt locally and its transitive axiom report contains only the standard permitted axioms. The concrete boring-scheme instance remains open. |
@@ -438,3 +438,26 @@ the Jensen lower bound for repeated identical draws, connect the
 surjective-prescription grid to the event with one entry per successor,
 and assemble the actual grid drift and amplification. The full density
 Halpern–Läuchli theorem is not claimed yet.
+
+## Density validation: Jensen, surjective restriction and actual cone laws
+
+- `DensityIndependentMap` proves independent coordinate pushforwards,
+  single-entry readouts and exact injective row restrictions, preserving
+  the product law under unequal slot distributions.
+- `DensityGridJensen.gridProbability_jensen` proves the complete
+  rectangular-grid Jensen lower bound by activating rows one at a time,
+  with the remaining readouts fixed. It includes unequal row lengths
+  and the empty family of rows.
+- `DensityGridRestrict.gridProbability_surjective` selects one slot
+  per prescribed label using a right inverse and proves the precise
+  good-grid probability upper bound after restriction.
+- `DensityConeLaw` identifies the normalized conditional continuation
+  law, its mixture over children and its product over forest coordinates.
+- `DensityConeGrid.forestGridProbability_jensen` and
+  `forestGridProbability_terminal` establish the actual manuscript
+  potential's lower bound and final-level indicator.
+
+These results remove the remaining independent probability and
+conditional measure estimates, but do not yet assemble the concrete
+prescription averages into the local drift theorem. The cone induction
+and boring density transfers remain open in Lean.

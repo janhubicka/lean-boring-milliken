@@ -526,3 +526,14 @@ row conditioning and the all-row mixed-grid inequality are checked.
 Remaining grid steps: conditional cone law decomposition, Jensen lower
 bound, surjective projection event and assembly. Then finish cone
 induction and independent boring transfers.
+
+
+**Update (Jensen, restriction and cone laws):** the independent readout
+and injective restriction laws, full grid Jensen lower bound for unequal
+row lengths, and the surjective restriction to one sample per successor
+are checked. The normalized finite conditional walk law decomposes over
+its immediate children; the actual synchronized cone probability is
+the independent product law. The forest grid potential has the desired
+Jensen lower bound and terminal indicator. Remaining: instantiate the
+prescription average and drift inequalities, telescope on actual cones,
+then finish the cone induction and boring density transfers.

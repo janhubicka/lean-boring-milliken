@@ -377,5 +377,9 @@ The mixed-grid layer (`DensityPrescriptionCount`, `DensityFiniteAMGM`,
 proves the product lower bound on the onto prescription fraction using
 Mathlib's cardinality of bijections; elementary finite AM–GM, finite
 independent probability laws, exact row conditioning, and the complete
-all-row mixed-grid comparison. The actual tree-cone instantiation,
-Jensen lower bound, surjective restriction and cone induction remain.
+all-row mixed-grid comparison. The next layer now proves the exact
+conditional cone mixture, independent injective readout, surjective grid
+restriction, and Jensen lower bound for the actual forest grid potential.
+The terminal potential is the indicator of the dense event. The remaining
+work is to assemble the local mixed-grid drift from these identities and
+then complete the cone induction and boring density transfers.
