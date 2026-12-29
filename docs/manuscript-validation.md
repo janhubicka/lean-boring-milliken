@@ -723,7 +723,29 @@ one-level-extension (fat-density) transfers.
   schemeDensity_infinite proves the infinite scheme case with the
   pulled-back density events.
 
-The complete one-level theorem remains partially verified: finite-height
-scheme refinement and the protected strong-subtree case still require
-assembly. The prior arbitrary-root-set realization and stronger poset
-induced-system identification also remain open.
+## Finite schemes and actual protected arbitrary-cone density
+
+- schemeDensityLift_finite verifies containment of every finite range
+  subscheme extending the prefix in precisely the first m+k blocks.
+  schemeDensity_finite and schemeDensity_finite_infinite_levels give
+  the exact finite bound (no density assumption on the continuation).
+- rootSetConeForest, rootSetConeEnum_ambient and rootSetConeModel realize
+  the actual arbitrary-root-set cone forest, including multiple roots in
+  the same component. rootSetConeModel_independent verifies its induced
+  independence; the earlier supplied-model bridge is discharged.
+- rootSetGraft_boring, rootSetGraft_prefix and rootSetGraft_carrier_iff
+  construct an actual ambient boring refinement with the protected
+  prefix and exact selected-cone carrier. rootSetGraft_good transfers
+  every retained good tuple to the density event.
+- protectedDensity_finite, protectedDensity_infinite and
+  protectedDensity_finite_infinite_levels give all heights in this
+  representation at the original bounds.
+- composeVector_boring, composeVector_prefix and
+  composeVector_protectedDensity verify composition into the original
+  containing strong forest, with exact ambient carrier readout.
+
+All scheme cases and the strong cone-density theorem are proved.
+Remaining manuscript correspondence: assemble the full intrinsic
+one-step approximation / selected-cone equivalence and the full
+root-extension tuple comparison for arbitrary root sets; the stronger
+poset induced-system identification remains open.

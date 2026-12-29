@@ -345,3 +345,8 @@ import BoringMilliken.OrderedIndependentDensity
 import BoringMilliken.InducedIndependence
 import BoringMilliken.RelativeDensityLift
 import BoringMilliken.SchemeDensityLift
+import BoringMilliken.SchemeDensityFinite
+import BoringMilliken.RootSetConeForest
+import BoringMilliken.RootSetDensityGraft
+import BoringMilliken.RootSetDensity
+import BoringMilliken.ProtectedDensityComposition

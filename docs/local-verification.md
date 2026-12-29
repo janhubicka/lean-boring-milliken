@@ -1583,3 +1583,22 @@ This is a recovered reduced-import replay, not an ordinary full Lake
 build. The independent density corollary (all heights, last level)
 and the infinite one-level scheme statement are proved; the finite
 one-level scheme and protected strong-subtree cases remain.
+
+
+## Finite schemes and protected arbitrary-cone density (2026-12-29)
+
+The recovered pinned Lean replay checked 2167 reachable modules with
+zero failures or blocks. CheckCore has 2727 queries, including 39 new
+direct queries in scripts/CheckProtectedDensityAxioms.lean. The new
+report is docs/local-protected-density-axioms.txt
+(SHA-256 23943e8edfb8c921243b17d1631ba7f334aa2994031fb18d81a3b3b713889394).
+The exact-source manifest has 2054 directly audited entries;
+352 production Lean files are reachable. Only ordinary Lean axioms
+occur in the new report.
+
+This is a recovered reduced-import replay, not an ordinary full Lake
+build. Both finite scheme cases and the protected arbitrary-cone
+density refinements at all heights are checked, as is composition
+into the original selected strong product. The separate correspondence
+with every intrinsic strong one-step approximation and the complete
+arbitrary-root extension tuple comparison remains to be assembled.

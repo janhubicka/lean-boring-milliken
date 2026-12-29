@@ -438,10 +438,18 @@ InducedIndependence proves independence of actual selected strong and
 cone forests. RelativeDensityLift proves transfer through strong
 composition, and SchemeDensityLift proves the prefix-preserving
 projection lift and infinite one-level density theorem for extension
-schemes. Remaining: the finite-height scheme statement and the protected
-arbitrary-root-set strong-subtree case of one-level density. The finite
-threshold selection inequality is checked by the geometric alternative
-rather than the rank-integral proof.
+schemes. SchemeDensityFinite proves the finite-height statement at the
+same quantitative bound, with exact finite-prefix containment.
+RootSetConeForest realizes cones for arbitrary sets of roots, even
+several in a single component. RootSetDensityGraft gives exact selected
+carrier membership after completion and protected grafting;
+RootSetDensity proves finite and infinite density refinements on these
+cones. ProtectedDensityComposition transfers the protected prefix and
+dense readout to the original strong forest. The strong case is checked
+in the cone representation; the separate identification of all intrinsic
+one-step approximations with that representation remains to be assembled.
+The finite threshold selection inequality is checked by the geometric
+alternative rather than the rank-integral proof.
 
 ## Poset applications
 

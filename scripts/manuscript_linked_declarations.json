@@ -14103,5 +14103,278 @@
     "blob": "826eff5f6f1d596cd54a92a9a576eafad6b13e3b",
     "status": "verified",
     "marker": "independent boring density transfer; exact selected forest and induced safety"
+  },
+  {
+    "path": "BoringMilliken/SchemeDensityFinite.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeDensityLift_finite",
+    "blob": "41994ec052b9ee8bd335c75e2d9c0f18e5e7080d",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/SchemeDensityFinite.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeDensity_finite",
+    "blob": "41994ec052b9ee8bd335c75e2d9c0f18e5e7080d",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/SchemeDensityFinite.lean",
+    "declaration": "BoringMilliken.OrderedForest.schemeDensity_finite_infinite_levels",
+    "blob": "41994ec052b9ee8bd335c75e2d9c0f18e5e7080d",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeForest",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeEmbed",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeEmbed_injective",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeEmbed_ancestor_iff",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeEmbed_exists",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.allLevelConeEnum_root",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeEmbed_selected",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeIndex",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeIndex_spec",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeEnum",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeEnum_embed",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeEnum_ambient",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeEnum_target_ancestor",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeModel",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetConeForest.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeModel_independent",
+    "blob": "2378a9400458e5752663d6af319f9a9369fbaffb",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetConeValue",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetCompleted",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetCompleted_levels",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetCompleted_boring",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetGraft",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetGraft_boring",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetGraft_prefix",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetGraft_carrier_iff",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetGoodValue",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensityGraft.lean",
+    "declaration": "BoringMilliken.OrderedForest.rootSetGraft_good",
+    "blob": "ed6d94cb8c54136da68005d1c913471489824b45",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.ProtectedDensityAt",
+    "blob": "3b047aaa8c0f0ed1e130cb9eca39f86e4a7aff20",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensity_finite",
+    "blob": "3b047aaa8c0f0ed1e130cb9eca39f86e4a7aff20",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensity_infinite",
+    "blob": "3b047aaa8c0f0ed1e130cb9eca39f86e4a7aff20",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/RootSetDensity.lean",
+    "declaration": "BoringMilliken.OrderedForest.protectedDensity_finite_infinite_levels",
+    "blob": "3b047aaa8c0f0ed1e130cb9eca39f86e4a7aff20",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/ProtectedDensityComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector",
+    "blob": "511245c566fccfa43a20b1e706038db5433e4bb2",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/ProtectedDensityComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_subset",
+    "blob": "511245c566fccfa43a20b1e706038db5433e4bb2",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/ProtectedDensityComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_boring",
+    "blob": "511245c566fccfa43a20b1e706038db5433e4bb2",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/ProtectedDensityComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_mem_iff",
+    "blob": "511245c566fccfa43a20b1e706038db5433e4bb2",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/ProtectedDensityComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_sourceLevel",
+    "blob": "511245c566fccfa43a20b1e706038db5433e4bb2",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/ProtectedDensityComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_prefix",
+    "blob": "511245c566fccfa43a20b1e706038db5433e4bb2",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
+  },
+  {
+    "path": "BoringMilliken/ProtectedDensityComposition.lean",
+    "declaration": "BoringMilliken.OrderedForest.composeVector_protectedDensity",
+    "blob": "511245c566fccfa43a20b1e706038db5433e4bb2",
+    "status": "verified",
+    "marker": "finite scheme and protected arbitrary-cone density refinement"
   }
 ]

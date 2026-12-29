@@ -630,3 +630,15 @@ the actual selected and all-level cone safety systems. Relative strong
 composition and prefix-preserving scheme lifting are checked; the
 infinite-height scheme case is complete. Remaining: assemble the finite
 scheme and protected strong-subtree cases of the one-level theorem.
+
+
+**Update (finite schemes and protected arbitrary-cone density).**
+The finite scheme theorem now holds at the stated bound, including the
+finite restriction of the extension neighborhood. Actual arbitrary-root
+cones, inherited independence, exact selected-carrier completion, and
+protected ambient grafting are proved. The finite and infinite protected
+density results are checked in that representation; composition
+preserves the original boring product, prefix and dense carrier readout.
+Remaining: the exact intrinsic one-step approximation crosswalk in the
+strong case, the arbitrary-root root-extension tuple comparison, and
+the stronger poset induced-system identification.

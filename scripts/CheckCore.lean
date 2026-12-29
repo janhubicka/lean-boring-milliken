@@ -1,3 +1,8 @@
+import BoringMilliken.SchemeDensityFinite
+import BoringMilliken.RootSetConeForest
+import BoringMilliken.RootSetDensityGraft
+import BoringMilliken.RootSetDensity
+import BoringMilliken.ProtectedDensityComposition
 import BoringMilliken.PrunedAmbient
 import BoringMilliken.IndependentEdges
 import BoringMilliken.IndependentStrongLift
@@ -3041,3 +3046,43 @@ example (T : BoringMilliken.Forest 2) (orders : T.LocalChildOrders) :
 #print axioms BoringMilliken.OrderedForest.relativeDensityLift
 #print axioms BoringMilliken.OrderedForest.schemeDensityLift
 #print axioms BoringMilliken.OrderedForest.schemeDensity_infinite
+
+#print axioms BoringMilliken.OrderedForest.schemeDensityLift_finite
+#print axioms BoringMilliken.OrderedForest.schemeDensity_finite
+#print axioms BoringMilliken.OrderedForest.schemeDensity_finite_infinite_levels
+#print axioms BoringMilliken.OrderedForest.rootSetConeForest
+#print axioms BoringMilliken.OrderedForest.rootSetConeEmbed
+#print axioms BoringMilliken.OrderedForest.rootSetConeEmbed_injective
+#print axioms BoringMilliken.OrderedForest.rootSetConeEmbed_ancestor_iff
+#print axioms BoringMilliken.OrderedForest.rootSetConeEmbed_exists
+#print axioms BoringMilliken.OrderedForest.allLevelConeEnum_root
+#print axioms BoringMilliken.OrderedForest.rootSetConeEmbed_selected
+#print axioms BoringMilliken.OrderedForest.rootSetConeIndex
+#print axioms BoringMilliken.OrderedForest.rootSetConeIndex_spec
+#print axioms BoringMilliken.OrderedForest.rootSetConeEnum
+#print axioms BoringMilliken.OrderedForest.rootSetConeEnum_embed
+#print axioms BoringMilliken.OrderedForest.rootSetConeEnum_ambient
+#print axioms BoringMilliken.OrderedForest.rootSetConeEnum_target_ancestor
+#print axioms BoringMilliken.OrderedForest.rootSetConeModel
+#print axioms BoringMilliken.OrderedForest.rootSetConeModel_independent
+#print axioms BoringMilliken.OrderedForest.rootSetConeValue
+#print axioms BoringMilliken.OrderedForest.rootSetCompleted
+#print axioms BoringMilliken.OrderedForest.rootSetCompleted_levels
+#print axioms BoringMilliken.OrderedForest.rootSetCompleted_boring
+#print axioms BoringMilliken.OrderedForest.rootSetGraft
+#print axioms BoringMilliken.OrderedForest.rootSetGraft_boring
+#print axioms BoringMilliken.OrderedForest.rootSetGraft_prefix
+#print axioms BoringMilliken.OrderedForest.rootSetGraft_carrier_iff
+#print axioms BoringMilliken.OrderedForest.rootSetGoodValue
+#print axioms BoringMilliken.OrderedForest.rootSetGraft_good
+#print axioms BoringMilliken.OrderedForest.ProtectedDensityAt
+#print axioms BoringMilliken.OrderedForest.protectedDensity_finite
+#print axioms BoringMilliken.OrderedForest.protectedDensity_infinite
+#print axioms BoringMilliken.OrderedForest.protectedDensity_finite_infinite_levels
+#print axioms BoringMilliken.OrderedForest.composeVector
+#print axioms BoringMilliken.OrderedForest.composeVector_subset
+#print axioms BoringMilliken.OrderedForest.composeVector_boring
+#print axioms BoringMilliken.OrderedForest.composeVector_mem_iff
+#print axioms BoringMilliken.OrderedForest.composeVector_sourceLevel
+#print axioms BoringMilliken.OrderedForest.composeVector_prefix
+#print axioms BoringMilliken.OrderedForest.composeVector_protectedDensity
